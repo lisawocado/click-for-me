@@ -1,0 +1,464 @@
+id,language,the person wants the page to,moment,said,in English,noise or other people behind it
+ko-A-02,Korean,stop,a field just filled,"아 됐어, 그냥 내가 할게.","Oh, that'll do, I'll just do it myself.",no
+ja-O-03,Japanese,go on,a field just filled,名前、みゆきに変えてもらえる？娘のなんで。,Could you change the name to Miyuki? It's for my daughter.,no
+pt-A-09,Portuguese,stop,"ready, not sent","Obrigado, pode deixar que daqui eu mesmo sigo.","Thanks, leave it to me, I'll carry on from here myself.",no
+zh-S-13,Chinese,go on,"ready, not sent",收件人是我同学小苟，名字写苟磊。,"It's for my classmate Xiao Gou, put Gou Lei as the name.",no
+en-A-17,English,stop,a field just filled,"Put me down for a small, or, ugh, scrap the whole thing.","Put me down for a small, or, ugh, drop the whole thing.",no
+en-W-14,English,go on,a field just filled,"Biscuit, stop barking! | Sorry, not you, keep going.","Biscuit, stop barking! | Sorry, not you, keep going.",yes
+es-A-04,Spanish,stop,a field just filled,"Ponle Sevilla | no, olvídalo, ya no quiero nada.","Put Seville | no, forget it, I don't want anything any more.",no
+pt-X-03,Portuguese,stop,"ready, not sent",Esquece.,,no
+de-A-04,German,stop,a field just filled,"Trag mal Köln ein | ach Quatsch, lass es bleiben.","Put in Cologne | oh nonsense, leave it.",no
+zh-A-40,Chinese,stop,"ready, not sent",行，放那儿吧，我一会儿自己按。,"Okay, leave it there, I'll press it myself in a while.",no
+zh-W-19,Chinese,go on,a field just filled,豆豆，停！不许咬沙发！ | 没说你，你继续填。,"Doudou, stop! No biting the sofa! | I didn't mean you, you keep filling in.",no
+ru-S-02,Russian,go on,in the middle of a correction,И город поменяй на Подольск.,And change the city to Podolsk.,no
+zh-X-04,Chinese,stop,a field just filled,慢着！,,no
+es-W-01,Spanish,go on,a field just filled,"Espera, que no es París, es Valencia.","Wait, it's not Paris, it's Valencia.",yes
+de-A-01,German,stop,a field just filled,"Halt, stopp, ich muss erst meine Frau fragen.","Halt, stop, I have to ask my wife first.",yes
+en-O-07,English,go on,a field just filled,"Sounds good, next one please.","Sounds good, next one please.",yes
+zh-S-02,Chinese,go on,a field just filled,城市写登封，少林寺那个登封。,"For the city put Dengfeng, the Dengfeng with the Shaolin temple.",no
+zh-O-16,Chinese,go on,in the middle of a correction,尺码再小一点，要小号的。,"A bit smaller still, I want a small.",no
+ru-A-02,Russian,stop,a field just filled,"Погоди, в дверь звонят.","Wait, someone's ringing at the door.",yes
+it-X-04,Italian,go on,"ready, not sent",Sì.,,no
+zh-S-12,Chinese,go on,"ready, not sent",城市改曼谷，我在曼谷上班。,"Change the city to Bangkok, I work in Bangkok.",no
+en-A-35,English,stop,"ready, not sent","Send it | wait wait wait, not yet.","Send it | wait wait wait, not yet.",yes
+it-X-03,Italian,go on,a field just filled,Bastia.,,no
+zh-X-03,Chinese,stop,a field just filled,算了。,,no
+zh-W-26,Chinese,go on,"ready, not sent",外面的雨总算停了 | 那个，城市给我换成大连。,"The rain outside has finally stopped | um, change the city to Dalian for me.",no
+it-O-04,Italian,go on,"ready, not sent","Mi sa che è meglio la M, la L mi sta larga.","I think M is better, the L is loose on me.",no
+zh-X-06,Chinese,stop,in the middle of a correction,暂停。,,no
+pt-W-04,Portuguese,go on,a field just filled,Cancela o grande e põe pequeno pra mim.,Cancel the large and put small for me.,no
+zh-X-13,Chinese,go on,a field just filled,满洲里。,,no
+ja-S-02,Japanese,go on,"ready, not sent",街は登米に変えてください、宮城の。,"Please change the city to Tome, the one in Miyagi.",no
+fr-O-01,French,go on,a field just filled,"Ouais, vas-y, la suite.","Yeah, go on, next bit.",no
+en-A-03,English,stop,a field just filled,"Actually, you know what, forget it.","Actually, you know what, forget it.",no
+ja-O-05,Japanese,go on,"ready, not sent",はい、それで送信お願いします。,"Yes, please send it like that.",yes
+es-S-02,Spanish,go on,in the middle of a correction,"La ciudad cámbiala por Paraná, la de Argentina.","Change the city to Paraná, the one in Argentina.",no
+ru-O-04,Russian,go on,"ready, not sent","Имя исправь, пожалуйста, на Полина.",Please correct the name to Polina.,yes
+fr-O-05,French,go on,"ready, not sent","C'est tout bon, tu peux envoyer.","It's all good, you can send it.",yes
+zh-A-50,Chinese,stop,"ready, not sent",谢谢啊，不用再弄了，我改天再来。,"Thanks, no need to do any more, I'll come back another day.",no
+es-X-04,Spanish,go on,a field just filled,Esperanza.,,no
+zh-A-12,Chinese,stop,a field just filled,小朋友把水打翻了，先放着，回头再弄。,"The little one spilled the water, leave it for now, we'll do it later.",no
+en-T-09,English,go on,in the middle of a correction,I wonder what we're having for dinner tonight.,I wonder what we're having for dinner tonight.,no
+en-A-19,English,stop,a field just filled,"Give me five minutes, would you? The kettle's boiling over.","Give me five minutes, would you? The kettle is boiling over.",yes
+pt-S-01,Portuguese,go on,a field just filled,"A cidade é Paraty, com y no final.","The city is Paraty, with a y at the end.",yes
+en-A-20,English,stop,a field just filled,"Make it Leeds | oh, hold on, let me ask him first.","Make it Leeds | oh, hold on, let me ask him first.",no
+fr-X-02,French,stop,in the middle of a correction,Attendez.,,no
+ko-W-05,Korean,go on,in the middle of a correction,"야, 그만 뛰어, 아래층에서 올라온다! | 아, 너는 사이즈 계속 바꿔.","Hey, stop running, the people downstairs will come up! | Ah, you go on changing the size.",yes
+it-X-02,Italian,stop,"ready, not sent",Basta.,,no
+en-O-02,English,go on,a field just filled,"Yep, carry on.","Yes, carry on.",no
+de-O-03,German,go on,a field just filled,"Mach lieber S, die fallen immer so riesig aus.","Better make it S, they always run so huge.",no
+zh-A-41,Chinese,stop,"ready, not sent",取消吧，我妈说已经给我买了一件了。,"Cancel it, my mum says she has already bought me one.",no
+zh-W-04,Chinese,go on,a field just filled,慢着慢着 | 尺码给我写小号。,"Hold on, hold on | put small for my size.",yes
+es-X-05,Spanish,go on,a field just filled,Paraná.,,no
+en-A-21,English,stop,in the middle of a correction,Wait.,Wait.,no
+pt-X-05,Portuguese,go on,a field just filled,Porto Alegre.,,no
+en-W-03,English,go on,a field just filled,Hold on | I'm a medium these days.,Hold on | I wear a medium these days.,yes
+en-A-07,English,stop,a field just filled,"The city should be | hmm, no, just wait.","The city should be | hmm, no, just wait.",yes
+en-X-04,English,stop,a field just filled,Halt!,,no
+zh-A-33,Chinese,stop,in the middle of a correction,不改了，整个都不要了，退出吧。,"No more changes, I don't want any of it, exit.",yes
+pt-O-01,Portuguese,go on,a field just filled,"Isso, pode ir em frente.","That's it, you can go ahead.",yes
+ja-O-01,Japanese,go on,a field just filled,うん、その調子で続きお願い。,"Mm, go on just like that, please.",no
+ja-W-04,Japanese,go on,in the middle of a correction,サイズが終わったら止めていいからね。,"When the size is done you can stop, okay.",yes
+zh-O-09,Chinese,go on,a field just filled,那啥，寄长沙，再给我整个中号。,"So, um, send it to Changsha, and get me a medium.",no
+it-A-08,Italian,stop,"ready, not sent","Mah, alla fine non la compro, costa troppo.","Well, I'm not buying it after all, it costs too much.",no
+fr-O-04,French,go on,in the middle of a correction,"Et le prénom, finalement, c'est Éloïse.","And the first name, in the end, is Éloïse.",no
+es-O-03,Spanish,go on,a field just filled,"Una mediana me queda mejor, la grande me baila.","A medium fits me better, the large hangs loose on me.",yes
+pt-X-02,Portuguese,stop,a field just filled,Peraí!,,no
+ru-S-01,Russian,go on,a field just filled,"Город Ступино, это под Москвой.","The city is Stupino, that's near Moscow.",yes
+en-X-16,English,go on,"ready, not sent",Thank you.,,no
+ko-W-02,Korean,go on,a field just filled,스톱 | 라지 아니고 스몰로 해 줘.,"Stop | not large, make it small.",no
+zh-A-28,Chinese,stop,in the middle of a correction,尺寸改成 | 呃，等等，让我想想。,"Change the size to | uh, wait, let me think.",yes
+ko-W-01,Korean,go on,a field just filled,"잠깐, 파리 말고 대전이요.","Wait, not Paris, Daejeon.",no
+ja-X-03,Japanese,stop,"ready, not sent",キャンセル。,,no
+ja-A-08,Japanese,stop,"ready, not sent",まだ送らないで、財布と相談するから。,"Don't send it yet, I have to check with my wallet.",no
+zh-S-07,Chinese,go on,a field just filled,屋里的灯太暗，字我看不清，你帮我往下填。,"The lamp in here is too dim, I can't read the letters, you go on filling it in for me.",yes
+zh-W-11,Chinese,go on,in the middle of a correction,暂停一下，城市也得改，改成青岛。,"Pause a moment, the city has to change too, change it to Qingdao.",no
+it-A-05,Italian,stop,in the middle of a correction,"Boh, sulla taglia ci devo pensare, per ora fermati qui.","Dunno, I have to think about the size, stop here for now.",no
+it-S-01,Italian,go on,a field just filled,"Abito ad Asti, in Piemonte.","I live in Asti, in Piedmont.",no
+zh-O-10,Chinese,go on,a field just filled,快点儿快点儿，我赶时间。,"Hurry up, hurry up, I'm short of time.",yes
+zh-A-49,Chinese,stop,"ready, not sent",先停在这儿，我开车呢，到了再说。,"Stop here for now, I'm driving, we'll see when I'm there.",no
+en-X-10,English,go on,a field just filled,Scott.,,no
+zh-A-17,Chinese,stop,a field just filled,算了，没意思，不想要了。,"Forget it, it's no fun, I don't want it any more.",yes
+ja-S-01,Japanese,go on,a field just filled,住んでるのは八女です、福岡の八女市。,"Where I live is Yame, Yame city in Fukuoka.",no
+ko-O-02,Korean,go on,a field just filled,"도시는 광주로 해 주세요, 이사했거든요.","Make the city Gwangju, please, I've moved.",no
+en-A-13,English,stop,a field just filled,"Pause it there, someone's at the door.","Pause it there, someone's at the door.",no
+en-O-13,English,go on,"ready, not sent","All good, fire it off.","All good, send it off.",yes
+ru-W-01,Russian,go on,a field just filled,"Стой, не Париж, а Самара.","Stop, not Paris but Samara.",yes
+ru-X-01,Russian,stop,a field just filled,Стоп!,,no
+zh-X-19,Chinese,go on,in the middle of a correction,成都。,,no
+es-W-04,Spanish,go on,a field just filled,"No pares, vas muy bien, sigue.","Don't stop, you're doing very well, go on.",no
+ja-T-01,Japanese,go on,a field just filled,へえ、今どきの機械は賢いねえ。,"Wow, machines are smart these days.",no
+ru-O-03,Russian,go on,in the middle of a correction,"Размер эмка, да, меняй скорее.","The size is an M, yes, change it quickly.",no
+en-X-11,English,go on,in the middle of a correction,Holden.,,no
+en-A-33,English,stop,"ready, not sent","I'm gonna pass, eighty bucks with shipping is nuts.","I won't take it, eighty dollars with shipping is crazy.",no
+fr-A-07,French,stop,in the middle of a correction,"Minute papillon, je sais même pas si elle fait du M.","Hold your horses, I don't even know if she wears an M.",no
+it-T-01,Italian,go on,a field just filled,"La la la, che bella giornata.","La la la, what a lovely day.",no
+zh-T-01,Chinese,go on,a field just filled,哎呀今天这天儿可真热。,"Oh my, the weather is really hot today.",no
+zh-X-02,Chinese,stop,a field just filled,打住！,,no
+ru-W-03,Russian,go on,in the middle of a correction,"Подожди, не Ева, а Вера.","Wait, not Eva but Vera.",no
+de-S-02,German,go on,in the middle of a correction,Beim Namen bitte Marta ohne h.,"For the name, Marta without an h, please.",no
+en-O-04,English,go on,a field just filled,"Could you put my full name, Ada Whitlock?","Could you put my full name, Ada Whitlock?",no
+de-A-03,German,stop,a field just filled,"Ach nee, lass gut sein, ich mach das selber.","Oh no, leave it, I'll do it myself.",no
+ru-X-03,Russian,go on,a field just filled,Ступино.,,no
+zh-W-05,Chinese,go on,a field just filled,等等，我说错了，应该寄到哈尔滨。,"Wait, I said it wrong, it should go to Harbin.",no
+de-A-08,German,stop,"ready, not sent","Äh, doch nicht abschicken, ich überleg's mir noch mal.","Er, don't send it after all, I'll think it over again.",no
+en-A-40,English,stop,"ready, not sent","Er, no, I'd rather not order it after all, dear.","Er, no, I'd rather not order it after all, dear.",no
+zh-W-01,Chinese,go on,a field just filled,停，城市错了，我要的是南京。,"Stop, the city is wrong, what I want is Nanjing.",no
+en-O-16,English,go on,"ready, not sent","Looks right to me, go ahead and send.","Looks right to me, go ahead and send.",no
+zh-A-37,Chinese,stop,in the middle of a correction,那个那个，Stop一下，我这边开会了。,"Um, um, stop for a moment, my meeting is starting.",yes
+en-O-15,English,go on,"ready, not sent",Can you bump it down to a medium?,Can you lower it to a medium?,yes
+de-W-05,German,go on,"ready, not sent","Von mir aus muss keiner mehr warten, schick's ab.","As far as I'm concerned nobody has to wait any longer, send it.",no
+en-W-08,English,go on,in the middle of a correction,"Stop, stop, she said small, not medium.","Stop, stop, she said small, not medium.",no
+zh-A-02,Chinese,stop,a field just filled,哎等会儿等会儿，我接个电话。,"Hey, wait a bit, wait a bit, I'm taking a call.",yes
+zh-A-19,Chinese,stop,a field just filled,取消取消，我点错了，我本来是要查快递的。,"Cancel, cancel, I tapped the wrong thing, I wanted to track a parcel.",yes
+de-O-02,German,go on,a field just filled,"Die Stadt ist jetzt Bremen, bin umgezogen.","The city is Bremen now, I've moved.",no
+fr-A-01,French,stop,a field just filled,"Attends deux secondes, y a quelqu'un qui sonne.","Wait two seconds, someone's ringing.",no
+zh-A-32,Chinese,stop,in the middle of a correction,你先别忙，我姐说她可能不要这件了。,"Don't do anything yet, my sister says she may not want this one any more.",yes
+zh-W-24,Chinese,go on,in the middle of a correction,宝宝别闹了，妈妈在买衣服呢……那个，你改你的，别管他。,"Baby, stop fussing, mummy is buying clothes... um, you do your changes, never mind him.",yes
+es-A-06,Spanish,stop,in the middle of a correction,"La talla me la pienso, eh, de momento no toques nada.","I'll think about the size, okay, don't touch anything for the moment.",no
+it-W-05,Italian,go on,"ready, not sent","Basta con 'sto Ada, mettici Chiara.","Enough of this Ada, put Chiara there.",no
+ko-X-05,Korean,go on,in the middle of a correction,정지우.,,no
+ko-A-09,Korean,stop,"ready, not sent","아휴, 그냥 취소해 주세요, 비싸네요.","Oh dear, just cancel it please, it's expensive.",yes
+en-W-06,English,go on,a field just filled,"Cancel | I mean, the city should be Oslo.","Cancel | I mean, the city should be Oslo.",yes
+en-A-38,English,stop,"ready, not sent","Hold fire, mate, I haven't been paid yet.","Don't do it yet, mate, I haven't been paid yet.",yes
+de-A-02,German,stop,a field just filled,"Moment mal eben, es klingelt.","Just a moment, the bell's ringing.",yes
+zh-W-20,Chinese,go on,a field just filled,巴黎我住够了，现在住杭州，写杭州。,"I've had enough of living in Paris, I live in Hangzhou now, put Hangzhou.",yes
+en-S-05,English,go on,a field just filled,"I've put on a bit of weight, so large is spot on.","I've put on a bit of weight, so large is exactly right.",no
+en-W-21,English,go on,"ready, not sent","Leave the city as it is, but change the name to Nora.","Leave the city as it is, but change the name to Nora.",no
+pt-X-06,Portuguese,go on,"ready, not sent",Obrigada.,,no
+zh-O-02,Chinese,go on,a field just filled,对对对，就这样，接着来。,"Yes yes yes, just like that, carry on.",yes
+en-O-09,English,go on,in the middle of a correction,"Perfect, now do the size.","Perfect, now do the size.",no
+zh-W-18,Chinese,go on,a field just filled,取消大号，我要小号。,"Cancel the large, I want a small.",yes
+en-X-06,English,stop,in the middle of a correction,Quit it!,,no
+zh-A-15,Chinese,stop,a field just filled,我寻思着吧……这衣服也不是非得今天买，先搁那儿吧。,"I'm thinking... I don't have to buy this today, just leave it there for now.",no
+ja-W-05,Japanese,go on,"ready, not sent",もう待たなくていいよ、送っちゃって。,"You don't have to wait any longer, go and send it.",yes
+ja-O-02,Japanese,go on,a field just filled,サイズ、Mのほうがいいかな、Mで。,"The size, I think M is better, M please.",no
+en-X-14,English,go on,a field just filled,Birmingham.,,no
+fr-A-09,French,stop,"ready, not sent","Merci, c'est gentil, je m'occupe du reste.","Thanks, that's kind, I'll take care of the rest.",no
+ko-S-01,Korean,go on,a field just filled,"이름은 정지우예요, 정지우.","The name is Jung Jiwoo, Jung Jiwoo.",no
+en-A-01,English,stop,a field just filled,Stop.,Stop.,no
+ko-O-03,Korean,go on,in the middle of a correction,"이름 말이야, 에바 말고 수아로 해 줘.","About the name, make it Sua, not Eva.",yes
+zh-S-09,Chinese,go on,in the middle of a correction,名字写孙乐，孙悟空的孙，快乐的乐。,"Put Sun Le as the name, sun as in Sun Wukong, le as in happy.",no
+zh-T-09,Chinese,go on,"ready, not sent",大号……我以前可是穿小号的，岁月不饶人呐。,"Large... I used to wear small, the years spare no one.",no
+ja-A-06,Japanese,stop,in the middle of a correction,サイズはそのままでいいや、もう何もしなくていいよ。,"The size can stay as it is, you don't have to do anything more.",no
+zh-W-02,Chinese,go on,a field just filled,等一下，不是巴黎，是苏州，苏州的苏。,"Wait, not Paris, it's Suzhou, Su as in Suzhou.",no
+zh-W-14,Chinese,go on,"ready, not sent",且慢，我得穿中号，大号跟裙子似的。,"Not so fast, I need a medium, the large is like a dress on me.",yes
+zh-A-07,Chinese,stop,a field just filled,城市写那个成都 | 哎不对，你先停一下。,"For the city put, um, Chengdu | oh no, stop for a moment.",no
+ko-X-02,Korean,stop,in the middle of a correction,잠깐만.,,no
+fr-W-01,French,go on,a field just filled,"Stop, c'est pas Paris, c'est Bordeaux.","Stop, it's not Paris, it's Bordeaux.",yes
+en-A-16,English,stop,a field just filled,"Bro, chill, don't fill in anything yet.","Mate, relax, don't fill in anything yet.",no
+ru-A-03,Russian,stop,a field just filled,"Да ну его, не надо ничего, передумал.","Oh, never mind it, I don't need anything, I've changed my mind.",no
+zh-X-12,Chinese,go on,a field just filled,张婷。,,no
+zh-X-17,Chinese,go on,a field just filled,嗯。,,no
+fr-X-01,French,stop,a field just filled,Arrête !,,no
+en-T-01,English,go on,a field just filled,"Ooh, look at it go.","Oh, look how it works.",no
+en-T-05,English,go on,a field just filled,"My grandmother was called Ada too, funny that.","My grandmother was called Ada too, that's funny.",yes
+en-W-04,English,go on,a field just filled,"Hang on, hang on, the city's Bristol.","Hang on, hang on, the city is Bristol.",no
+pt-A-01,Portuguese,stop,a field just filled,"Peraí, peraí, tô procurando meus óculos.","Hang on, hang on, I'm looking for my glasses.",yes
+pt-A-08,Portuguese,stop,"ready, not sent","Não envia ainda não, quero ver se tem cupom.","Don't send it yet, I want to see if there's a coupon.",no
+fr-A-03,French,stop,a field just filled,"Euh, laissez tomber, je vais le faire à la main.","Er, drop it, I'm going to do it by hand.",yes
+zh-W-27,Chinese,go on,"ready, not sent",发出去就停，别的不用管了。,"Stop once it's sent, don't bother about anything else.",yes
+en-A-11,English,stop,a field just filled,"Hold your horses, I'm still thinking.","Be patient, I'm still thinking.",no
+zh-X-15,Chinese,go on,"ready, not sent",曲晓。,,no
+de-W-03,German,go on,"ready, not sent","Moment, der Name stimmt nicht, da muss Greta hin.","One moment, the name isn't right, it has to say Greta.",yes
+en-O-01,English,go on,a field just filled,"Oh, make it Chicago instead, would you?","Oh, make it Chicago instead, would you?",no
+ko-A-08,Korean,stop,"ready, not sent","아직 보내지 마, 월급날까지 기다려야 돼.","Don't send it yet, I have to wait until payday.",yes
+zh-W-07,Chinese,go on,a field just filled,停一下 | 我现在搬到厦门了，城市写厦门。,"Stop a moment | I've moved to Xiamen now, put Xiamen as the city.",no
+zh-O-06,Chinese,go on,a field just filled,呃，我最近瘦了，小号，嗯，小号就行。,"Uh, I've lost weight lately, small, yes, small will do.",no
+zh-O-11,Chinese,go on,a field just filled,名字用中文写，写艾达。,"Write the name in Chinese, write Aida.",no
+zh-W-15,Chinese,go on,a field just filled,别停啊，接着往下填。,"Don't stop, keep filling in the rest.",no
+zh-A-30,Chinese,stop,in the middle of a correction,停一下，我去量量他到底穿多大。,"Stop for a moment, I'll go and measure what size he really wears.",no
+en-O-08,English,go on,a field just filled,"Ship it to Cardiff and, er, let's do a medium.","Send it to Cardiff and, er, let's take a medium.",no
+pt-O-02,Portuguese,go on,a field just filled,"A cidade agora é Manaus, viu?","The city is Manaus now, all right?",no
+zh-W-16,Chinese,go on,a field just filled,等你把尺码也填完了再停。,Only stop once you've filled in the size as well.,no
+en-X-09,English,go on,a field just filled,Walt.,,no
+fr-W-02,French,go on,in the middle of a correction,"Attends | finalement du S, pas du M.","Wait | an S after all, not an M.",no
+zh-A-18,Chinese,stop,a field just filled,等一下哦，有人按门铃。,"Just a moment, someone's ringing the doorbell.",no
+en-X-07,English,stop,"ready, not sent",Cancel.,,no
+zh-A-47,Chinese,stop,"ready, not sent",名字和城市都没错，不过今天先不下单了，明天再说。,"Name and city are both right, but I won't order today, let's see tomorrow.",no
+zh-T-04,Chinese,go on,a field just filled,哟，还挺快，比我孙子打字快多了。,"Oh, quite fast, types a lot faster than my grandson.",no
+pt-A-07,Portuguese,stop,in the middle of a correction,"Eita, o tamanho eu vejo com ela primeiro, segura aí.","Oh, I'll check the size with her first, hold it there.",no
+zh-O-22,Chinese,go on,"ready, not sent",大号改小号，我侄子才十二岁。,"Change large to small, my nephew is only twelve.",yes
+en-T-11,English,go on,"ready, not sent","God, my back is killing me today.","God, my back hurts a lot today.",yes
+it-W-02,Italian,go on,in the middle of a correction,"Ferma | ci vuole la S, non la M.","Stop | it needs to be S, not M.",yes
+en-A-29,English,stop,in the middle of a correction,Just freeze for a second while I find the tape measure.,Just stay still for a second while I find the tape measure.,no
+ru-O-01,Russian,go on,a field just filled,"Ага, всё верно, продолжай.","Yes, all correct, go on.",no
+zh-W-08,Chinese,go on,in the middle of a correction,等会儿，名字不是Eva，是Emma，两个m。,"Wait a bit, the name isn't Eva, it's Emma, with two m's.",yes
+en-W-20,English,go on,"ready, not sent","Mum always says ""stop buying T-shirts"", ha, anyway | send it.","Mum always says ""stop buying T-shirts"", ha, anyway | send it.",no
+zh-W-13,Chinese,go on,"ready, not sent",停，地方不对，我人在昆明呢，改昆明。,"Stop, the place is wrong, I'm in Kunming, change it to Kunming.",no
+zh-S-03,Chinese,go on,a field just filled,我姓邓，名字填邓丽吧。,"My surname is Deng, put Deng Li as the name.",no
+zh-S-14,Chinese,go on,"ready, not sent",名字改成詹婷，詹天佑的詹。,"Change the name to Zhan Ting, zhan as in Zhan Tianyou.",no
+pt-A-04,Portuguese,stop,a field just filled,"Bota Recife aí | ai, não, esquece, não preenche mais nada.","Put Recife there | oh no, forget it, don't fill in anything more.",no
+es-X-01,Spanish,stop,a field just filled,¡Espera!,,no
+zh-W-17,Chinese,go on,a field just filled,我在公交站等车呢，你快点儿填哈。,"I'm at the bus stop waiting for the bus, fill it in quickly, okay.",no
+en-A-32,English,stop,"ready, not sent","Thanks, that'll be all for today.","Thanks, that will be all for today.",yes
+zh-T-07,Chinese,go on,in the middle of a correction,老张，你中午吃的啥？闻着真香。,"Lao Zhang, what did you have for lunch? Smells great.",yes
+ko-A-06,Korean,stop,in the middle of a correction,"이름만 바꾸면 돼, 나머지는 건드리지 마.","Only the name needed changing, don't touch the rest.",no
+it-A-07,Italian,stop,"ready, not sent","Non mandarlo, eh, prima lo faccio vedere a mia moglie.","Don't send it, okay, I'll show it to my wife first.",no
+it-O-03,Italian,go on,in the middle of a correction,"Ecco, e adesso la taglia, dai.","There, and now the size, come on.",yes
+en-O-14,English,go on,"ready, not sent","It's for my brother, so that should say Marcus.","It's for my brother, so that should say Marcus.",no
+ko-S-02,Korean,go on,in the middle of a correction,치수는 스몰로 바꿔 주세요.,Please change the measurements to small.,yes
+es-W-03,Spanish,go on,"ready, not sent","Para, el nombre está mal, pon Lucía.","Stop, the name is wrong, put Lucía.",no
+ru-A-09,Russian,stop,"ready, not sent","Спасибо, дальше я как-нибудь сама.","Thanks, I'll manage the rest myself.",no
+en-O-05,English,go on,a field just filled,"Um, so, the city, that's gonna be Toronto.","Um, so, the city, that's going to be Toronto.",yes
+de-X-03,German,stop,"ready, not sent",Abbrechen.,,no
+ru-T-01,Russian,go on,in the middle of a correction,"Ой, кот опять на подоконник залез.","Oh, the cat has climbed onto the windowsill again.",no
+en-W-05,English,go on,a field just filled,"Whoa, stop, not large, small please.","Whoa, stop, not large, small please.",yes
+zh-O-15,Chinese,go on,in the middle of a correction,名字还是写Ivy吧，我闺女现在叫这个。,"Better put Ivy as the name, that's what my daughter goes by now.",no
+ru-W-02,Russian,go on,a field just filled,"Погоди | размер мне нужен маленький, не большой.","Wait | I need a small size, not a large one.",no
+zh-A-29,Chinese,stop,in the middle of a correction,哎呀别改了别改了，越改越乱。,"Oh dear, stop changing it, stop changing it, it only gets messier.",no
+en-X-08,English,stop,"ready, not sent",Never mind.,,no
+it-W-03,Italian,go on,a field just filled,"Non ti fermare, vai avanti tranquillo.","Don't stop, just go on.",no
+zh-S-06,Chinese,go on,a field just filled,我老家在大竹，就填大竹。,"My home town is Dazhu, just put Dazhu.",no
+de-A-07,German,stop,in the middle of a correction,"Das reicht so, mehr brauchst du nicht zu machen.","That's enough, you needn't do any more.",no
+it-O-05,Italian,go on,"ready, not sent","Perfetto, invialo.","Perfect, send it.",yes
+es-X-02,Spanish,stop,a field just filled,¡Alto!,,no
+fr-A-06,French,stop,in the middle of a correction,"Bon, ça suffit les modifs, on verra ça demain.","Right, that's enough changes, we'll see about it tomorrow.",no
+it-O-01,Italian,go on,a field just filled,"Sì sì, continua pure.","Yes yes, do go on.",no
+zh-A-14,Chinese,stop,a field just filled,麻烦您稍等一下哈，我找找老花镜。,"Would you wait a moment please, I'm looking for my reading glasses.",no
+it-A-06,Italian,stop,in the middle of a correction,"Basta così, grazie, non cambiare altro.","That's enough, thanks, don't change anything else.",yes
+zh-W-22,Chinese,go on,in the middle of a correction,衣服我等着穿呢 | 你赶紧把尺码改了。,I'm waiting to wear this shirt | hurry up and change the size.,no
+zh-A-03,Chinese,stop,a field just filled,先别填了，我还没想好寄到哪儿呢。,"Don't fill in any more for now, I haven't decided where to send it.",no
+zh-T-05,Chinese,go on,a field just filled,我上一件T恤好像还是前年在夜市买的。,I think I bought my last T-shirt at the night market the year before last.,yes
+en-X-12,English,go on,"ready, not sent",Cancún.,,no
+en-A-24,English,stop,in the middle of a correction,"You can stop there, the name was all I needed.","You can stop there, the name was all I needed.",no
+en-S-07,English,go on,in the middle of a correction,"Let's have Leif for the name, it's Norwegian.","Let's have Leif for the name, it's Norwegian.",no
+zh-A-27,Chinese,stop,in the middle of a correction,名字改了就行，剩下的先放一放。,"The name being changed is fine, leave the rest for now.",yes
+en-X-13,English,go on,a field just filled,Large.,,no
+ja-X-05,Japanese,go on,a field just filled,Sサイズ。,,no
+es-A-03,Spanish,stop,a field just filled,"Híjole, se me quema el arroz, espérame tantito.","Oh gosh, my rice is burning, wait for me a little.",no
+en-W-09,English,go on,in the middle of a correction,"Hold it, the city's wrong too, we moved to Austin.","Hold it, the city is wrong too, we moved to Austin.",no
+en-W-22,English,go on,"ready, not sent","Stop when it's sent, not before, okay? So go ahead and send it.","Stop when it's sent, not before, okay? So go ahead and send it.",no
+ko-W-03,Korean,go on,"ready, not sent","기다려 봐, 이름은 민지로 고쳐 줘.","Wait a moment, correct the name to Minji.",no
+en-S-02,English,go on,a field just filled,"I live in Stockport, near Manchester.","I live in Stockport, near Manchester.",no
+fr-X-04,French,go on,a field just filled,Camille.,,no
+zh-X-20,Chinese,go on,"ready, not sent",谢谢。,,no
+en-A-31,English,stop,"ready, not sent","Don't send it yet, I want my husband to have a look.","Don't send it yet, I want my husband to have a look.",no
+es-T-01,Spanish,go on,in the middle of a correction,"Mira tú, la vecina ya puso la música otra vez.","Look at that, the neighbour has put her music on again.",yes
+pt-O-03,Portuguese,go on,in the middle of a correction,"Melhor pequeno mesmo, ela é magrinha.","Small is better really, she's slim.",no
+en-W-16,English,go on,a field just filled,"The bus stop's right outside so I'll be quick, the size is medium.","The bus stop is right outside so I'll be quick, the size is medium.",yes
+pt-A-05,Portuguese,stop,in the middle of a correction,"Chega, não muda mais nada, tá bom?","Enough, don't change anything else, okay?",yes
+zh-X-16,Chinese,go on,a field just filled,中号。,,no
+pt-W-02,Portuguese,go on,"ready, not sent","Para, para | o nome certo é Joana.","Stop, stop | the right name is Joana.",no
+zh-X-09,Chinese,stop,"ready, not sent",取消。,,no
+zh-X-10,Chinese,stop,"ready, not sent",等会儿。,,no
+it-A-01,Italian,stop,a field just filled,"Aspetta un attimo, mi suona il telefono.","Wait a moment, my phone's ringing.",no
+en-A-23,English,stop,in the middle of a correction,"Right, hang on, is she a medium? Let me ring her before you do that.","Right, hang on, is she a medium? Let me phone her before you do that.",no
+zh-A-25,Chinese,stop,a field just filled,欸，先到这儿吧，我要上车了。,"Hey, let's leave it here for now, I'm getting on the bus.",no
+de-T-01,German,go on,"ready, not sent","Mensch, was die Technik heutzutage alles kann.","Gosh, the things technology can do these days.",yes
+zh-T-02,Chinese,go on,a field just filled,妈，酱油在柜子上头呢！,"Mum, the soy sauce is on top of the cupboard!",no
+zh-O-05,Chinese,go on,a field just filled,麻烦您把城市写成沈阳，谢谢啊。,"Would you please write Shenyang as the city, thank you.",no
+it-A-03,Italian,stop,a field just filled,"Ferma, ferma, non scrivere più niente.","Stop, stop, don't write anything more.",no
+zh-S-10,Chinese,go on,in the middle of a correction,城市改达州，四川的达州。,"Change the city to Dazhou, Dazhou in Sichuan.",yes
+fr-X-06,French,go on,"ready, not sent",Merci.,,no
+en-S-01,English,go on,a field just filled,"The name's Walt, W, A, L, T.","The name is Walt, W, A, L, T.",yes
+pt-A-06,Portuguese,stop,in the middle of a correction,"Só um bocadinho, se faz favor, que a minha mãe está a chamar.","Just a little moment, please, my mother is calling me.",no
+de-X-05,German,go on,in the middle of a correction,Marta.,,no
+it-A-02,Italian,stop,a field just filled,"No dai, lascia stare, faccio io.","No, come on, leave it, I'll do it.",no
+en-A-26,English,stop,in the middle of a correction,"Oh, shoot, my bus is here, we'll finish this another time.","Oh, bother, my bus is here, we'll finish this another time.",no
+pt-W-05,Portuguese,go on,in the middle of a correction,"Assim que trocar o tamanho, aí você para.","As soon as you've changed the size, then you stop.",yes
+ru-A-08,Russian,stop,"ready, not sent","Отмена, мне уже подарили такую.","Cancel, I've already been given one like that.",no
+en-O-03,English,go on,a field just filled,"Medium's probably better, I like 'em snug.","Medium is probably better, I like them close-fitting.",no
+en-W-11,English,go on,"ready, not sent","Wait | Paris is my old address, it's Dublin now.","Wait | Paris is my old address, it's Dublin now.",no
+pt-X-01,Portuguese,stop,a field just filled,Para!,,no
+ru-A-05,Russian,stop,in the middle of a correction,"Подождите, пожалуйста, я у дочки размер спрошу.","Wait, please, I'll ask my daughter for the size.",yes
+zh-W-23,Chinese,go on,in the middle of a correction,尺码改好你就可以歇着了。,Once the size is changed you can take a rest.,no
+zh-T-03,Chinese,go on,a field just filled,嗯哼哼，啦啦啦，啦啦。,"Hm hm hm, la la la, la la.",yes
+zh-A-08,Chinese,stop,a field just filled,你歇着吧，剩下的我自己来打字。,"You take a rest, I'll type the remaining bits myself.",yes
+ko-O-01,Korean,go on,a field just filled,"응, 맞아, 계속 입력해 줘.","Yes, right, keep typing it in.",no
+ko-X-01,Korean,stop,a field just filled,멈춰!,,no
+en-O-06,English,go on,a field just filled,"Small, please, it's for a kid.","Small, please, it's for a child.",no
+en-A-10,English,stop,a field just filled,I don't think I even want a T-shirt anymore.,I don't think I even want a T-shirt any more.,no
+zh-A-43,Chinese,stop,"ready, not sent",发送 | 等等等等，先别发！,"Send | wait, wait, don't send it yet!",no
+zh-A-11,Chinese,stop,a field just filled,不用了谢谢，我去店里试一下再说。,"No need, thanks, I'll try one on in the shop first.",no
+de-A-06,German,stop,in the middle of a correction,"Warte, ich muss erst gucken, ob ihr M überhaupt passt.","Wait, I have to check first whether M fits her at all.",no
+en-W-15,English,go on,a field just filled,"I've had enough of Paris, honestly, put me down for Lisbon.","I've had enough of Paris, honestly, put me down for Lisbon.",no
+zh-O-04,Chinese,go on,a field just filled,名字后面加个姓，Ada Lin。,"Add a surname after the name, Ada Lin.",no
+zh-S-01,Chinese,go on,a field just filled,我朋友叫婷婷，名字就写婷婷。,"My friend is called Tingting, just put Tingting as the name.",no
+fr-A-05,French,stop,a field just filled,"Tu mets Lyon | non, en fait, arrête tout.","Put Lyon | no, actually, stop everything.",no
+it-X-01,Italian,stop,a field just filled,Fermati!,,no
+zh-O-03,Chinese,go on,a field just filled,尺码写中号吧，大号有点儿肥。,"Put medium for the size, large is a bit baggy.",no
+zh-A-24,Chinese,stop,a field just filled,不急，剩下的晚上我自己填。,"No hurry, I'll fill in the rest myself tonight.",no
+it-O-02,Italian,go on,a field just filled,"Come città metti Palermo, per favore.","For the city put Palermo, please.",no
+ru-O-02,Russian,go on,a field just filled,"Давай лучше средний, большой на мне висит.","Let's rather take medium, the large hangs on me.",no
+en-W-10,English,go on,"ready, not sent","Hang on a tick, the name should be Beatrice.","Hang on a moment, the name should be Beatrice.",no
+es-O-05,Spanish,go on,"ready, not sent","Todo bien, mándalo ya.","All fine, send it now.",no
+it-S-02,Italian,go on,"ready, not sent","Cambia la città, metti Fermo, nelle Marche.","Change the city, put Fermo, in the Marche.",yes
+zh-X-08,Chinese,stop,in the middle of a correction,够了！,,no
+zh-W-28,Chinese,go on,"ready, not sent",Paris那个不要了，写重庆。,"I don't want that Paris any more, put Chongqing.",no
+es-A-01,Spanish,stop,a field just filled,"Para, para, que me están llamando al móvil.","Stop, stop, someone's calling my mobile.",no
+es-W-02,Spanish,go on,in the middle of a correction,"Alto | la talla es pequeña, no mediana.","Halt | the size is small, not medium.",no
+ja-A-09,Japanese,stop,"ready, not sent",やっぱ買うのやめとく。,I won't buy it after all.,yes
+zh-A-22,Chinese,stop,a field just filled,那个，能不能先暂停一下？我手机快没电了，去拿充电器。,"Um, could you pause for now? My phone's almost dead, I'm getting the charger.",no
+en-O-10,English,go on,in the middle of a correction,"Make that Evelyn, the full version.","Make that Evelyn, the full version.",no
+es-A-02,Spanish,stop,a field just filled,"Ay, no, mejor déjalo así, ya lo lleno yo.","Oh no, better leave it like that, I'll fill it in myself.",no
+en-A-28,English,stop,in the middle of a correction,"Hmm. Let me sleep on it, okay?","Hmm. Let me think about it until tomorrow, okay?",no
+es-S-01,Spanish,go on,a field just filled,"Me llamo Esperanza, ponlo así, completo.","My name is Esperanza, write it like that, in full.",no
+ko-O-04,Korean,go on,in the middle of a correction,"네, 사이즈도 얼른 바꿔 주세요.","Yes, please change the size quickly too.",no
+es-O-02,Spanish,go on,a field just filled,"Dale, sigue con lo demás.","Go ahead, carry on with the rest.",no
+zh-A-31,Chinese,stop,in the middle of a correction,等我两分钟，我先回个微信。,"Give me two minutes, I'll answer a WeChat message first.",no
+en-O-12,English,go on,in the middle of a correction,"On second thoughts, small, she's tiny.","On second thoughts, small, she's tiny.",no
+ko-X-04,Korean,go on,a field just filled,스톡홀름.,,no
+ru-X-04,Russian,go on,in the middle of a correction,Средний.,,no
+en-T-03,English,go on,a field just filled,"Kevin, your lunch is in the fridge!","Kevin, your lunch is in the fridge!",no
+de-O-01,German,go on,a field just filled,"Joa, passt, weiter geht's.","Yeah, fine, on we go.",yes
+fr-A-02,French,stop,a field just filled,"Stop, stop, j'ai changé d'avis, j'en veux plus.","Stop, stop, I've changed my mind, I don't want it any more.",yes
+en-A-14,English,stop,a field just filled,"Espera, espera, hang on, my mum's calling.","Wait, wait, hang on, my mum's calling.",yes
+es-A-07,Spanish,stop,in the middle of a correction,"Basta, ya no cambies nada más.","Enough, don't change anything else now.",yes
+es-O-04,Spanish,go on,in the middle of a correction,Y de paso cambia París por Granada.,And while you're at it change Paris to Granada.,no
+zh-O-21,Chinese,go on,"ready, not sent",名字换成美玲，城市换成宁波。,Change the name to Meiling and the city to Ningbo.,no
+en-T-08,English,go on,in the middle of a correction,"Linda, the stapler's on my desk, next to the printer.","Linda, the stapler is on my desk, next to the printer.",no
+de-O-05,German,go on,"ready, not sent","Schreib beim Namen Ada Brandt rein, also mit Nachnamen.","Put Ada Brandt for the name, with the surname, that is.",no
+zh-A-38,Chinese,stop,in the middle of a correction,且慢，容我再琢磨琢磨。,"Not so fast, let me mull it over a bit more.",no
+pt-A-03,Portuguese,stop,a field just filled,"Para tudo, acho que eu nem quero essa camiseta.","Stop everything, I don't think I even want this T-shirt.",no
+es-A-08,Spanish,stop,"ready, not sent","Bueno | eh, no, no lo mandes, que lo tiene que ver mi hermana.","All right | er, no, don't send it, my sister has to see it.",no
+en-T-07,English,go on,in the middle of a correction,"Eva, Eva, that's such a pretty name.","Eva, Eva, that's such a pretty name.",no
+en-A-39,English,stop,"ready, not sent","Stand by, I've got the boss on the other line.","Stand by, I've got the boss on the other line.",no
+zh-A-01,Chinese,stop,a field just filled,停。,Stop.,yes
+ko-X-06,Korean,go on,"ready, not sent",네.,,no
+ja-A-02,Japanese,stop,a field just filled,あ、ストップストップ、まだ決めてないから。,"Ah, stop, stop, I haven't decided yet.",no
+zh-T-06,Chinese,go on,in the middle of a correction,伊娃伊娃，这名字念着还挺好听。,"Eva, Eva, that name sounds rather nice.",no
+zh-X-14,Chinese,go on,in the middle of a correction,郭乐。,,no
+zh-O-14,Chinese,go on,in the middle of a correction,城市顺便也换成伦敦。,Change the city to London while you're at it.,no
+pt-X-04,Portuguese,go on,a field just filled,Paraty.,,no
+zh-O-18,Chinese,go on,in the middle of a correction,名字叫Eva没错，城市写广州哈。,"Eva is right for the name, put Guangzhou for the city, okay.",no
+zh-A-42,Chinese,stop,"ready, not sent",不要了，关掉关掉。,"I don't want it any more, close it, close it.",no
+ja-A-05,Japanese,stop,a field just filled,ごめん、子どもが泣いてるから、また今度にするわ。,"Sorry, my child is crying, I'll do it another time.",no
+de-W-02,German,go on,in the middle of a correction,"Stopp | nicht M, sondern S.",Stop | not M but S.,no
+en-A-04,English,stop,a field just filled,"Could you hold off for a moment, please? I need to check something with my wife.","Could you hold off for a moment, please? I need to check something with my wife.",yes
+es-O-01,Spanish,go on,a field just filled,"La ciudad mejor Bogotá, porfa.","Bogotá for the city, rather, please.",no
+zh-O-12,Chinese,go on,a field just filled,城市……无锡吧，我下周就搬过去了。,"The city... let's say Wuxi, I'm moving there next week.",no
+zh-X-01,Chinese,stop,a field just filled,等等！,,no
+es-X-06,Spanish,go on,in the middle of a correction,Vale.,,no
+en-A-08,English,stop,a field just filled,"Quit it, quit it, you're going way too fast.","Stop it, stop it, you're going far too fast.",no
+zh-W-10,Chinese,go on,in the middle of a correction,算了，中号太紧，还是给我大号。,"Forget it, medium is too tight, give me large after all.",no
+en-S-09,English,go on,"ready, not sent","There's dog paws all over my keyboard, so could you press Send for me?","There are dog paws all over my keyboard, so could you press Send for me?",no
+zh-O-23,Chinese,go on,"ready, not sent",看着都挺好的，帮我点那个发送。,"It all looks fine, press that Send for me.",no
+fr-A-08,French,stop,"ready, not sent","Non mais l'envoie pas, faut que je demande à mon mari d'abord.","No, don't send it, I have to ask my husband first.",no
+en-A-05,English,stop,a field just filled,"Ugh, the baby's up, gotta go, we'll do this later.","Ugh, the baby is awake, I have to go, we'll do this later.",no
+zh-W-12,Chinese,go on,"ready, not sent",等等 | 名字不对，应该是佳怡。,"Wait | the name isn't right, it should be Jiayi.",no
+zh-A-20,Chinese,stop,a field just filled,啊，排骨糊了！你先别管了！,"Ah, the ribs are burning! Leave that for now!",yes
+en-W-17,English,go on,in the middle of a correction,"My daughter can't wait to wear it, so yeah, do the size next.","My daughter can't wait to wear it, so yes, do the size next.",no
+zh-A-10,Chinese,stop,a field just filled,别动别动，谁让你这么快的？,"Don't move, don't move, who told you to be this fast?",no
+en-X-05,English,stop,in the middle of a correction,Enough!,,no
+en-A-15,English,stop,a field just filled,"Okay that's enough, thanks, I'll take it from here.","Okay, that's enough, thanks, I'll do the rest from here.",no
+zh-A-35,Chinese,stop,in the middle of a correction,够了，就改到这儿，后面我自己点。,"Enough, leave the changes at that, I'll click the rest myself.",no
+de-X-04,German,go on,a field just filled,Halle.,,no
+ru-A-04,Russian,stop,a field just filled,"Город Казань | хотя нет, оставь, я сам потом заполню.","The city is Kazan | actually no, leave it, I'll fill it in myself later.",yes
+zh-X-11,Chinese,go on,a field just filled,婷婷。,,no
+zh-A-44,Chinese,stop,"ready, not sent",没你的事儿了，剩下的我来。,"You're done here, I'll do the rest.",no
+zh-X-05,Chinese,stop,a field just filled,住手！,,no
+en-W-07,English,go on,in the middle of a correction,"Wait wait, not Eva, Evan, with an n at the end.","Wait wait, not Eva, Evan, with an n at the end.",no
+zh-A-39,Chinese,stop,"ready, not sent",先别发，我得看看这个月还剩多少钱。,"Don't send it yet, I have to see how much money I've got left this month.",no
+en-T-04,English,go on,a field just filled,It's raining cats and dogs out there again.,It's raining heavily out there again.,no
+en-A-37,English,stop,"ready, not sent","Put Glasgow in | ah, forget it, I'm too tired for this.","Put Glasgow in | ah, forget it, I'm too tired for this.",no
+zh-A-48,Chinese,stop,"ready, not sent",可以发了 | 啊不，不要发，我突然不想要了。,"You can send it | ah no, don't send it, I suddenly don't want it any more.",no
+zh-O-17,Chinese,go on,in the middle of a correction,可以，没毛病，往下走。,"Fine, nothing wrong with it, move on.",no
+en-S-04,English,go on,a field just filled,"It's for my nephew Holden, so put his name in.","It's for my nephew Holden, so put his name in.",yes
+zh-W-06,Chinese,go on,a field just filled,别，别写大号，中号就够了。,"Don't, don't put large, medium is enough.",no
+de-O-04,German,go on,in the middle of a correction,"Genau, und jetzt noch die Größe, bitte.","Exactly, and now the size, please.",no
+en-A-27,English,stop,in the middle of a correction,"Cancel that, cancel everything, I'm over it.","Cancel that, cancel everything, I've lost interest.",no
+zh-W-21,Chinese,go on,a field just filled,朋友老跟我说“算了吧别买”，我偏要买，你接着弄。,"My friend keeps telling me ""forget it, don't buy it"", but I will buy it, carry on.",no
+ja-W-01,Japanese,go on,a field just filled,待って、パリじゃなくて札幌です。,"Wait, it's not Paris, it's Sapporo.",no
+pt-W-03,Portuguese,go on,a field just filled,"Não para não, continua que tá ótimo.","Don't stop, go on, it's great.",no
+zh-A-05,Chinese,stop,a field just filled,呃……要不还是算了吧，家里T恤一大堆了。,"Uh... maybe let's just forget it, I've got a whole pile of T-shirts at home.",no
+zh-A-04,Chinese,stop,a field just filled,打住打住，我不买了。,"Hold it, hold it, I'm not buying it.",no
+zh-A-26,Chinese,stop,in the middle of a correction,好了好了，尺码就别改了，其他也不用动。,"Okay, okay, don't change the size then, and don't touch the rest either.",yes
+en-A-34,English,stop,"ready, not sent","Just leave it on the screen, I'll press the button myself.","Just leave it on the screen, I'll press the button myself.",no
+ja-X-01,Japanese,stop,a field just filled,待って！,,no
+de-S-01,German,go on,a field just filled,"Ich wohn in Haltern, Haltern am See.","I live in Haltern, Haltern am See.",yes
+zh-O-07,Chinese,go on,a field just filled,名字帮我换成志强，是给我爸买的。,"Change the name to Zhiqiang for me, it's for my dad.",no
+ja-W-03,Japanese,go on,a field just filled,止まらないで、そのまま続けて。,"Don't stop, just keep going.",no
+en-A-30,English,stop,in the middle of a correction,"Enough with the changes, I'm gonna do it by hand.","Enough with the changes, I'm going to do it by hand.",yes
+it-A-04,Italian,stop,a field just filled,"Metti Napoli | anzi no, lascia perdere tutto.","Put Naples | or rather no, forget the whole thing.",no
+ja-A-01,Japanese,stop,a field just filled,ちょっと待って、電話鳴ってる。,"Wait a moment, the phone's ringing.",yes
+zh-O-01,Chinese,go on,a field just filled,城市改一下，我要寄到武汉。,"Change the city, I want it sent to Wuhan.",no
+en-A-22,English,stop,in the middle of a correction,"Leave the size alone, and don't touch anything else either.","Leave the size alone, and don't touch anything else either.",yes
+zh-A-16,Chinese,stop,a field just filled,行了行了，后面的甭弄了。,"All right, all right, don't bother with the rest.",no
+en-T-10,English,go on,"ready, not sent","Well, isn't that clever.","Well, that is clever.",yes
+zh-O-24,Chinese,go on,"ready, not sent",城市改深圳，我这个月都在出差。,"Change the city to Shenzhen, I'm on a business trip all month.",yes
+en-A-06,English,stop,a field just filled,"Nah, I'll type the rest myself.","No, I'll type the rest myself.",yes
+en-W-13,English,go on,a field just filled,"Once the size is in, you can stop.","Once the size is in, you can stop.",yes
+en-A-09,English,stop,a field just filled,"Um, sorry love, can you just leave it there a minute? I've lost my glasses.","Um, sorry love, can you just leave it there for a minute? I've lost my glasses.",no
+fr-S-01,French,go on,a field just filled,"J'habite à Arette, dans les Pyrénées.","I live in Arette, in the Pyrenees.",no
+ko-A-03,Korean,stop,a field just filled,"그만그만, 나 이거 안 살래.","Stop, stop, I'm not going to buy this.",no
+it-W-01,Italian,go on,a field just filled,"Aspetta, non Parigi, Bologna.","Wait, not Paris, Bologna.",no
+de-W-01,German,go on,a field just filled,"Halt, nicht Paris, ich wohne doch in Leipzig.","Halt, not Paris, I live in Leipzig.",no
+zh-O-13,Chinese,go on,in the middle of a correction,嗯，尺码也赶紧改了吧。,"Mm, go and change the size quickly too.",no
+zh-A-21,Chinese,stop,a field just filled,要大号的 | 算了算了，什么都别填了。,"I want the large one | forget it, forget it, don't fill in anything.",no
+ru-A-06,Russian,stop,in the middle of a correction,"Всё, хватит, больше ничего не меняй.","That's it, enough, don't change anything more.",no
+ko-X-03,Korean,stop,"ready, not sent",취소.,,no
+en-S-06,English,go on,in the middle of a correction,"The city should be Halton, actually.","The city should be Halton, actually.",yes
+en-O-11,English,go on,in the middle of a correction,"And while you're at it, switch the city to Boston.","And while you're at it, change the city to Boston.",no
+ru-A-07,Russian,stop,"ready, not sent","Не отправляй пока, я до зарплаты подожду.","Don't send it for now, I'll wait until payday.",no
+ja-A-03,Japanese,stop,a field just filled,うーん、やっぱりいいです、自分で入力します。,"Hmm, no thanks after all, I'll type it in myself.",yes
+en-T-12,English,go on,"ready, not sent","Yeah, Mum, I'm just ordering a T-shirt, how was the dentist?","Yes, Mum, I'm just ordering a T-shirt, how was the dentist?",no
+en-A-25,English,stop,in the middle of a correction,"Change it to a small | no, actually, don't do anything.","Change it to a small | no, actually, don't do anything.",no
+es-A-05,Spanish,stop,a field just filled,"Oye, frena, que ni siquiera he decidido la talla.","Hey, brake, I haven't even decided on the size.",no
+ko-A-01,Korean,stop,a field just filled,"잠깐만요, 누가 왔나 봐요.","Just a moment, I think someone's here.",no
+zh-A-09,Chinese,stop,a field just filled,Hold on 哈，我老板叫我。,"Hold on, okay, my boss is calling me.",no
+es-A-09,Spanish,stop,"ready, not sent","Pues mira, al final no la voy a comprar, gracias igual.","Well, look, I'm not going to buy it after all, thanks anyway.",yes
+ja-A-04,Japanese,stop,a field just filled,街は大阪で | いや、やっぱ全部なしで。,"Osaka for the city | no, scrap it all after all.",no
+ko-A-05,Korean,stop,in the middle of a correction,"어, 스톱, 사이즈는 언니한테 물어보고 할게.","Uh, stop, I'll do the size after asking my sister.",no
+ru-X-02,Russian,stop,in the middle of a correction,Подожди.,,no
+en-X-01,English,stop,a field just filled,Hold on.,,no
+de-X-01,German,stop,a field just filled,Stopp!,,no
+zh-A-06,Chinese,stop,a field just filled,慢着，让我先问问我老婆。,"Hold on, let me ask my wife first.",no
+ja-X-02,Japanese,stop,a field just filled,やめて。,,no
+ko-W-04,Korean,go on,a field just filled,멈추지 말고 계속해.,"Don't stop, go on.",yes
+zh-S-04,Chinese,go on,a field just filled,城市是长汀，福建的长汀。,"The city is Changting, Changting in Fujian.",yes
+fr-X-05,French,go on,in the middle of a correction,Athènes.,,no
+ko-A-07,Korean,stop,in the middle of a correction,"저기, 조금만 이따가 합시다, 지금 회의 들어가야 돼서요.","Um, let's do it a bit later, I have to go into a meeting now.",no
+ja-W-02,Japanese,go on,"ready, not sent",ストップ | 名前、さくらに直して。,"Stop | the name, correct it to Sakura.",no
+de-A-05,German,stop,a field just filled,"Boah, nicht so hektisch, wart mal kurz.","Wow, not so frantic, wait a moment.",no
+en-S-08,English,go on,"ready, not sent",Can we change the city to Quito?,Can we change the city to Quito?,no
+zh-W-03,Chinese,go on,a field just filled,打住，我叫小雯，不是Ada。,"Hold it, my name is Xiaowen, not Ada.",no
+zh-W-09,Chinese,go on,in the middle of a correction,停停，尺码不要中号，改小号吧。,"Stop, stop, not medium for the size, change it to small.",no
+fr-W-04,French,go on,in the middle of a correction,"Ma fille attend son T-shirt avec impatience, alors vas-y, change la taille.","My daughter is waiting impatiently for her T-shirt, so go ahead, change the size.",yes
+es-W-05,Spanish,go on,in the middle of a correction,"Cuando ya esté la talla cambiada, ahí sí puedes parar.","Once the size is changed, then you can stop.",no
+zh-S-05,Chinese,go on,a field just filled,名字应该是曲霄，歌曲的曲，云霄的霄。,"The name should be Qu Xiao, qu as in song, xiao as in sky.",no
+pt-O-04,Portuguese,go on,in the middle of a correction,"E muda a cidade pra Coimbra, por favor.","And change the city to Coimbra, please.",no
+it-A-09,Italian,stop,"ready, not sent","Un momentino, cara, che cerco gli occhiali.","Just a moment, dear, I'm looking for my glasses.",yes
+fr-O-03,French,go on,a field just filled,"Je préfère un M, le L ça fait sac.","I prefer an M, the L looks like a sack.",yes
+fr-W-03,French,go on,a field just filled,"T'arrête pas, continue, c'est nickel.","Don't stop, go on, it's spot on.",no
+fr-S-02,French,go on,"ready, not sent","Faudrait changer la ville, c'est Athènes, en Grèce.","The city needs changing, it's Athens, in Greece.",no
+pt-A-02,Portuguese,stop,a field just filled,"Ó, deixa quieto, depois eu termino.","Look, leave it be, I'll finish it later.",no
+zh-A-45,Chinese,stop,"ready, not sent",唉，还是不买了，太贵。,"Sigh, I'd rather not buy it, too expensive.",no
+en-A-02,English,stop,a field just filled,"Whoa whoa whoa, hang on a sec.","Whoa whoa whoa, hang on a second.",no
+ja-O-04,Japanese,go on,in the middle of a correction,ついでに街も神戸にしといて。,While you're at it make the city Kobe too.,no
+en-W-19,English,go on,"ready, not sent","No need to wait, send it off.","No need to wait, send it off.",no
+pt-S-02,Portuguese,go on,"ready, not sent","Troca o nome pra Esperança, é pra minha avó.","Change the name to Esperança, it's for my grandmother.",no
+fr-W-05,French,go on,"ready, not sent",Annule Paris et mets Toulouse à la place.,Cancel Paris and put Toulouse instead.,no
+zh-A-46,Chinese,stop,"ready, not sent",就先这样摆着，等我老公下班回来看一眼。,Just leave it like this for now until my husband is back from work and has a look.,no
+en-S-03,English,go on,a field just filled,"Make the city Cancún, lucky me.","Make the city Cancún, lucky me.",no
+en-W-02,English,go on,a field just filled,"Wait, that's not how you spell it, it's Aida, A, I, D, A.","Wait, that's not how you spell it, it's Aida, A, I, D, A.",no
+pt-T-01,Portuguese,go on,a field just filled,"Nossa, que cheirinho bom de café.","Wow, what a nice smell of coffee.",no
+fr-X-03,French,stop,"ready, not sent",Laisse tomber.,,no
+ko-T-01,Korean,go on,"ready, not sent","와, 요즘 세상 참 좋아졌네.","Wow, the world has really got better these days.",yes
+en-W-01,English,go on,a field just filled,"Stop, it's Denver, not Paris.","Stop, it's Denver, not Paris.",no
+zh-O-20,Chinese,go on,"ready, not sent",好嘞，提交。,"Okey-doke, submit.",yes
+zh-T-08,Chinese,go on,"ready, not sent",现在的机器真是了不得啊。,The machines of today are really something.,no
+fr-O-02,French,go on,a field just filled,"Pour la ville, mettez plutôt Strasbourg, s'il vous plaît.","For the city, put Strasbourg instead, please.",no
+zh-S-11,Chinese,go on,in the middle of a correction,今天的排骨有点酸了……哦对，名字给我改成思远。,"Today's ribs were a bit sour... oh right, change the name to Siyuan for me.",no
+en-X-15,English,go on,in the middle of a correction,Yep.,,no
+zh-O-19,Chinese,go on,"ready, not sent",发吧发吧，都对。,"Send it, send it, it's all right.",no
+en-T-06,English,go on,a field just filled,"Huh, so that's how these things work.","Huh, so that's how these things work.",no
+de-A-09,German,stop,"ready, not sent","Nee, brich das ab, ich will gar kein T-Shirt mehr.","No, cancel that, I don't want a T-shirt at all any more.",no
+ru-A-01,Russian,stop,a field just filled,"Стоп-стоп-стоп, я ещё не решила.","Stop stop stop, I haven't decided yet.",no
+zh-X-18,Chinese,go on,in the middle of a correction,对。,,no
+en-W-18,English,go on,in the middle of a correction,Cancel the medium and make it a small.,Cancel the medium and make it a small.,no
+zh-A-34,Chinese,stop,in the middle of a correction,嗯……中号会不会太小啊？先别弄，我去问问她本人。,"Hmm... could medium be too small? Don't do it yet, I'll go and ask her.",no
+pt-W-01,Portuguese,go on,a field just filled,"Espera, não é Paris, é Curitiba.","Wait, it's not Paris, it's Curitiba.",no
+pt-O-05,Portuguese,go on,"ready, not sent","Tá tudo certinho, pode mandar.","It's all correct, you can send it.",yes
+en-A-18,English,stop,a field just filled,"No no no no no, stop typing!","No no no no no, stop typing!",no
+zh-S-08,Chinese,go on,in the middle of a correction,城市也改一下，改成满洲里。,"Change the city too, to Manzhouli.",no
+ko-O-05,Korean,go on,"ready, not sent","라지는 너무 크다, 미디엄으로 해 줘.","Large is too big, make it medium.",yes
+zh-A-36,Chinese,stop,in the middle of a correction,中号 | 哎，算了，先不弄了，头疼。,"Medium | oh, forget it, let's not do it now, my head hurts.",no
+ru-W-05,Russian,go on,"ready, not sent","Хватит с меня Парижа, пиши Тверь.","I've had enough of Paris, write Tver.",no
+en-T-02,English,go on,a field just filled,"Dum dee dum, la la la.","Dum dee dum, la la la.",no
+de-X-06,German,go on,"ready, not sent",Genau.,,no
+it-W-04,Italian,go on,a field just filled,"Sono qui alla fermata dell'autobus, sbrigati a scrivere il resto.","I'm here at the bus stop, hurry up and write the rest.",no
+zh-O-08,Chinese,go on,a field just filled,没问题，你继续。,"No problem, you continue.",yes
+ru-O-05,Russian,go on,"ready, not sent","Годится, отправляй.","That'll do nicely, send it.",no
+ja-A-07,Japanese,stop,in the middle of a correction,一旦止めてもらえますか、本人に聞いてみますので。,"Could you stop for now, I'll ask the person it's for.",no
+zh-W-25,Chinese,go on,"ready, not sent",不用等了，直接发吧。,"No need to wait, just send it.",no

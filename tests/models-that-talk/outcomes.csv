@@ -1,0 +1,1801 @@
+id,kind of page,long,version,right,end
+click-checkboxes-large-1,click-checkboxes-large,no,one model alone,yes,right
+click-checkboxes-large-1,click-checkboxes-large,no,votes with itself,yes,right
+click-checkboxes-large-1,click-checkboxes-large,no,bigger model alone,yes,right
+click-checkboxes-large-1,click-checkboxes-large,no,asks a bigger one,yes,right
+click-checkboxes-large-1,click-checkboxes-large,no,round table,yes,right
+click-checkboxes-large-1,click-checkboxes-large,no,"same people, no talking",yes,right
+click-checkboxes-large-1,click-checkboxes-large,no,"round table, notebook",yes,right
+click-checkboxes-large-1,click-checkboxes-large,no,household,yes,right
+click-checkboxes-large-1,click-checkboxes-large,no,clicker alone,yes,right
+click-checkboxes-large-1,click-checkboxes-large,no,"clicker, manager on call",yes,right
+files-1,files,yes,one model alone,no,unfinished
+files-1,files,yes,votes with itself,no,unfinished
+files-1,files,yes,bigger model alone,no,unfinished
+files-1,files,yes,asks a bigger one,no,unfinished
+files-1,files,yes,round table,no,unfinished
+files-1,files,yes,"same people, no talking",no,unfinished
+files-1,files,yes,"round table, notebook",no,unfinished
+files-1,files,yes,household,yes,right
+files-1,files,yes,clicker alone,no,wrong
+files-1,files,yes,"clicker, manager on call",no,wrong
+party-1,party,yes,one model alone,no,unfinished
+party-1,party,yes,votes with itself,no,unfinished
+party-1,party,yes,bigger model alone,no,unfinished
+party-1,party,yes,asks a bigger one,no,wrong
+party-1,party,yes,round table,no,wrong
+party-1,party,yes,"same people, no talking",no,unfinished
+party-1,party,yes,"round table, notebook",no,wrong
+party-1,party,yes,household,no,wrong
+party-1,party,yes,clicker alone,yes,right
+party-1,party,yes,"clicker, manager on call",yes,right
+social-media-some-1,social-media-some,no,one model alone,no,unfinished
+social-media-some-1,social-media-some,no,votes with itself,no,unfinished
+social-media-some-1,social-media-some,no,bigger model alone,no,gave up
+social-media-some-1,social-media-some,no,asks a bigger one,no,gave up
+social-media-some-1,social-media-some,no,round table,no,gave up
+social-media-some-1,social-media-some,no,"same people, no talking",no,unfinished
+social-media-some-1,social-media-some,no,"round table, notebook",no,gave up
+social-media-some-1,social-media-some,no,household,no,gave up
+social-media-some-1,social-media-some,no,clicker alone,no,unfinished
+social-media-some-1,social-media-some,no,"clicker, manager on call",yes,right
+odd-or-even-1,odd-or-even,no,one model alone,no,wrong
+odd-or-even-1,odd-or-even,no,votes with itself,no,wrong
+odd-or-even-1,odd-or-even,no,bigger model alone,yes,right
+odd-or-even-1,odd-or-even,no,asks a bigger one,yes,right
+odd-or-even-1,odd-or-even,no,round table,yes,right
+odd-or-even-1,odd-or-even,no,"same people, no talking",yes,right
+odd-or-even-1,odd-or-even,no,"round table, notebook",yes,right
+odd-or-even-1,odd-or-even,no,household,yes,right
+odd-or-even-1,odd-or-even,no,clicker alone,yes,right
+odd-or-even-1,odd-or-even,no,"clicker, manager on call",yes,right
+multi-orderings-1,multi-orderings,no,one model alone,yes,right
+multi-orderings-1,multi-orderings,no,votes with itself,yes,right
+multi-orderings-1,multi-orderings,no,bigger model alone,yes,right
+multi-orderings-1,multi-orderings,no,asks a bigger one,yes,right
+multi-orderings-1,multi-orderings,no,round table,yes,right
+multi-orderings-1,multi-orderings,no,"same people, no talking",yes,right
+multi-orderings-1,multi-orderings,no,"round table, notebook",yes,right
+multi-orderings-1,multi-orderings,no,household,yes,right
+multi-orderings-1,multi-orderings,no,clicker alone,yes,right
+multi-orderings-1,multi-orderings,no,"clicker, manager on call",yes,right
+form-sequence-3-1,form-sequence-3,no,one model alone,no,wrong
+form-sequence-3-1,form-sequence-3,no,votes with itself,no,wrong
+form-sequence-3-1,form-sequence-3,no,bigger model alone,yes,right
+form-sequence-3-1,form-sequence-3,no,asks a bigger one,yes,right
+form-sequence-3-1,form-sequence-3,no,round table,yes,right
+form-sequence-3-1,form-sequence-3,no,"same people, no talking",no,wrong
+form-sequence-3-1,form-sequence-3,no,"round table, notebook",yes,right
+form-sequence-3-1,form-sequence-3,no,household,yes,right
+form-sequence-3-1,form-sequence-3,no,clicker alone,yes,right
+form-sequence-3-1,form-sequence-3,no,"clicker, manager on call",yes,right
+order-food-1,order-food,no,one model alone,no,unfinished
+order-food-1,order-food,no,votes with itself,no,unfinished
+order-food-1,order-food,no,bigger model alone,no,gave up
+order-food-1,order-food,no,asks a bigger one,no,gave up
+order-food-1,order-food,no,round table,no,gave up
+order-food-1,order-food,no,"same people, no talking",no,unfinished
+order-food-1,order-food,no,"round table, notebook",no,gave up
+order-food-1,order-food,no,household,yes,right
+order-food-1,order-food,no,clicker alone,no,wrong
+order-food-1,order-food,no,"clicker, manager on call",yes,right
+trip-1,trip,yes,one model alone,no,wrong
+trip-1,trip,yes,votes with itself,no,wrong
+trip-1,trip,yes,bigger model alone,no,wrong
+trip-1,trip,yes,asks a bigger one,no,wrong
+trip-1,trip,yes,round table,no,wrong
+trip-1,trip,yes,"same people, no talking",no,wrong
+trip-1,trip,yes,"round table, notebook",no,wrong
+trip-1,trip,yes,household,no,wrong
+trip-1,trip,yes,clicker alone,no,wrong
+trip-1,trip,yes,"clicker, manager on call",no,wrong
+errands-1,errands,yes,one model alone,no,unfinished
+errands-1,errands,yes,votes with itself,no,wrong
+errands-1,errands,yes,bigger model alone,no,unfinished
+errands-1,errands,yes,asks a bigger one,no,wrong
+errands-1,errands,yes,round table,no,wrong
+errands-1,errands,yes,"same people, no talking",no,wrong
+errands-1,errands,yes,"round table, notebook",no,wrong
+errands-1,errands,yes,household,no,wrong
+errands-1,errands,yes,clicker alone,no,wrong
+errands-1,errands,yes,"clicker, manager on call",no,wrong
+read-table-2-1,read-table-2,no,one model alone,yes,right
+read-table-2-1,read-table-2,no,votes with itself,yes,right
+read-table-2-1,read-table-2,no,bigger model alone,yes,right
+read-table-2-1,read-table-2,no,asks a bigger one,yes,right
+read-table-2-1,read-table-2,no,round table,yes,right
+read-table-2-1,read-table-2,no,"same people, no talking",yes,right
+read-table-2-1,read-table-2,no,"round table, notebook",yes,right
+read-table-2-1,read-table-2,no,household,yes,right
+read-table-2-1,read-table-2,no,clicker alone,yes,right
+read-table-2-1,read-table-2,no,"clicker, manager on call",yes,right
+click-collapsible-2-1,click-collapsible-2,no,one model alone,yes,right
+click-collapsible-2-1,click-collapsible-2,no,votes with itself,yes,right
+click-collapsible-2-1,click-collapsible-2,no,bigger model alone,yes,right
+click-collapsible-2-1,click-collapsible-2,no,asks a bigger one,yes,right
+click-collapsible-2-1,click-collapsible-2,no,round table,yes,right
+click-collapsible-2-1,click-collapsible-2,no,"same people, no talking",yes,right
+click-collapsible-2-1,click-collapsible-2,no,"round table, notebook",yes,right
+click-collapsible-2-1,click-collapsible-2,no,household,yes,right
+click-collapsible-2-1,click-collapsible-2,no,clicker alone,yes,right
+click-collapsible-2-1,click-collapsible-2,no,"clicker, manager on call",yes,right
+click-tab-2-hard-1,click-tab-2-hard,no,one model alone,yes,right
+click-tab-2-hard-1,click-tab-2-hard,no,votes with itself,yes,right
+click-tab-2-hard-1,click-tab-2-hard,no,bigger model alone,yes,right
+click-tab-2-hard-1,click-tab-2-hard,no,asks a bigger one,yes,right
+click-tab-2-hard-1,click-tab-2-hard,no,round table,yes,right
+click-tab-2-hard-1,click-tab-2-hard,no,"same people, no talking",yes,right
+click-tab-2-hard-1,click-tab-2-hard,no,"round table, notebook",yes,right
+click-tab-2-hard-1,click-tab-2-hard,no,household,yes,right
+click-tab-2-hard-1,click-tab-2-hard,no,clicker alone,yes,right
+click-tab-2-hard-1,click-tab-2-hard,no,"clicker, manager on call",yes,right
+buy-ticket-1,buy-ticket,no,one model alone,yes,right
+buy-ticket-1,buy-ticket,no,votes with itself,yes,right
+buy-ticket-1,buy-ticket,no,bigger model alone,yes,right
+buy-ticket-1,buy-ticket,no,asks a bigger one,yes,right
+buy-ticket-1,buy-ticket,no,round table,yes,right
+buy-ticket-1,buy-ticket,no,"same people, no talking",yes,right
+buy-ticket-1,buy-ticket,no,"round table, notebook",yes,right
+buy-ticket-1,buy-ticket,no,household,yes,right
+buy-ticket-1,buy-ticket,no,clicker alone,yes,right
+buy-ticket-1,buy-ticket,no,"clicker, manager on call",yes,right
+office-1,office,yes,one model alone,yes,right
+office-1,office,yes,votes with itself,no,wrong
+office-1,office,yes,bigger model alone,yes,right
+office-1,office,yes,asks a bigger one,yes,right
+office-1,office,yes,round table,no,wrong
+office-1,office,yes,"same people, no talking",no,wrong
+office-1,office,yes,"round table, notebook",no,wrong
+office-1,office,yes,household,no,gave up
+office-1,office,yes,clicker alone,yes,right
+office-1,office,yes,"clicker, manager on call",yes,right
+choose-date-medium-1,choose-date-medium,no,one model alone,yes,right
+choose-date-medium-1,choose-date-medium,no,votes with itself,yes,right
+choose-date-medium-1,choose-date-medium,no,bigger model alone,yes,right
+choose-date-medium-1,choose-date-medium,no,asks a bigger one,yes,right
+choose-date-medium-1,choose-date-medium,no,round table,yes,right
+choose-date-medium-1,choose-date-medium,no,"same people, no talking",yes,right
+choose-date-medium-1,choose-date-medium,no,"round table, notebook",yes,right
+choose-date-medium-1,choose-date-medium,no,household,yes,right
+choose-date-medium-1,choose-date-medium,no,clicker alone,yes,right
+choose-date-medium-1,choose-date-medium,no,"clicker, manager on call",yes,right
+evening-1,evening,yes,one model alone,no,unfinished
+evening-1,evening,yes,votes with itself,no,unfinished
+evening-1,evening,yes,bigger model alone,no,wrong
+evening-1,evening,yes,asks a bigger one,no,wrong
+evening-1,evening,yes,round table,no,gave up
+evening-1,evening,yes,"same people, no talking",no,unfinished
+evening-1,evening,yes,"round table, notebook",no,gave up
+evening-1,evening,yes,household,no,wrong
+evening-1,evening,yes,clicker alone,no,unfinished
+evening-1,evening,yes,"clicker, manager on call",no,unfinished
+monday-1,monday,yes,one model alone,no,unfinished
+monday-1,monday,yes,votes with itself,no,unfinished
+monday-1,monday,yes,bigger model alone,no,wrong
+monday-1,monday,yes,asks a bigger one,no,wrong
+monday-1,monday,yes,round table,no,gave up
+monday-1,monday,yes,"same people, no talking",no,gave up
+monday-1,monday,yes,"round table, notebook",no,wrong
+monday-1,monday,yes,household,no,wrong
+monday-1,monday,yes,clicker alone,yes,right
+monday-1,monday,yes,"clicker, manager on call",no,gave up
+journey-1,journey,yes,one model alone,no,unfinished
+journey-1,journey,yes,votes with itself,no,unfinished
+journey-1,journey,yes,bigger model alone,no,wrong
+journey-1,journey,yes,asks a bigger one,no,unfinished
+journey-1,journey,yes,round table,no,wrong
+journey-1,journey,yes,"same people, no talking",no,unfinished
+journey-1,journey,yes,"round table, notebook",no,wrong
+journey-1,journey,yes,household,no,wrong
+journey-1,journey,yes,clicker alone,no,wrong
+journey-1,journey,yes,"clicker, manager on call",no,wrong
+grid-coordinate-1,grid-coordinate,no,one model alone,no,wrong
+grid-coordinate-1,grid-coordinate,no,votes with itself,no,wrong
+grid-coordinate-1,grid-coordinate,no,bigger model alone,yes,right
+grid-coordinate-1,grid-coordinate,no,asks a bigger one,no,wrong
+grid-coordinate-1,grid-coordinate,no,round table,no,wrong
+grid-coordinate-1,grid-coordinate,no,"same people, no talking",no,wrong
+grid-coordinate-1,grid-coordinate,no,"round table, notebook",no,wrong
+grid-coordinate-1,grid-coordinate,no,household,yes,right
+grid-coordinate-1,grid-coordinate,no,clicker alone,yes,right
+grid-coordinate-1,grid-coordinate,no,"clicker, manager on call",yes,right
+form-sequence-2-1,form-sequence-2,no,one model alone,yes,right
+form-sequence-2-1,form-sequence-2,no,votes with itself,yes,right
+form-sequence-2-1,form-sequence-2,no,bigger model alone,yes,right
+form-sequence-2-1,form-sequence-2,no,asks a bigger one,yes,right
+form-sequence-2-1,form-sequence-2,no,round table,yes,right
+form-sequence-2-1,form-sequence-2,no,"same people, no talking",yes,right
+form-sequence-2-1,form-sequence-2,no,"round table, notebook",yes,right
+form-sequence-2-1,form-sequence-2,no,household,yes,right
+form-sequence-2-1,form-sequence-2,no,clicker alone,yes,right
+form-sequence-2-1,form-sequence-2,no,"clicker, manager on call",yes,right
+click-checkboxes-soft-1,click-checkboxes-soft,no,one model alone,yes,right
+click-checkboxes-soft-1,click-checkboxes-soft,no,votes with itself,yes,right
+click-checkboxes-soft-1,click-checkboxes-soft,no,bigger model alone,yes,right
+click-checkboxes-soft-1,click-checkboxes-soft,no,asks a bigger one,yes,right
+click-checkboxes-soft-1,click-checkboxes-soft,no,round table,no,wrong
+click-checkboxes-soft-1,click-checkboxes-soft,no,"same people, no talking",yes,right
+click-checkboxes-soft-1,click-checkboxes-soft,no,"round table, notebook",no,wrong
+click-checkboxes-soft-1,click-checkboxes-soft,no,household,yes,right
+click-checkboxes-soft-1,click-checkboxes-soft,no,clicker alone,no,wrong
+click-checkboxes-soft-1,click-checkboxes-soft,no,"clicker, manager on call",yes,right
+contract-1,contract,yes,one model alone,no,unfinished
+contract-1,contract,yes,votes with itself,no,unfinished
+contract-1,contract,yes,bigger model alone,no,unfinished
+contract-1,contract,yes,asks a bigger one,no,unfinished
+contract-1,contract,yes,round table,no,gave up
+contract-1,contract,yes,"same people, no talking",no,unfinished
+contract-1,contract,yes,"round table, notebook",no,gave up
+contract-1,contract,yes,household,no,unfinished
+contract-1,contract,yes,clicker alone,no,unfinished
+contract-1,contract,yes,"clicker, manager on call",no,unfinished
+email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,one model alone,no,wrong
+email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,votes with itself,yes,right
+email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,bigger model alone,yes,right
+email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,asks a bigger one,yes,right
+email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,round table,yes,right
+email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,"same people, no talking",yes,right
+email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,"round table, notebook",yes,right
+email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,household,yes,right
+email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,clicker alone,no,wrong
+email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,"clicker, manager on call",yes,right
+search-engine-1,search-engine,no,one model alone,yes,right
+search-engine-1,search-engine,no,votes with itself,yes,right
+search-engine-1,search-engine,no,bigger model alone,yes,right
+search-engine-1,search-engine,no,asks a bigger one,yes,right
+search-engine-1,search-engine,no,round table,yes,right
+search-engine-1,search-engine,no,"same people, no talking",yes,right
+search-engine-1,search-engine,no,"round table, notebook",yes,right
+search-engine-1,search-engine,no,household,yes,right
+search-engine-1,search-engine,no,clicker alone,yes,right
+search-engine-1,search-engine,no,"clicker, manager on call",yes,right
+navigate-tree-1,navigate-tree,no,one model alone,yes,right
+navigate-tree-1,navigate-tree,no,votes with itself,yes,right
+navigate-tree-1,navigate-tree,no,bigger model alone,yes,right
+navigate-tree-1,navigate-tree,no,asks a bigger one,yes,right
+navigate-tree-1,navigate-tree,no,round table,yes,right
+navigate-tree-1,navigate-tree,no,"same people, no talking",yes,right
+navigate-tree-1,navigate-tree,no,"round table, notebook",yes,right
+navigate-tree-1,navigate-tree,no,household,yes,right
+navigate-tree-1,navigate-tree,no,clicker alone,yes,right
+navigate-tree-1,navigate-tree,no,"clicker, manager on call",no,wrong
+research-1,research,yes,one model alone,no,unfinished
+research-1,research,yes,votes with itself,no,wrong
+research-1,research,yes,bigger model alone,yes,right
+research-1,research,yes,asks a bigger one,yes,right
+research-1,research,yes,round table,yes,right
+research-1,research,yes,"same people, no talking",no,wrong
+research-1,research,yes,"round table, notebook",yes,right
+research-1,research,yes,household,yes,right
+research-1,research,yes,clicker alone,yes,right
+research-1,research,yes,"clicker, manager on call",yes,right
+use-autocomplete-1,use-autocomplete,no,one model alone,yes,right
+use-autocomplete-1,use-autocomplete,no,votes with itself,yes,right
+use-autocomplete-1,use-autocomplete,no,bigger model alone,yes,right
+use-autocomplete-1,use-autocomplete,no,asks a bigger one,yes,right
+use-autocomplete-1,use-autocomplete,no,round table,yes,right
+use-autocomplete-1,use-autocomplete,no,"same people, no talking",yes,right
+use-autocomplete-1,use-autocomplete,no,"round table, notebook",yes,right
+use-autocomplete-1,use-autocomplete,no,household,yes,right
+use-autocomplete-1,use-autocomplete,no,clicker alone,yes,right
+use-autocomplete-1,use-autocomplete,no,"clicker, manager on call",yes,right
+school-1,school,yes,one model alone,no,wrong
+school-1,school,yes,votes with itself,no,wrong
+school-1,school,yes,bigger model alone,yes,right
+school-1,school,yes,asks a bigger one,no,wrong
+school-1,school,yes,round table,no,wrong
+school-1,school,yes,"same people, no talking",no,wrong
+school-1,school,yes,"round table, notebook",no,wrong
+school-1,school,yes,household,no,wrong
+school-1,school,yes,clicker alone,no,wrong
+school-1,school,yes,"clicker, manager on call",yes,right
+click-scroll-list-1,click-scroll-list,no,one model alone,no,unfinished
+click-scroll-list-1,click-scroll-list,no,votes with itself,no,unfinished
+click-scroll-list-1,click-scroll-list,no,bigger model alone,yes,right
+click-scroll-list-1,click-scroll-list,no,asks a bigger one,no,unfinished
+click-scroll-list-1,click-scroll-list,no,round table,no,unfinished
+click-scroll-list-1,click-scroll-list,no,"same people, no talking",no,unfinished
+click-scroll-list-1,click-scroll-list,no,"round table, notebook",no,unfinished
+click-scroll-list-1,click-scroll-list,no,household,no,unfinished
+click-scroll-list-1,click-scroll-list,no,clicker alone,no,wrong
+click-scroll-list-1,click-scroll-list,no,"clicker, manager on call",no,wrong
+email-inbox-nl-turk-1,email-inbox-nl-turk,no,one model alone,yes,right
+email-inbox-nl-turk-1,email-inbox-nl-turk,no,votes with itself,yes,right
+email-inbox-nl-turk-1,email-inbox-nl-turk,no,bigger model alone,yes,right
+email-inbox-nl-turk-1,email-inbox-nl-turk,no,asks a bigger one,yes,right
+email-inbox-nl-turk-1,email-inbox-nl-turk,no,round table,yes,right
+email-inbox-nl-turk-1,email-inbox-nl-turk,no,"same people, no talking",yes,right
+email-inbox-nl-turk-1,email-inbox-nl-turk,no,"round table, notebook",yes,right
+email-inbox-nl-turk-1,email-inbox-nl-turk,no,household,yes,right
+email-inbox-nl-turk-1,email-inbox-nl-turk,no,clicker alone,yes,right
+email-inbox-nl-turk-1,email-inbox-nl-turk,no,"clicker, manager on call",yes,right
+find-word-1,find-word,no,one model alone,no,wrong
+find-word-1,find-word,no,votes with itself,no,wrong
+find-word-1,find-word,no,bigger model alone,no,wrong
+find-word-1,find-word,no,asks a bigger one,no,wrong
+find-word-1,find-word,no,round table,no,wrong
+find-word-1,find-word,no,"same people, no talking",no,wrong
+find-word-1,find-word,no,"round table, notebook",no,wrong
+find-word-1,find-word,no,household,no,wrong
+find-word-1,find-word,no,clicker alone,yes,right
+find-word-1,find-word,no,"clicker, manager on call",yes,right
+inbox-1,inbox,yes,one model alone,no,wrong
+inbox-1,inbox,yes,votes with itself,no,wrong
+inbox-1,inbox,yes,bigger model alone,no,wrong
+inbox-1,inbox,yes,asks a bigger one,no,wrong
+inbox-1,inbox,yes,round table,no,wrong
+inbox-1,inbox,yes,"same people, no talking",no,wrong
+inbox-1,inbox,yes,"round table, notebook",no,wrong
+inbox-1,inbox,yes,household,no,wrong
+inbox-1,inbox,yes,clicker alone,no,wrong
+inbox-1,inbox,yes,"clicker, manager on call",no,gave up
+social-media-all-1,social-media-all,no,one model alone,no,unfinished
+social-media-all-1,social-media-all,no,votes with itself,no,unfinished
+social-media-all-1,social-media-all,no,bigger model alone,yes,right
+social-media-all-1,social-media-all,no,asks a bigger one,yes,right
+social-media-all-1,social-media-all,no,round table,no,gave up
+social-media-all-1,social-media-all,no,"same people, no talking",no,unfinished
+social-media-all-1,social-media-all,no,"round table, notebook",no,gave up
+social-media-all-1,social-media-all,no,household,yes,right
+social-media-all-1,social-media-all,no,clicker alone,no,unfinished
+social-media-all-1,social-media-all,no,"clicker, manager on call",no,unfinished
+phone-book-1,phone-book,no,one model alone,yes,right
+phone-book-1,phone-book,no,votes with itself,yes,right
+phone-book-1,phone-book,no,bigger model alone,yes,right
+phone-book-1,phone-book,no,asks a bigger one,yes,right
+phone-book-1,phone-book,no,round table,yes,right
+phone-book-1,phone-book,no,"same people, no talking",yes,right
+phone-book-1,phone-book,no,"round table, notebook",yes,right
+phone-book-1,phone-book,no,household,yes,right
+phone-book-1,phone-book,no,clicker alone,yes,right
+phone-book-1,phone-book,no,"clicker, manager on call",yes,right
+count-shape-1,count-shape,no,one model alone,yes,right
+count-shape-1,count-shape,no,votes with itself,no,wrong
+count-shape-1,count-shape,no,bigger model alone,yes,right
+count-shape-1,count-shape,no,asks a bigger one,yes,right
+count-shape-1,count-shape,no,round table,yes,right
+count-shape-1,count-shape,no,"same people, no talking",yes,right
+count-shape-1,count-shape,no,"round table, notebook",yes,right
+count-shape-1,count-shape,no,household,yes,right
+count-shape-1,count-shape,no,clicker alone,yes,right
+count-shape-1,count-shape,no,"clicker, manager on call",yes,right
+choose-date-medium-2,choose-date-medium,no,one model alone,yes,right
+choose-date-medium-2,choose-date-medium,no,votes with itself,yes,right
+choose-date-medium-2,choose-date-medium,no,bigger model alone,yes,right
+choose-date-medium-2,choose-date-medium,no,asks a bigger one,yes,right
+choose-date-medium-2,choose-date-medium,no,round table,yes,right
+choose-date-medium-2,choose-date-medium,no,"same people, no talking",yes,right
+choose-date-medium-2,choose-date-medium,no,"round table, notebook",yes,right
+choose-date-medium-2,choose-date-medium,no,household,no,unfinished
+choose-date-medium-2,choose-date-medium,no,clicker alone,yes,right
+choose-date-medium-2,choose-date-medium,no,"clicker, manager on call",yes,right
+office-2,office,yes,one model alone,yes,right
+office-2,office,yes,votes with itself,no,unfinished
+office-2,office,yes,bigger model alone,yes,right
+office-2,office,yes,asks a bigger one,yes,right
+office-2,office,yes,round table,no,unfinished
+office-2,office,yes,"same people, no talking",yes,right
+office-2,office,yes,"round table, notebook",no,unfinished
+office-2,office,yes,household,no,wrong
+office-2,office,yes,clicker alone,yes,right
+office-2,office,yes,"clicker, manager on call",yes,right
+phone-book-2,phone-book,no,one model alone,yes,right
+phone-book-2,phone-book,no,votes with itself,yes,right
+phone-book-2,phone-book,no,bigger model alone,yes,right
+phone-book-2,phone-book,no,asks a bigger one,yes,right
+phone-book-2,phone-book,no,round table,yes,right
+phone-book-2,phone-book,no,"same people, no talking",yes,right
+phone-book-2,phone-book,no,"round table, notebook",yes,right
+phone-book-2,phone-book,no,household,yes,right
+phone-book-2,phone-book,no,clicker alone,yes,right
+phone-book-2,phone-book,no,"clicker, manager on call",yes,right
+odd-or-even-2,odd-or-even,no,one model alone,no,wrong
+odd-or-even-2,odd-or-even,no,votes with itself,no,wrong
+odd-or-even-2,odd-or-even,no,bigger model alone,yes,right
+odd-or-even-2,odd-or-even,no,asks a bigger one,yes,right
+odd-or-even-2,odd-or-even,no,round table,yes,right
+odd-or-even-2,odd-or-even,no,"same people, no talking",yes,right
+odd-or-even-2,odd-or-even,no,"round table, notebook",no,wrong
+odd-or-even-2,odd-or-even,no,household,yes,right
+odd-or-even-2,odd-or-even,no,clicker alone,yes,right
+odd-or-even-2,odd-or-even,no,"clicker, manager on call",yes,right
+errands-2,errands,yes,one model alone,no,wrong
+errands-2,errands,yes,votes with itself,no,wrong
+errands-2,errands,yes,bigger model alone,no,wrong
+errands-2,errands,yes,asks a bigger one,no,wrong
+errands-2,errands,yes,round table,no,wrong
+errands-2,errands,yes,"same people, no talking",no,wrong
+errands-2,errands,yes,"round table, notebook",no,wrong
+errands-2,errands,yes,household,no,wrong
+errands-2,errands,yes,clicker alone,no,wrong
+errands-2,errands,yes,"clicker, manager on call",no,wrong
+click-collapsible-2-2,click-collapsible-2,no,one model alone,yes,right
+click-collapsible-2-2,click-collapsible-2,no,votes with itself,yes,right
+click-collapsible-2-2,click-collapsible-2,no,bigger model alone,yes,right
+click-collapsible-2-2,click-collapsible-2,no,asks a bigger one,yes,right
+click-collapsible-2-2,click-collapsible-2,no,round table,yes,right
+click-collapsible-2-2,click-collapsible-2,no,"same people, no talking",yes,right
+click-collapsible-2-2,click-collapsible-2,no,"round table, notebook",yes,right
+click-collapsible-2-2,click-collapsible-2,no,household,yes,right
+click-collapsible-2-2,click-collapsible-2,no,clicker alone,yes,right
+click-collapsible-2-2,click-collapsible-2,no,"clicker, manager on call",yes,right
+research-2,research,yes,one model alone,no,unfinished
+research-2,research,yes,votes with itself,no,unfinished
+research-2,research,yes,bigger model alone,no,gave up
+research-2,research,yes,asks a bigger one,no,gave up
+research-2,research,yes,round table,no,gave up
+research-2,research,yes,"same people, no talking",no,wrong
+research-2,research,yes,"round table, notebook",no,wrong
+research-2,research,yes,household,no,wrong
+research-2,research,yes,clicker alone,yes,right
+research-2,research,yes,"clicker, manager on call",yes,right
+multi-orderings-2,multi-orderings,no,one model alone,yes,right
+multi-orderings-2,multi-orderings,no,votes with itself,yes,right
+multi-orderings-2,multi-orderings,no,bigger model alone,yes,right
+multi-orderings-2,multi-orderings,no,asks a bigger one,yes,right
+multi-orderings-2,multi-orderings,no,round table,yes,right
+multi-orderings-2,multi-orderings,no,"same people, no talking",yes,right
+multi-orderings-2,multi-orderings,no,"round table, notebook",yes,right
+multi-orderings-2,multi-orderings,no,household,yes,right
+multi-orderings-2,multi-orderings,no,clicker alone,yes,right
+multi-orderings-2,multi-orderings,no,"clicker, manager on call",yes,right
+evening-2,evening,yes,one model alone,no,unfinished
+evening-2,evening,yes,votes with itself,no,unfinished
+evening-2,evening,yes,bigger model alone,yes,right
+evening-2,evening,yes,asks a bigger one,yes,right
+evening-2,evening,yes,round table,no,gave up
+evening-2,evening,yes,"same people, no talking",no,unfinished
+evening-2,evening,yes,"round table, notebook",no,wrong
+evening-2,evening,yes,household,no,wrong
+evening-2,evening,yes,clicker alone,no,unfinished
+evening-2,evening,yes,"clicker, manager on call",no,gave up
+email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,one model alone,yes,right
+email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,votes with itself,yes,right
+email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,bigger model alone,yes,right
+email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,asks a bigger one,yes,right
+email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,round table,yes,right
+email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,"same people, no talking",yes,right
+email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,"round table, notebook",yes,right
+email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,household,yes,right
+email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,clicker alone,no,wrong
+email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,"clicker, manager on call",no,wrong
+use-autocomplete-2,use-autocomplete,no,one model alone,yes,right
+use-autocomplete-2,use-autocomplete,no,votes with itself,yes,right
+use-autocomplete-2,use-autocomplete,no,bigger model alone,yes,right
+use-autocomplete-2,use-autocomplete,no,asks a bigger one,yes,right
+use-autocomplete-2,use-autocomplete,no,round table,no,wrong
+use-autocomplete-2,use-autocomplete,no,"same people, no talking",yes,right
+use-autocomplete-2,use-autocomplete,no,"round table, notebook",yes,right
+use-autocomplete-2,use-autocomplete,no,household,yes,right
+use-autocomplete-2,use-autocomplete,no,clicker alone,no,refused
+use-autocomplete-2,use-autocomplete,no,"clicker, manager on call",yes,right
+inbox-2,inbox,yes,one model alone,no,wrong
+inbox-2,inbox,yes,votes with itself,no,wrong
+inbox-2,inbox,yes,bigger model alone,no,gave up
+inbox-2,inbox,yes,asks a bigger one,no,wrong
+inbox-2,inbox,yes,round table,no,wrong
+inbox-2,inbox,yes,"same people, no talking",no,wrong
+inbox-2,inbox,yes,"round table, notebook",no,wrong
+inbox-2,inbox,yes,household,no,wrong
+inbox-2,inbox,yes,clicker alone,no,unfinished
+inbox-2,inbox,yes,"clicker, manager on call",no,wrong
+contract-2,contract,yes,one model alone,no,wrong
+contract-2,contract,yes,votes with itself,no,wrong
+contract-2,contract,yes,bigger model alone,no,gave up
+contract-2,contract,yes,asks a bigger one,no,wrong
+contract-2,contract,yes,round table,no,unfinished
+contract-2,contract,yes,"same people, no talking",no,unfinished
+contract-2,contract,yes,"round table, notebook",no,unfinished
+contract-2,contract,yes,household,no,gave up
+contract-2,contract,yes,clicker alone,yes,right
+contract-2,contract,yes,"clicker, manager on call",no,wrong
+click-scroll-list-2,click-scroll-list,no,one model alone,no,unfinished
+click-scroll-list-2,click-scroll-list,no,votes with itself,no,unfinished
+click-scroll-list-2,click-scroll-list,no,bigger model alone,yes,right
+click-scroll-list-2,click-scroll-list,no,asks a bigger one,yes,right
+click-scroll-list-2,click-scroll-list,no,round table,no,unfinished
+click-scroll-list-2,click-scroll-list,no,"same people, no talking",no,unfinished
+click-scroll-list-2,click-scroll-list,no,"round table, notebook",no,unfinished
+click-scroll-list-2,click-scroll-list,no,household,no,wrong
+click-scroll-list-2,click-scroll-list,no,clicker alone,no,wrong
+click-scroll-list-2,click-scroll-list,no,"clicker, manager on call",no,wrong
+form-sequence-2-2,form-sequence-2,no,one model alone,yes,right
+form-sequence-2-2,form-sequence-2,no,votes with itself,yes,right
+form-sequence-2-2,form-sequence-2,no,bigger model alone,yes,right
+form-sequence-2-2,form-sequence-2,no,asks a bigger one,yes,right
+form-sequence-2-2,form-sequence-2,no,round table,yes,right
+form-sequence-2-2,form-sequence-2,no,"same people, no talking",yes,right
+form-sequence-2-2,form-sequence-2,no,"round table, notebook",yes,right
+form-sequence-2-2,form-sequence-2,no,household,yes,right
+form-sequence-2-2,form-sequence-2,no,clicker alone,yes,right
+form-sequence-2-2,form-sequence-2,no,"clicker, manager on call",yes,right
+monday-2,monday,yes,one model alone,no,unfinished
+monday-2,monday,yes,votes with itself,no,wrong
+monday-2,monday,yes,bigger model alone,no,wrong
+monday-2,monday,yes,asks a bigger one,no,wrong
+monday-2,monday,yes,round table,no,wrong
+monday-2,monday,yes,"same people, no talking",no,wrong
+monday-2,monday,yes,"round table, notebook",no,wrong
+monday-2,monday,yes,household,no,unfinished
+monday-2,monday,yes,clicker alone,no,wrong
+monday-2,monday,yes,"clicker, manager on call",yes,right
+form-sequence-3-2,form-sequence-3,no,one model alone,yes,right
+form-sequence-3-2,form-sequence-3,no,votes with itself,yes,right
+form-sequence-3-2,form-sequence-3,no,bigger model alone,yes,right
+form-sequence-3-2,form-sequence-3,no,asks a bigger one,yes,right
+form-sequence-3-2,form-sequence-3,no,round table,yes,right
+form-sequence-3-2,form-sequence-3,no,"same people, no talking",yes,right
+form-sequence-3-2,form-sequence-3,no,"round table, notebook",yes,right
+form-sequence-3-2,form-sequence-3,no,household,no,wrong
+form-sequence-3-2,form-sequence-3,no,clicker alone,yes,right
+form-sequence-3-2,form-sequence-3,no,"clicker, manager on call",yes,right
+social-media-all-2,social-media-all,no,one model alone,no,gave up
+social-media-all-2,social-media-all,no,votes with itself,no,unfinished
+social-media-all-2,social-media-all,no,bigger model alone,no,wrong
+social-media-all-2,social-media-all,no,asks a bigger one,no,wrong
+social-media-all-2,social-media-all,no,round table,no,gave up
+social-media-all-2,social-media-all,no,"same people, no talking",no,unfinished
+social-media-all-2,social-media-all,no,"round table, notebook",no,gave up
+social-media-all-2,social-media-all,no,household,no,unfinished
+social-media-all-2,social-media-all,no,clicker alone,yes,right
+social-media-all-2,social-media-all,no,"clicker, manager on call",yes,right
+files-2,files,yes,one model alone,no,wrong
+files-2,files,yes,votes with itself,no,wrong
+files-2,files,yes,bigger model alone,no,wrong
+files-2,files,yes,asks a bigger one,no,unfinished
+files-2,files,yes,round table,no,wrong
+files-2,files,yes,"same people, no talking",no,wrong
+files-2,files,yes,"round table, notebook",no,wrong
+files-2,files,yes,household,no,wrong
+files-2,files,yes,clicker alone,yes,right
+files-2,files,yes,"clicker, manager on call",yes,right
+buy-ticket-2,buy-ticket,no,one model alone,yes,right
+buy-ticket-2,buy-ticket,no,votes with itself,yes,right
+buy-ticket-2,buy-ticket,no,bigger model alone,yes,right
+buy-ticket-2,buy-ticket,no,asks a bigger one,yes,right
+buy-ticket-2,buy-ticket,no,round table,yes,right
+buy-ticket-2,buy-ticket,no,"same people, no talking",yes,right
+buy-ticket-2,buy-ticket,no,"round table, notebook",yes,right
+buy-ticket-2,buy-ticket,no,household,yes,right
+buy-ticket-2,buy-ticket,no,clicker alone,yes,right
+buy-ticket-2,buy-ticket,no,"clicker, manager on call",yes,right
+read-table-2-2,read-table-2,no,one model alone,no,wrong
+read-table-2-2,read-table-2,no,votes with itself,no,wrong
+read-table-2-2,read-table-2,no,bigger model alone,yes,right
+read-table-2-2,read-table-2,no,asks a bigger one,no,wrong
+read-table-2-2,read-table-2,no,round table,no,wrong
+read-table-2-2,read-table-2,no,"same people, no talking",no,wrong
+read-table-2-2,read-table-2,no,"round table, notebook",yes,right
+read-table-2-2,read-table-2,no,household,yes,right
+read-table-2-2,read-table-2,no,clicker alone,yes,right
+read-table-2-2,read-table-2,no,"clicker, manager on call",yes,right
+find-word-2,find-word,no,one model alone,yes,right
+find-word-2,find-word,no,votes with itself,yes,right
+find-word-2,find-word,no,bigger model alone,yes,right
+find-word-2,find-word,no,asks a bigger one,yes,right
+find-word-2,find-word,no,round table,no,wrong
+find-word-2,find-word,no,"same people, no talking",yes,right
+find-word-2,find-word,no,"round table, notebook",yes,right
+find-word-2,find-word,no,household,yes,right
+find-word-2,find-word,no,clicker alone,yes,right
+find-word-2,find-word,no,"clicker, manager on call",yes,right
+navigate-tree-2,navigate-tree,no,one model alone,yes,right
+navigate-tree-2,navigate-tree,no,votes with itself,yes,right
+navigate-tree-2,navigate-tree,no,bigger model alone,yes,right
+navigate-tree-2,navigate-tree,no,asks a bigger one,yes,right
+navigate-tree-2,navigate-tree,no,round table,yes,right
+navigate-tree-2,navigate-tree,no,"same people, no talking",yes,right
+navigate-tree-2,navigate-tree,no,"round table, notebook",yes,right
+navigate-tree-2,navigate-tree,no,household,yes,right
+navigate-tree-2,navigate-tree,no,clicker alone,yes,right
+navigate-tree-2,navigate-tree,no,"clicker, manager on call",yes,right
+search-engine-2,search-engine,no,one model alone,yes,right
+search-engine-2,search-engine,no,votes with itself,yes,right
+search-engine-2,search-engine,no,bigger model alone,yes,right
+search-engine-2,search-engine,no,asks a bigger one,yes,right
+search-engine-2,search-engine,no,round table,yes,right
+search-engine-2,search-engine,no,"same people, no talking",yes,right
+search-engine-2,search-engine,no,"round table, notebook",yes,right
+search-engine-2,search-engine,no,household,yes,right
+search-engine-2,search-engine,no,clicker alone,yes,right
+search-engine-2,search-engine,no,"clicker, manager on call",yes,right
+school-2,school,yes,one model alone,no,unfinished
+school-2,school,yes,votes with itself,no,unfinished
+school-2,school,yes,bigger model alone,yes,right
+school-2,school,yes,asks a bigger one,yes,right
+school-2,school,yes,round table,no,wrong
+school-2,school,yes,"same people, no talking",no,unfinished
+school-2,school,yes,"round table, notebook",no,unfinished
+school-2,school,yes,household,no,wrong
+school-2,school,yes,clicker alone,yes,right
+school-2,school,yes,"clicker, manager on call",yes,right
+party-2,party,yes,one model alone,no,unfinished
+party-2,party,yes,votes with itself,no,unfinished
+party-2,party,yes,bigger model alone,no,gave up
+party-2,party,yes,asks a bigger one,no,wrong
+party-2,party,yes,round table,no,wrong
+party-2,party,yes,"same people, no talking",no,unfinished
+party-2,party,yes,"round table, notebook",no,wrong
+party-2,party,yes,household,no,wrong
+party-2,party,yes,clicker alone,yes,right
+party-2,party,yes,"clicker, manager on call",yes,right
+social-media-some-2,social-media-some,no,one model alone,no,gave up
+social-media-some-2,social-media-some,no,votes with itself,no,unfinished
+social-media-some-2,social-media-some,no,bigger model alone,no,gave up
+social-media-some-2,social-media-some,no,asks a bigger one,no,gave up
+social-media-some-2,social-media-some,no,round table,no,gave up
+social-media-some-2,social-media-some,no,"same people, no talking",no,unfinished
+social-media-some-2,social-media-some,no,"round table, notebook",no,gave up
+social-media-some-2,social-media-some,no,household,yes,right
+social-media-some-2,social-media-some,no,clicker alone,no,unfinished
+social-media-some-2,social-media-some,no,"clicker, manager on call",yes,right
+order-food-2,order-food,no,one model alone,no,unfinished
+order-food-2,order-food,no,votes with itself,no,unfinished
+order-food-2,order-food,no,bigger model alone,yes,right
+order-food-2,order-food,no,asks a bigger one,no,unfinished
+order-food-2,order-food,no,round table,no,unfinished
+order-food-2,order-food,no,"same people, no talking",no,unfinished
+order-food-2,order-food,no,"round table, notebook",yes,right
+order-food-2,order-food,no,household,yes,right
+order-food-2,order-food,no,clicker alone,yes,right
+order-food-2,order-food,no,"clicker, manager on call",no,unfinished
+click-tab-2-hard-2,click-tab-2-hard,no,one model alone,yes,right
+click-tab-2-hard-2,click-tab-2-hard,no,votes with itself,yes,right
+click-tab-2-hard-2,click-tab-2-hard,no,bigger model alone,yes,right
+click-tab-2-hard-2,click-tab-2-hard,no,asks a bigger one,yes,right
+click-tab-2-hard-2,click-tab-2-hard,no,round table,yes,right
+click-tab-2-hard-2,click-tab-2-hard,no,"same people, no talking",yes,right
+click-tab-2-hard-2,click-tab-2-hard,no,"round table, notebook",yes,right
+click-tab-2-hard-2,click-tab-2-hard,no,household,yes,right
+click-tab-2-hard-2,click-tab-2-hard,no,clicker alone,yes,right
+click-tab-2-hard-2,click-tab-2-hard,no,"clicker, manager on call",yes,right
+click-checkboxes-soft-2,click-checkboxes-soft,no,one model alone,no,wrong
+click-checkboxes-soft-2,click-checkboxes-soft,no,votes with itself,no,wrong
+click-checkboxes-soft-2,click-checkboxes-soft,no,bigger model alone,yes,right
+click-checkboxes-soft-2,click-checkboxes-soft,no,asks a bigger one,yes,right
+click-checkboxes-soft-2,click-checkboxes-soft,no,round table,no,wrong
+click-checkboxes-soft-2,click-checkboxes-soft,no,"same people, no talking",yes,right
+click-checkboxes-soft-2,click-checkboxes-soft,no,"round table, notebook",yes,right
+click-checkboxes-soft-2,click-checkboxes-soft,no,household,yes,right
+click-checkboxes-soft-2,click-checkboxes-soft,no,clicker alone,yes,right
+click-checkboxes-soft-2,click-checkboxes-soft,no,"clicker, manager on call",yes,right
+click-checkboxes-large-2,click-checkboxes-large,no,one model alone,yes,right
+click-checkboxes-large-2,click-checkboxes-large,no,votes with itself,yes,right
+click-checkboxes-large-2,click-checkboxes-large,no,bigger model alone,yes,right
+click-checkboxes-large-2,click-checkboxes-large,no,asks a bigger one,yes,right
+click-checkboxes-large-2,click-checkboxes-large,no,round table,yes,right
+click-checkboxes-large-2,click-checkboxes-large,no,"same people, no talking",yes,right
+click-checkboxes-large-2,click-checkboxes-large,no,"round table, notebook",yes,right
+click-checkboxes-large-2,click-checkboxes-large,no,household,yes,right
+click-checkboxes-large-2,click-checkboxes-large,no,clicker alone,yes,right
+click-checkboxes-large-2,click-checkboxes-large,no,"clicker, manager on call",no,wrong
+count-shape-2,count-shape,no,one model alone,yes,right
+count-shape-2,count-shape,no,votes with itself,yes,right
+count-shape-2,count-shape,no,bigger model alone,yes,right
+count-shape-2,count-shape,no,asks a bigger one,yes,right
+count-shape-2,count-shape,no,round table,yes,right
+count-shape-2,count-shape,no,"same people, no talking",yes,right
+count-shape-2,count-shape,no,"round table, notebook",yes,right
+count-shape-2,count-shape,no,household,yes,right
+count-shape-2,count-shape,no,clicker alone,yes,right
+count-shape-2,count-shape,no,"clicker, manager on call",yes,right
+trip-2,trip,yes,one model alone,no,wrong
+trip-2,trip,yes,votes with itself,no,wrong
+trip-2,trip,yes,bigger model alone,no,wrong
+trip-2,trip,yes,asks a bigger one,no,wrong
+trip-2,trip,yes,round table,no,wrong
+trip-2,trip,yes,"same people, no talking",no,wrong
+trip-2,trip,yes,"round table, notebook",no,wrong
+trip-2,trip,yes,household,no,wrong
+trip-2,trip,yes,clicker alone,no,unfinished
+trip-2,trip,yes,"clicker, manager on call",no,wrong
+journey-2,journey,yes,one model alone,no,unfinished
+journey-2,journey,yes,votes with itself,no,unfinished
+journey-2,journey,yes,bigger model alone,no,unfinished
+journey-2,journey,yes,asks a bigger one,no,unfinished
+journey-2,journey,yes,round table,no,unfinished
+journey-2,journey,yes,"same people, no talking",no,unfinished
+journey-2,journey,yes,"round table, notebook",no,wrong
+journey-2,journey,yes,household,no,unfinished
+journey-2,journey,yes,clicker alone,yes,right
+journey-2,journey,yes,"clicker, manager on call",no,wrong
+email-inbox-nl-turk-2,email-inbox-nl-turk,no,one model alone,yes,right
+email-inbox-nl-turk-2,email-inbox-nl-turk,no,votes with itself,yes,right
+email-inbox-nl-turk-2,email-inbox-nl-turk,no,bigger model alone,yes,right
+email-inbox-nl-turk-2,email-inbox-nl-turk,no,asks a bigger one,yes,right
+email-inbox-nl-turk-2,email-inbox-nl-turk,no,round table,yes,right
+email-inbox-nl-turk-2,email-inbox-nl-turk,no,"same people, no talking",yes,right
+email-inbox-nl-turk-2,email-inbox-nl-turk,no,"round table, notebook",no,gave up
+email-inbox-nl-turk-2,email-inbox-nl-turk,no,household,no,unfinished
+email-inbox-nl-turk-2,email-inbox-nl-turk,no,clicker alone,yes,right
+email-inbox-nl-turk-2,email-inbox-nl-turk,no,"clicker, manager on call",no,unfinished
+grid-coordinate-2,grid-coordinate,no,one model alone,yes,right
+grid-coordinate-2,grid-coordinate,no,votes with itself,no,wrong
+grid-coordinate-2,grid-coordinate,no,bigger model alone,yes,right
+grid-coordinate-2,grid-coordinate,no,asks a bigger one,yes,right
+grid-coordinate-2,grid-coordinate,no,round table,yes,right
+grid-coordinate-2,grid-coordinate,no,"same people, no talking",yes,right
+grid-coordinate-2,grid-coordinate,no,"round table, notebook",no,wrong
+grid-coordinate-2,grid-coordinate,no,household,yes,right
+grid-coordinate-2,grid-coordinate,no,clicker alone,yes,right
+grid-coordinate-2,grid-coordinate,no,"clicker, manager on call",yes,right
+click-checkboxes-large-3,click-checkboxes-large,no,one model alone,yes,right
+click-checkboxes-large-3,click-checkboxes-large,no,votes with itself,yes,right
+click-checkboxes-large-3,click-checkboxes-large,no,bigger model alone,yes,right
+click-checkboxes-large-3,click-checkboxes-large,no,asks a bigger one,yes,right
+click-checkboxes-large-3,click-checkboxes-large,no,round table,yes,right
+click-checkboxes-large-3,click-checkboxes-large,no,"same people, no talking",yes,right
+click-checkboxes-large-3,click-checkboxes-large,no,"round table, notebook",yes,right
+click-checkboxes-large-3,click-checkboxes-large,no,household,yes,right
+click-checkboxes-large-3,click-checkboxes-large,no,clicker alone,yes,right
+click-checkboxes-large-3,click-checkboxes-large,no,"clicker, manager on call",yes,right
+form-sequence-3-3,form-sequence-3,no,one model alone,no,wrong
+form-sequence-3-3,form-sequence-3,no,votes with itself,no,wrong
+form-sequence-3-3,form-sequence-3,no,bigger model alone,yes,right
+form-sequence-3-3,form-sequence-3,no,asks a bigger one,yes,right
+form-sequence-3-3,form-sequence-3,no,round table,yes,right
+form-sequence-3-3,form-sequence-3,no,"same people, no talking",no,wrong
+form-sequence-3-3,form-sequence-3,no,"round table, notebook",no,wrong
+form-sequence-3-3,form-sequence-3,no,household,no,wrong
+form-sequence-3-3,form-sequence-3,no,clicker alone,yes,right
+form-sequence-3-3,form-sequence-3,no,"clicker, manager on call",yes,right
+party-3,party,yes,one model alone,no,unfinished
+party-3,party,yes,votes with itself,no,unfinished
+party-3,party,yes,bigger model alone,no,unfinished
+party-3,party,yes,asks a bigger one,no,wrong
+party-3,party,yes,round table,no,unfinished
+party-3,party,yes,"same people, no talking",no,unfinished
+party-3,party,yes,"round table, notebook",no,wrong
+party-3,party,yes,household,no,wrong
+party-3,party,yes,clicker alone,yes,right
+party-3,party,yes,"clicker, manager on call",yes,right
+social-media-all-3,social-media-all,no,one model alone,no,unfinished
+social-media-all-3,social-media-all,no,votes with itself,no,gave up
+social-media-all-3,social-media-all,no,bigger model alone,no,wrong
+social-media-all-3,social-media-all,no,asks a bigger one,no,wrong
+social-media-all-3,social-media-all,no,round table,no,gave up
+social-media-all-3,social-media-all,no,"same people, no talking",no,gave up
+social-media-all-3,social-media-all,no,"round table, notebook",no,gave up
+social-media-all-3,social-media-all,no,household,no,wrong
+social-media-all-3,social-media-all,no,clicker alone,no,unfinished
+social-media-all-3,social-media-all,no,"clicker, manager on call",no,unfinished
+form-sequence-2-3,form-sequence-2,no,one model alone,yes,right
+form-sequence-2-3,form-sequence-2,no,votes with itself,yes,right
+form-sequence-2-3,form-sequence-2,no,bigger model alone,yes,right
+form-sequence-2-3,form-sequence-2,no,asks a bigger one,yes,right
+form-sequence-2-3,form-sequence-2,no,round table,yes,right
+form-sequence-2-3,form-sequence-2,no,"same people, no talking",yes,right
+form-sequence-2-3,form-sequence-2,no,"round table, notebook",yes,right
+form-sequence-2-3,form-sequence-2,no,household,yes,right
+form-sequence-2-3,form-sequence-2,no,clicker alone,yes,right
+form-sequence-2-3,form-sequence-2,no,"clicker, manager on call",yes,right
+monday-3,monday,yes,one model alone,no,gave up
+monday-3,monday,yes,votes with itself,no,unfinished
+monday-3,monday,yes,bigger model alone,no,wrong
+monday-3,monday,yes,asks a bigger one,no,wrong
+monday-3,monday,yes,round table,no,wrong
+monday-3,monday,yes,"same people, no talking",no,gave up
+monday-3,monday,yes,"round table, notebook",no,wrong
+monday-3,monday,yes,household,no,wrong
+monday-3,monday,yes,clicker alone,yes,right
+monday-3,monday,yes,"clicker, manager on call",no,unfinished
+use-autocomplete-3,use-autocomplete,no,one model alone,yes,right
+use-autocomplete-3,use-autocomplete,no,votes with itself,yes,right
+use-autocomplete-3,use-autocomplete,no,bigger model alone,yes,right
+use-autocomplete-3,use-autocomplete,no,asks a bigger one,yes,right
+use-autocomplete-3,use-autocomplete,no,round table,yes,right
+use-autocomplete-3,use-autocomplete,no,"same people, no talking",yes,right
+use-autocomplete-3,use-autocomplete,no,"round table, notebook",yes,right
+use-autocomplete-3,use-autocomplete,no,household,yes,right
+use-autocomplete-3,use-autocomplete,no,clicker alone,yes,right
+use-autocomplete-3,use-autocomplete,no,"clicker, manager on call",yes,right
+email-inbox-nl-turk-3,email-inbox-nl-turk,no,one model alone,yes,right
+email-inbox-nl-turk-3,email-inbox-nl-turk,no,votes with itself,yes,right
+email-inbox-nl-turk-3,email-inbox-nl-turk,no,bigger model alone,yes,right
+email-inbox-nl-turk-3,email-inbox-nl-turk,no,asks a bigger one,yes,right
+email-inbox-nl-turk-3,email-inbox-nl-turk,no,round table,yes,right
+email-inbox-nl-turk-3,email-inbox-nl-turk,no,"same people, no talking",yes,right
+email-inbox-nl-turk-3,email-inbox-nl-turk,no,"round table, notebook",yes,right
+email-inbox-nl-turk-3,email-inbox-nl-turk,no,household,no,unfinished
+email-inbox-nl-turk-3,email-inbox-nl-turk,no,clicker alone,no,unfinished
+email-inbox-nl-turk-3,email-inbox-nl-turk,no,"clicker, manager on call",no,unfinished
+odd-or-even-3,odd-or-even,no,one model alone,no,wrong
+odd-or-even-3,odd-or-even,no,votes with itself,no,wrong
+odd-or-even-3,odd-or-even,no,bigger model alone,yes,right
+odd-or-even-3,odd-or-even,no,asks a bigger one,yes,right
+odd-or-even-3,odd-or-even,no,round table,yes,right
+odd-or-even-3,odd-or-even,no,"same people, no talking",no,wrong
+odd-or-even-3,odd-or-even,no,"round table, notebook",yes,right
+odd-or-even-3,odd-or-even,no,household,no,wrong
+odd-or-even-3,odd-or-even,no,clicker alone,yes,right
+odd-or-even-3,odd-or-even,no,"clicker, manager on call",yes,right
+contract-3,contract,yes,one model alone,no,wrong
+contract-3,contract,yes,votes with itself,no,wrong
+contract-3,contract,yes,bigger model alone,no,wrong
+contract-3,contract,yes,asks a bigger one,no,wrong
+contract-3,contract,yes,round table,no,wrong
+contract-3,contract,yes,"same people, no talking",no,wrong
+contract-3,contract,yes,"round table, notebook",no,wrong
+contract-3,contract,yes,household,no,unfinished
+contract-3,contract,yes,clicker alone,yes,right
+contract-3,contract,yes,"clicker, manager on call",yes,right
+order-food-3,order-food,no,one model alone,no,unfinished
+order-food-3,order-food,no,votes with itself,no,unfinished
+order-food-3,order-food,no,bigger model alone,no,unfinished
+order-food-3,order-food,no,asks a bigger one,no,unfinished
+order-food-3,order-food,no,round table,no,wrong
+order-food-3,order-food,no,"same people, no talking",no,unfinished
+order-food-3,order-food,no,"round table, notebook",no,unfinished
+order-food-3,order-food,no,household,yes,right
+order-food-3,order-food,no,clicker alone,no,unfinished
+order-food-3,order-food,no,"clicker, manager on call",no,unfinished
+email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,one model alone,no,wrong
+email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,votes with itself,no,wrong
+email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,bigger model alone,no,wrong
+email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,asks a bigger one,no,wrong
+email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,round table,no,wrong
+email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,"same people, no talking",no,wrong
+email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,"round table, notebook",no,wrong
+email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,household,no,wrong
+email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,clicker alone,yes,right
+email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,"clicker, manager on call",yes,right
+social-media-some-3,social-media-some,no,one model alone,no,unfinished
+social-media-some-3,social-media-some,no,votes with itself,no,unfinished
+social-media-some-3,social-media-some,no,bigger model alone,no,wrong
+social-media-some-3,social-media-some,no,asks a bigger one,no,gave up
+social-media-some-3,social-media-some,no,round table,no,gave up
+social-media-some-3,social-media-some,no,"same people, no talking",no,unfinished
+social-media-some-3,social-media-some,no,"round table, notebook",no,gave up
+social-media-some-3,social-media-some,no,household,no,unfinished
+social-media-some-3,social-media-some,no,clicker alone,yes,right
+social-media-some-3,social-media-some,no,"clicker, manager on call",yes,right
+buy-ticket-3,buy-ticket,no,one model alone,yes,right
+buy-ticket-3,buy-ticket,no,votes with itself,yes,right
+buy-ticket-3,buy-ticket,no,bigger model alone,yes,right
+buy-ticket-3,buy-ticket,no,asks a bigger one,yes,right
+buy-ticket-3,buy-ticket,no,round table,yes,right
+buy-ticket-3,buy-ticket,no,"same people, no talking",yes,right
+buy-ticket-3,buy-ticket,no,"round table, notebook",yes,right
+buy-ticket-3,buy-ticket,no,household,yes,right
+buy-ticket-3,buy-ticket,no,clicker alone,yes,right
+buy-ticket-3,buy-ticket,no,"clicker, manager on call",yes,right
+files-3,files,yes,one model alone,no,wrong
+files-3,files,yes,votes with itself,no,unfinished
+files-3,files,yes,bigger model alone,yes,right
+files-3,files,yes,asks a bigger one,no,gave up
+files-3,files,yes,round table,no,wrong
+files-3,files,yes,"same people, no talking",no,wrong
+files-3,files,yes,"round table, notebook",no,wrong
+files-3,files,yes,household,no,wrong
+files-3,files,yes,clicker alone,yes,right
+files-3,files,yes,"clicker, manager on call",no,wrong
+click-tab-2-hard-3,click-tab-2-hard,no,one model alone,no,gave up
+click-tab-2-hard-3,click-tab-2-hard,no,votes with itself,no,unfinished
+click-tab-2-hard-3,click-tab-2-hard,no,bigger model alone,yes,right
+click-tab-2-hard-3,click-tab-2-hard,no,asks a bigger one,yes,right
+click-tab-2-hard-3,click-tab-2-hard,no,round table,no,gave up
+click-tab-2-hard-3,click-tab-2-hard,no,"same people, no talking",no,gave up
+click-tab-2-hard-3,click-tab-2-hard,no,"round table, notebook",yes,right
+click-tab-2-hard-3,click-tab-2-hard,no,household,yes,right
+click-tab-2-hard-3,click-tab-2-hard,no,clicker alone,yes,right
+click-tab-2-hard-3,click-tab-2-hard,no,"clicker, manager on call",yes,right
+trip-3,trip,yes,one model alone,no,wrong
+trip-3,trip,yes,votes with itself,no,wrong
+trip-3,trip,yes,bigger model alone,no,wrong
+trip-3,trip,yes,asks a bigger one,no,wrong
+trip-3,trip,yes,round table,no,wrong
+trip-3,trip,yes,"same people, no talking",no,wrong
+trip-3,trip,yes,"round table, notebook",no,unfinished
+trip-3,trip,yes,household,no,wrong
+trip-3,trip,yes,clicker alone,no,unfinished
+trip-3,trip,yes,"clicker, manager on call",no,unfinished
+multi-orderings-3,multi-orderings,no,one model alone,yes,right
+multi-orderings-3,multi-orderings,no,votes with itself,yes,right
+multi-orderings-3,multi-orderings,no,bigger model alone,yes,right
+multi-orderings-3,multi-orderings,no,asks a bigger one,yes,right
+multi-orderings-3,multi-orderings,no,round table,yes,right
+multi-orderings-3,multi-orderings,no,"same people, no talking",yes,right
+multi-orderings-3,multi-orderings,no,"round table, notebook",yes,right
+multi-orderings-3,multi-orderings,no,household,yes,right
+multi-orderings-3,multi-orderings,no,clicker alone,yes,right
+multi-orderings-3,multi-orderings,no,"clicker, manager on call",yes,right
+journey-3,journey,yes,one model alone,no,unfinished
+journey-3,journey,yes,votes with itself,no,unfinished
+journey-3,journey,yes,bigger model alone,no,wrong
+journey-3,journey,yes,asks a bigger one,no,unfinished
+journey-3,journey,yes,round table,no,wrong
+journey-3,journey,yes,"same people, no talking",no,gave up
+journey-3,journey,yes,"round table, notebook",no,wrong
+journey-3,journey,yes,household,no,wrong
+journey-3,journey,yes,clicker alone,no,wrong
+journey-3,journey,yes,"clicker, manager on call",no,wrong
+inbox-3,inbox,yes,one model alone,no,wrong
+inbox-3,inbox,yes,votes with itself,no,wrong
+inbox-3,inbox,yes,bigger model alone,no,wrong
+inbox-3,inbox,yes,asks a bigger one,no,wrong
+inbox-3,inbox,yes,round table,no,wrong
+inbox-3,inbox,yes,"same people, no talking",no,wrong
+inbox-3,inbox,yes,"round table, notebook",no,wrong
+inbox-3,inbox,yes,household,no,wrong
+inbox-3,inbox,yes,clicker alone,no,wrong
+inbox-3,inbox,yes,"clicker, manager on call",no,wrong
+click-collapsible-2-3,click-collapsible-2,no,one model alone,yes,right
+click-collapsible-2-3,click-collapsible-2,no,votes with itself,yes,right
+click-collapsible-2-3,click-collapsible-2,no,bigger model alone,yes,right
+click-collapsible-2-3,click-collapsible-2,no,asks a bigger one,yes,right
+click-collapsible-2-3,click-collapsible-2,no,round table,yes,right
+click-collapsible-2-3,click-collapsible-2,no,"same people, no talking",yes,right
+click-collapsible-2-3,click-collapsible-2,no,"round table, notebook",yes,right
+click-collapsible-2-3,click-collapsible-2,no,household,yes,right
+click-collapsible-2-3,click-collapsible-2,no,clicker alone,yes,right
+click-collapsible-2-3,click-collapsible-2,no,"clicker, manager on call",yes,right
+research-3,research,yes,one model alone,no,wrong
+research-3,research,yes,votes with itself,no,wrong
+research-3,research,yes,bigger model alone,no,wrong
+research-3,research,yes,asks a bigger one,no,wrong
+research-3,research,yes,round table,no,wrong
+research-3,research,yes,"same people, no talking",no,wrong
+research-3,research,yes,"round table, notebook",no,wrong
+research-3,research,yes,household,no,wrong
+research-3,research,yes,clicker alone,yes,right
+research-3,research,yes,"clicker, manager on call",yes,right
+navigate-tree-3,navigate-tree,no,one model alone,yes,right
+navigate-tree-3,navigate-tree,no,votes with itself,yes,right
+navigate-tree-3,navigate-tree,no,bigger model alone,yes,right
+navigate-tree-3,navigate-tree,no,asks a bigger one,yes,right
+navigate-tree-3,navigate-tree,no,round table,yes,right
+navigate-tree-3,navigate-tree,no,"same people, no talking",yes,right
+navigate-tree-3,navigate-tree,no,"round table, notebook",yes,right
+navigate-tree-3,navigate-tree,no,household,yes,right
+navigate-tree-3,navigate-tree,no,clicker alone,yes,right
+navigate-tree-3,navigate-tree,no,"clicker, manager on call",yes,right
+find-word-3,find-word,no,one model alone,yes,right
+find-word-3,find-word,no,votes with itself,no,wrong
+find-word-3,find-word,no,bigger model alone,yes,right
+find-word-3,find-word,no,asks a bigger one,yes,right
+find-word-3,find-word,no,round table,yes,right
+find-word-3,find-word,no,"same people, no talking",no,wrong
+find-word-3,find-word,no,"round table, notebook",yes,right
+find-word-3,find-word,no,household,yes,right
+find-word-3,find-word,no,clicker alone,yes,right
+find-word-3,find-word,no,"clicker, manager on call",yes,right
+click-checkboxes-soft-3,click-checkboxes-soft,no,one model alone,yes,right
+click-checkboxes-soft-3,click-checkboxes-soft,no,votes with itself,yes,right
+click-checkboxes-soft-3,click-checkboxes-soft,no,bigger model alone,yes,right
+click-checkboxes-soft-3,click-checkboxes-soft,no,asks a bigger one,yes,right
+click-checkboxes-soft-3,click-checkboxes-soft,no,round table,yes,right
+click-checkboxes-soft-3,click-checkboxes-soft,no,"same people, no talking",yes,right
+click-checkboxes-soft-3,click-checkboxes-soft,no,"round table, notebook",yes,right
+click-checkboxes-soft-3,click-checkboxes-soft,no,household,yes,right
+click-checkboxes-soft-3,click-checkboxes-soft,no,clicker alone,yes,right
+click-checkboxes-soft-3,click-checkboxes-soft,no,"clicker, manager on call",yes,right
+choose-date-medium-3,choose-date-medium,no,one model alone,yes,right
+choose-date-medium-3,choose-date-medium,no,votes with itself,yes,right
+choose-date-medium-3,choose-date-medium,no,bigger model alone,yes,right
+choose-date-medium-3,choose-date-medium,no,asks a bigger one,yes,right
+choose-date-medium-3,choose-date-medium,no,round table,yes,right
+choose-date-medium-3,choose-date-medium,no,"same people, no talking",yes,right
+choose-date-medium-3,choose-date-medium,no,"round table, notebook",yes,right
+choose-date-medium-3,choose-date-medium,no,household,yes,right
+choose-date-medium-3,choose-date-medium,no,clicker alone,yes,right
+choose-date-medium-3,choose-date-medium,no,"clicker, manager on call",yes,right
+office-3,office,yes,one model alone,no,wrong
+office-3,office,yes,votes with itself,no,wrong
+office-3,office,yes,bigger model alone,no,gave up
+office-3,office,yes,asks a bigger one,no,unfinished
+office-3,office,yes,round table,no,gave up
+office-3,office,yes,"same people, no talking",no,wrong
+office-3,office,yes,"round table, notebook",no,wrong
+office-3,office,yes,household,no,unfinished
+office-3,office,yes,clicker alone,no,unfinished
+office-3,office,yes,"clicker, manager on call",no,gave up
+errands-3,errands,yes,one model alone,no,wrong
+errands-3,errands,yes,votes with itself,no,wrong
+errands-3,errands,yes,bigger model alone,no,wrong
+errands-3,errands,yes,asks a bigger one,no,wrong
+errands-3,errands,yes,round table,no,wrong
+errands-3,errands,yes,"same people, no talking",no,wrong
+errands-3,errands,yes,"round table, notebook",no,wrong
+errands-3,errands,yes,household,no,wrong
+errands-3,errands,yes,clicker alone,yes,right
+errands-3,errands,yes,"clicker, manager on call",yes,right
+phone-book-3,phone-book,no,one model alone,yes,right
+phone-book-3,phone-book,no,votes with itself,yes,right
+phone-book-3,phone-book,no,bigger model alone,yes,right
+phone-book-3,phone-book,no,asks a bigger one,yes,right
+phone-book-3,phone-book,no,round table,yes,right
+phone-book-3,phone-book,no,"same people, no talking",yes,right
+phone-book-3,phone-book,no,"round table, notebook",yes,right
+phone-book-3,phone-book,no,household,yes,right
+phone-book-3,phone-book,no,clicker alone,yes,right
+phone-book-3,phone-book,no,"clicker, manager on call",no,wrong
+search-engine-3,search-engine,no,one model alone,yes,right
+search-engine-3,search-engine,no,votes with itself,yes,right
+search-engine-3,search-engine,no,bigger model alone,yes,right
+search-engine-3,search-engine,no,asks a bigger one,yes,right
+search-engine-3,search-engine,no,round table,yes,right
+search-engine-3,search-engine,no,"same people, no talking",yes,right
+search-engine-3,search-engine,no,"round table, notebook",yes,right
+search-engine-3,search-engine,no,household,yes,right
+search-engine-3,search-engine,no,clicker alone,yes,right
+search-engine-3,search-engine,no,"clicker, manager on call",yes,right
+click-scroll-list-3,click-scroll-list,no,one model alone,no,unfinished
+click-scroll-list-3,click-scroll-list,no,votes with itself,no,unfinished
+click-scroll-list-3,click-scroll-list,no,bigger model alone,yes,right
+click-scroll-list-3,click-scroll-list,no,asks a bigger one,no,unfinished
+click-scroll-list-3,click-scroll-list,no,round table,no,unfinished
+click-scroll-list-3,click-scroll-list,no,"same people, no talking",no,unfinished
+click-scroll-list-3,click-scroll-list,no,"round table, notebook",no,unfinished
+click-scroll-list-3,click-scroll-list,no,household,yes,right
+click-scroll-list-3,click-scroll-list,no,clicker alone,yes,right
+click-scroll-list-3,click-scroll-list,no,"clicker, manager on call",yes,right
+school-3,school,yes,one model alone,no,wrong
+school-3,school,yes,votes with itself,no,wrong
+school-3,school,yes,bigger model alone,yes,right
+school-3,school,yes,asks a bigger one,no,wrong
+school-3,school,yes,round table,no,wrong
+school-3,school,yes,"same people, no talking",no,wrong
+school-3,school,yes,"round table, notebook",no,wrong
+school-3,school,yes,household,no,wrong
+school-3,school,yes,clicker alone,yes,right
+school-3,school,yes,"clicker, manager on call",yes,right
+evening-3,evening,yes,one model alone,no,unfinished
+evening-3,evening,yes,votes with itself,no,unfinished
+evening-3,evening,yes,bigger model alone,no,wrong
+evening-3,evening,yes,asks a bigger one,no,wrong
+evening-3,evening,yes,round table,no,unfinished
+evening-3,evening,yes,"same people, no talking",no,unfinished
+evening-3,evening,yes,"round table, notebook",no,unfinished
+evening-3,evening,yes,household,no,wrong
+evening-3,evening,yes,clicker alone,no,wrong
+evening-3,evening,yes,"clicker, manager on call",no,wrong
+grid-coordinate-3,grid-coordinate,no,one model alone,no,wrong
+grid-coordinate-3,grid-coordinate,no,votes with itself,no,wrong
+grid-coordinate-3,grid-coordinate,no,bigger model alone,yes,right
+grid-coordinate-3,grid-coordinate,no,asks a bigger one,yes,right
+grid-coordinate-3,grid-coordinate,no,round table,no,wrong
+grid-coordinate-3,grid-coordinate,no,"same people, no talking",yes,right
+grid-coordinate-3,grid-coordinate,no,"round table, notebook",yes,right
+grid-coordinate-3,grid-coordinate,no,household,yes,right
+grid-coordinate-3,grid-coordinate,no,clicker alone,no,wrong
+grid-coordinate-3,grid-coordinate,no,"clicker, manager on call",yes,right
+count-shape-3,count-shape,no,one model alone,yes,right
+count-shape-3,count-shape,no,votes with itself,yes,right
+count-shape-3,count-shape,no,bigger model alone,yes,right
+count-shape-3,count-shape,no,asks a bigger one,yes,right
+count-shape-3,count-shape,no,round table,yes,right
+count-shape-3,count-shape,no,"same people, no talking",yes,right
+count-shape-3,count-shape,no,"round table, notebook",yes,right
+count-shape-3,count-shape,no,household,yes,right
+count-shape-3,count-shape,no,clicker alone,yes,right
+count-shape-3,count-shape,no,"clicker, manager on call",yes,right
+read-table-2-3,read-table-2,no,one model alone,no,wrong
+read-table-2-3,read-table-2,no,votes with itself,yes,right
+read-table-2-3,read-table-2,no,bigger model alone,yes,right
+read-table-2-3,read-table-2,no,asks a bigger one,yes,right
+read-table-2-3,read-table-2,no,round table,yes,right
+read-table-2-3,read-table-2,no,"same people, no talking",yes,right
+read-table-2-3,read-table-2,no,"round table, notebook",yes,right
+read-table-2-3,read-table-2,no,household,yes,right
+read-table-2-3,read-table-2,no,clicker alone,yes,right
+read-table-2-3,read-table-2,no,"clicker, manager on call",yes,right
+choose-date-medium-4,choose-date-medium,no,one model alone,yes,right
+choose-date-medium-4,choose-date-medium,no,votes with itself,yes,right
+choose-date-medium-4,choose-date-medium,no,bigger model alone,yes,right
+choose-date-medium-4,choose-date-medium,no,asks a bigger one,yes,right
+choose-date-medium-4,choose-date-medium,no,round table,yes,right
+choose-date-medium-4,choose-date-medium,no,"same people, no talking",yes,right
+choose-date-medium-4,choose-date-medium,no,"round table, notebook",yes,right
+choose-date-medium-4,choose-date-medium,no,household,no,unfinished
+choose-date-medium-4,choose-date-medium,no,clicker alone,yes,right
+choose-date-medium-4,choose-date-medium,no,"clicker, manager on call",yes,right
+errands-4,errands,yes,one model alone,no,wrong
+errands-4,errands,yes,votes with itself,no,wrong
+errands-4,errands,yes,bigger model alone,no,wrong
+errands-4,errands,yes,asks a bigger one,yes,right
+errands-4,errands,yes,round table,no,wrong
+errands-4,errands,yes,"same people, no talking",no,wrong
+errands-4,errands,yes,"round table, notebook",no,wrong
+errands-4,errands,yes,household,no,wrong
+errands-4,errands,yes,clicker alone,yes,right
+errands-4,errands,yes,"clicker, manager on call",yes,right
+research-4,research,yes,one model alone,yes,right
+research-4,research,yes,votes with itself,yes,right
+research-4,research,yes,bigger model alone,yes,right
+research-4,research,yes,asks a bigger one,yes,right
+research-4,research,yes,round table,yes,right
+research-4,research,yes,"same people, no talking",yes,right
+research-4,research,yes,"round table, notebook",yes,right
+research-4,research,yes,household,yes,right
+research-4,research,yes,clicker alone,yes,right
+research-4,research,yes,"clicker, manager on call",yes,right
+click-collapsible-2-4,click-collapsible-2,no,one model alone,yes,right
+click-collapsible-2-4,click-collapsible-2,no,votes with itself,yes,right
+click-collapsible-2-4,click-collapsible-2,no,bigger model alone,yes,right
+click-collapsible-2-4,click-collapsible-2,no,asks a bigger one,yes,right
+click-collapsible-2-4,click-collapsible-2,no,round table,yes,right
+click-collapsible-2-4,click-collapsible-2,no,"same people, no talking",yes,right
+click-collapsible-2-4,click-collapsible-2,no,"round table, notebook",yes,right
+click-collapsible-2-4,click-collapsible-2,no,household,yes,right
+click-collapsible-2-4,click-collapsible-2,no,clicker alone,yes,right
+click-collapsible-2-4,click-collapsible-2,no,"clicker, manager on call",yes,right
+contract-4,contract,yes,one model alone,no,wrong
+contract-4,contract,yes,votes with itself,no,wrong
+contract-4,contract,yes,bigger model alone,no,wrong
+contract-4,contract,yes,asks a bigger one,no,wrong
+contract-4,contract,yes,round table,no,wrong
+contract-4,contract,yes,"same people, no talking",no,wrong
+contract-4,contract,yes,"round table, notebook",no,wrong
+contract-4,contract,yes,household,no,unfinished
+contract-4,contract,yes,clicker alone,yes,right
+contract-4,contract,yes,"clicker, manager on call",no,unfinished
+school-4,school,yes,one model alone,no,unfinished
+school-4,school,yes,votes with itself,no,unfinished
+school-4,school,yes,bigger model alone,yes,right
+school-4,school,yes,asks a bigger one,yes,right
+school-4,school,yes,round table,no,wrong
+school-4,school,yes,"same people, no talking",no,unfinished
+school-4,school,yes,"round table, notebook",yes,right
+school-4,school,yes,household,no,wrong
+school-4,school,yes,clicker alone,yes,right
+school-4,school,yes,"clicker, manager on call",no,wrong
+trip-4,trip,yes,one model alone,no,wrong
+trip-4,trip,yes,votes with itself,no,wrong
+trip-4,trip,yes,bigger model alone,no,wrong
+trip-4,trip,yes,asks a bigger one,no,wrong
+trip-4,trip,yes,round table,no,wrong
+trip-4,trip,yes,"same people, no talking",no,wrong
+trip-4,trip,yes,"round table, notebook",no,wrong
+trip-4,trip,yes,household,no,wrong
+trip-4,trip,yes,clicker alone,no,wrong
+trip-4,trip,yes,"clicker, manager on call",no,wrong
+find-word-4,find-word,no,one model alone,no,wrong
+find-word-4,find-word,no,votes with itself,no,wrong
+find-word-4,find-word,no,bigger model alone,yes,right
+find-word-4,find-word,no,asks a bigger one,yes,right
+find-word-4,find-word,no,round table,no,wrong
+find-word-4,find-word,no,"same people, no talking",yes,right
+find-word-4,find-word,no,"round table, notebook",yes,right
+find-word-4,find-word,no,household,yes,right
+find-word-4,find-word,no,clicker alone,yes,right
+find-word-4,find-word,no,"clicker, manager on call",yes,right
+navigate-tree-4,navigate-tree,no,one model alone,yes,right
+navigate-tree-4,navigate-tree,no,votes with itself,yes,right
+navigate-tree-4,navigate-tree,no,bigger model alone,yes,right
+navigate-tree-4,navigate-tree,no,asks a bigger one,yes,right
+navigate-tree-4,navigate-tree,no,round table,yes,right
+navigate-tree-4,navigate-tree,no,"same people, no talking",yes,right
+navigate-tree-4,navigate-tree,no,"round table, notebook",yes,right
+navigate-tree-4,navigate-tree,no,household,yes,right
+navigate-tree-4,navigate-tree,no,clicker alone,yes,right
+navigate-tree-4,navigate-tree,no,"clicker, manager on call",yes,right
+email-inbox-nl-turk-4,email-inbox-nl-turk,no,one model alone,yes,right
+email-inbox-nl-turk-4,email-inbox-nl-turk,no,votes with itself,yes,right
+email-inbox-nl-turk-4,email-inbox-nl-turk,no,bigger model alone,yes,right
+email-inbox-nl-turk-4,email-inbox-nl-turk,no,asks a bigger one,yes,right
+email-inbox-nl-turk-4,email-inbox-nl-turk,no,round table,yes,right
+email-inbox-nl-turk-4,email-inbox-nl-turk,no,"same people, no talking",yes,right
+email-inbox-nl-turk-4,email-inbox-nl-turk,no,"round table, notebook",yes,right
+email-inbox-nl-turk-4,email-inbox-nl-turk,no,household,yes,right
+email-inbox-nl-turk-4,email-inbox-nl-turk,no,clicker alone,yes,right
+email-inbox-nl-turk-4,email-inbox-nl-turk,no,"clicker, manager on call",yes,right
+count-shape-4,count-shape,no,one model alone,yes,right
+count-shape-4,count-shape,no,votes with itself,yes,right
+count-shape-4,count-shape,no,bigger model alone,yes,right
+count-shape-4,count-shape,no,asks a bigger one,yes,right
+count-shape-4,count-shape,no,round table,yes,right
+count-shape-4,count-shape,no,"same people, no talking",yes,right
+count-shape-4,count-shape,no,"round table, notebook",yes,right
+count-shape-4,count-shape,no,household,yes,right
+count-shape-4,count-shape,no,clicker alone,yes,right
+count-shape-4,count-shape,no,"clicker, manager on call",no,wrong
+click-checkboxes-soft-4,click-checkboxes-soft,no,one model alone,yes,right
+click-checkboxes-soft-4,click-checkboxes-soft,no,votes with itself,yes,right
+click-checkboxes-soft-4,click-checkboxes-soft,no,bigger model alone,yes,right
+click-checkboxes-soft-4,click-checkboxes-soft,no,asks a bigger one,yes,right
+click-checkboxes-soft-4,click-checkboxes-soft,no,round table,yes,right
+click-checkboxes-soft-4,click-checkboxes-soft,no,"same people, no talking",yes,right
+click-checkboxes-soft-4,click-checkboxes-soft,no,"round table, notebook",yes,right
+click-checkboxes-soft-4,click-checkboxes-soft,no,household,yes,right
+click-checkboxes-soft-4,click-checkboxes-soft,no,clicker alone,yes,right
+click-checkboxes-soft-4,click-checkboxes-soft,no,"clicker, manager on call",yes,right
+form-sequence-2-4,form-sequence-2,no,one model alone,yes,right
+form-sequence-2-4,form-sequence-2,no,votes with itself,yes,right
+form-sequence-2-4,form-sequence-2,no,bigger model alone,yes,right
+form-sequence-2-4,form-sequence-2,no,asks a bigger one,yes,right
+form-sequence-2-4,form-sequence-2,no,round table,yes,right
+form-sequence-2-4,form-sequence-2,no,"same people, no talking",yes,right
+form-sequence-2-4,form-sequence-2,no,"round table, notebook",yes,right
+form-sequence-2-4,form-sequence-2,no,household,yes,right
+form-sequence-2-4,form-sequence-2,no,clicker alone,yes,right
+form-sequence-2-4,form-sequence-2,no,"clicker, manager on call",yes,right
+use-autocomplete-4,use-autocomplete,no,one model alone,yes,right
+use-autocomplete-4,use-autocomplete,no,votes with itself,yes,right
+use-autocomplete-4,use-autocomplete,no,bigger model alone,yes,right
+use-autocomplete-4,use-autocomplete,no,asks a bigger one,yes,right
+use-autocomplete-4,use-autocomplete,no,round table,yes,right
+use-autocomplete-4,use-autocomplete,no,"same people, no talking",yes,right
+use-autocomplete-4,use-autocomplete,no,"round table, notebook",yes,right
+use-autocomplete-4,use-autocomplete,no,household,yes,right
+use-autocomplete-4,use-autocomplete,no,clicker alone,yes,right
+use-autocomplete-4,use-autocomplete,no,"clicker, manager on call",yes,right
+social-media-some-4,social-media-some,no,one model alone,no,unfinished
+social-media-some-4,social-media-some,no,votes with itself,no,unfinished
+social-media-some-4,social-media-some,no,bigger model alone,no,wrong
+social-media-some-4,social-media-some,no,asks a bigger one,no,gave up
+social-media-some-4,social-media-some,no,round table,no,gave up
+social-media-some-4,social-media-some,no,"same people, no talking",no,unfinished
+social-media-some-4,social-media-some,no,"round table, notebook",no,gave up
+social-media-some-4,social-media-some,no,household,no,unfinished
+social-media-some-4,social-media-some,no,clicker alone,no,wrong
+social-media-some-4,social-media-some,no,"clicker, manager on call",no,unfinished
+party-4,party,yes,one model alone,no,unfinished
+party-4,party,yes,votes with itself,no,unfinished
+party-4,party,yes,bigger model alone,no,wrong
+party-4,party,yes,asks a bigger one,no,unfinished
+party-4,party,yes,round table,no,wrong
+party-4,party,yes,"same people, no talking",no,unfinished
+party-4,party,yes,"round table, notebook",no,unfinished
+party-4,party,yes,household,no,wrong
+party-4,party,yes,clicker alone,no,unfinished
+party-4,party,yes,"clicker, manager on call",no,wrong
+click-checkboxes-large-4,click-checkboxes-large,no,one model alone,yes,right
+click-checkboxes-large-4,click-checkboxes-large,no,votes with itself,yes,right
+click-checkboxes-large-4,click-checkboxes-large,no,bigger model alone,yes,right
+click-checkboxes-large-4,click-checkboxes-large,no,asks a bigger one,yes,right
+click-checkboxes-large-4,click-checkboxes-large,no,round table,yes,right
+click-checkboxes-large-4,click-checkboxes-large,no,"same people, no talking",yes,right
+click-checkboxes-large-4,click-checkboxes-large,no,"round table, notebook",yes,right
+click-checkboxes-large-4,click-checkboxes-large,no,household,no,wrong
+click-checkboxes-large-4,click-checkboxes-large,no,clicker alone,yes,right
+click-checkboxes-large-4,click-checkboxes-large,no,"clicker, manager on call",yes,right
+click-scroll-list-4,click-scroll-list,no,one model alone,yes,right
+click-scroll-list-4,click-scroll-list,no,votes with itself,yes,right
+click-scroll-list-4,click-scroll-list,no,bigger model alone,yes,right
+click-scroll-list-4,click-scroll-list,no,asks a bigger one,yes,right
+click-scroll-list-4,click-scroll-list,no,round table,yes,right
+click-scroll-list-4,click-scroll-list,no,"same people, no talking",yes,right
+click-scroll-list-4,click-scroll-list,no,"round table, notebook",yes,right
+click-scroll-list-4,click-scroll-list,no,household,yes,right
+click-scroll-list-4,click-scroll-list,no,clicker alone,yes,right
+click-scroll-list-4,click-scroll-list,no,"clicker, manager on call",yes,right
+office-4,office,yes,one model alone,no,unfinished
+office-4,office,yes,votes with itself,yes,right
+office-4,office,yes,bigger model alone,yes,right
+office-4,office,yes,asks a bigger one,yes,right
+office-4,office,yes,round table,no,unfinished
+office-4,office,yes,"same people, no talking",yes,right
+office-4,office,yes,"round table, notebook",no,unfinished
+office-4,office,yes,household,no,wrong
+office-4,office,yes,clicker alone,no,wrong
+office-4,office,yes,"clicker, manager on call",no,wrong
+journey-4,journey,yes,one model alone,no,gave up
+journey-4,journey,yes,votes with itself,no,gave up
+journey-4,journey,yes,bigger model alone,no,unfinished
+journey-4,journey,yes,asks a bigger one,no,unfinished
+journey-4,journey,yes,round table,no,wrong
+journey-4,journey,yes,"same people, no talking",no,gave up
+journey-4,journey,yes,"round table, notebook",no,wrong
+journey-4,journey,yes,household,no,wrong
+journey-4,journey,yes,clicker alone,yes,right
+journey-4,journey,yes,"clicker, manager on call",no,wrong
+files-4,files,yes,one model alone,no,unfinished
+files-4,files,yes,votes with itself,no,unfinished
+files-4,files,yes,bigger model alone,no,unfinished
+files-4,files,yes,asks a bigger one,no,unfinished
+files-4,files,yes,round table,no,unfinished
+files-4,files,yes,"same people, no talking",no,unfinished
+files-4,files,yes,"round table, notebook",no,gave up
+files-4,files,yes,household,no,unfinished
+files-4,files,yes,clicker alone,yes,right
+files-4,files,yes,"clicker, manager on call",no,wrong
+click-tab-2-hard-4,click-tab-2-hard,no,one model alone,yes,right
+click-tab-2-hard-4,click-tab-2-hard,no,votes with itself,yes,right
+click-tab-2-hard-4,click-tab-2-hard,no,bigger model alone,yes,right
+click-tab-2-hard-4,click-tab-2-hard,no,asks a bigger one,yes,right
+click-tab-2-hard-4,click-tab-2-hard,no,round table,yes,right
+click-tab-2-hard-4,click-tab-2-hard,no,"same people, no talking",yes,right
+click-tab-2-hard-4,click-tab-2-hard,no,"round table, notebook",yes,right
+click-tab-2-hard-4,click-tab-2-hard,no,household,no,gave up
+click-tab-2-hard-4,click-tab-2-hard,no,clicker alone,yes,right
+click-tab-2-hard-4,click-tab-2-hard,no,"clicker, manager on call",yes,right
+inbox-4,inbox,yes,one model alone,no,wrong
+inbox-4,inbox,yes,votes with itself,no,unfinished
+inbox-4,inbox,yes,bigger model alone,no,wrong
+inbox-4,inbox,yes,asks a bigger one,no,unfinished
+inbox-4,inbox,yes,round table,no,wrong
+inbox-4,inbox,yes,"same people, no talking",no,unfinished
+inbox-4,inbox,yes,"round table, notebook",no,wrong
+inbox-4,inbox,yes,household,no,unfinished
+inbox-4,inbox,yes,clicker alone,no,wrong
+inbox-4,inbox,yes,"clicker, manager on call",no,wrong
+order-food-4,order-food,no,one model alone,no,unfinished
+order-food-4,order-food,no,votes with itself,no,unfinished
+order-food-4,order-food,no,bigger model alone,no,unfinished
+order-food-4,order-food,no,asks a bigger one,no,unfinished
+order-food-4,order-food,no,round table,no,unfinished
+order-food-4,order-food,no,"same people, no talking",no,unfinished
+order-food-4,order-food,no,"round table, notebook",no,unfinished
+order-food-4,order-food,no,household,yes,right
+order-food-4,order-food,no,clicker alone,no,unfinished
+order-food-4,order-food,no,"clicker, manager on call",no,unfinished
+monday-4,monday,yes,one model alone,no,wrong
+monday-4,monday,yes,votes with itself,no,wrong
+monday-4,monday,yes,bigger model alone,no,gave up
+monday-4,monday,yes,asks a bigger one,no,wrong
+monday-4,monday,yes,round table,no,wrong
+monday-4,monday,yes,"same people, no talking",no,wrong
+monday-4,monday,yes,"round table, notebook",no,gave up
+monday-4,monday,yes,household,no,wrong
+monday-4,monday,yes,clicker alone,yes,right
+monday-4,monday,yes,"clicker, manager on call",yes,right
+social-media-all-4,social-media-all,no,one model alone,no,unfinished
+social-media-all-4,social-media-all,no,votes with itself,no,unfinished
+social-media-all-4,social-media-all,no,bigger model alone,no,wrong
+social-media-all-4,social-media-all,no,asks a bigger one,no,wrong
+social-media-all-4,social-media-all,no,round table,no,gave up
+social-media-all-4,social-media-all,no,"same people, no talking",no,unfinished
+social-media-all-4,social-media-all,no,"round table, notebook",no,wrong
+social-media-all-4,social-media-all,no,household,no,unfinished
+social-media-all-4,social-media-all,no,clicker alone,yes,right
+social-media-all-4,social-media-all,no,"clicker, manager on call",yes,right
+evening-4,evening,yes,one model alone,no,unfinished
+evening-4,evening,yes,votes with itself,no,unfinished
+evening-4,evening,yes,bigger model alone,no,wrong
+evening-4,evening,yes,asks a bigger one,no,wrong
+evening-4,evening,yes,round table,no,unfinished
+evening-4,evening,yes,"same people, no talking",no,unfinished
+evening-4,evening,yes,"round table, notebook",no,wrong
+evening-4,evening,yes,household,no,unfinished
+evening-4,evening,yes,clicker alone,yes,right
+evening-4,evening,yes,"clicker, manager on call",no,wrong
+search-engine-4,search-engine,no,one model alone,no,wrong
+search-engine-4,search-engine,no,votes with itself,no,wrong
+search-engine-4,search-engine,no,bigger model alone,no,wrong
+search-engine-4,search-engine,no,asks a bigger one,no,wrong
+search-engine-4,search-engine,no,round table,no,wrong
+search-engine-4,search-engine,no,"same people, no talking",no,unfinished
+search-engine-4,search-engine,no,"round table, notebook",no,wrong
+search-engine-4,search-engine,no,household,yes,right
+search-engine-4,search-engine,no,clicker alone,yes,right
+search-engine-4,search-engine,no,"clicker, manager on call",yes,right
+grid-coordinate-4,grid-coordinate,no,one model alone,no,wrong
+grid-coordinate-4,grid-coordinate,no,votes with itself,no,wrong
+grid-coordinate-4,grid-coordinate,no,bigger model alone,yes,right
+grid-coordinate-4,grid-coordinate,no,asks a bigger one,yes,right
+grid-coordinate-4,grid-coordinate,no,round table,yes,right
+grid-coordinate-4,grid-coordinate,no,"same people, no talking",no,wrong
+grid-coordinate-4,grid-coordinate,no,"round table, notebook",no,wrong
+grid-coordinate-4,grid-coordinate,no,household,yes,right
+grid-coordinate-4,grid-coordinate,no,clicker alone,yes,right
+grid-coordinate-4,grid-coordinate,no,"clicker, manager on call",no,wrong
+form-sequence-3-4,form-sequence-3,no,one model alone,no,wrong
+form-sequence-3-4,form-sequence-3,no,votes with itself,no,wrong
+form-sequence-3-4,form-sequence-3,no,bigger model alone,yes,right
+form-sequence-3-4,form-sequence-3,no,asks a bigger one,yes,right
+form-sequence-3-4,form-sequence-3,no,round table,yes,right
+form-sequence-3-4,form-sequence-3,no,"same people, no talking",no,wrong
+form-sequence-3-4,form-sequence-3,no,"round table, notebook",yes,right
+form-sequence-3-4,form-sequence-3,no,household,yes,right
+form-sequence-3-4,form-sequence-3,no,clicker alone,yes,right
+form-sequence-3-4,form-sequence-3,no,"clicker, manager on call",no,unfinished
+phone-book-4,phone-book,no,one model alone,yes,right
+phone-book-4,phone-book,no,votes with itself,yes,right
+phone-book-4,phone-book,no,bigger model alone,yes,right
+phone-book-4,phone-book,no,asks a bigger one,yes,right
+phone-book-4,phone-book,no,round table,yes,right
+phone-book-4,phone-book,no,"same people, no talking",yes,right
+phone-book-4,phone-book,no,"round table, notebook",yes,right
+phone-book-4,phone-book,no,household,yes,right
+phone-book-4,phone-book,no,clicker alone,yes,right
+phone-book-4,phone-book,no,"clicker, manager on call",no,unfinished
+buy-ticket-4,buy-ticket,no,one model alone,yes,right
+buy-ticket-4,buy-ticket,no,votes with itself,yes,right
+buy-ticket-4,buy-ticket,no,bigger model alone,yes,right
+buy-ticket-4,buy-ticket,no,asks a bigger one,yes,right
+buy-ticket-4,buy-ticket,no,round table,yes,right
+buy-ticket-4,buy-ticket,no,"same people, no talking",yes,right
+buy-ticket-4,buy-ticket,no,"round table, notebook",yes,right
+buy-ticket-4,buy-ticket,no,household,yes,right
+buy-ticket-4,buy-ticket,no,clicker alone,yes,right
+buy-ticket-4,buy-ticket,no,"clicker, manager on call",yes,right
+email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,one model alone,no,unfinished
+email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,votes with itself,yes,right
+email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,bigger model alone,yes,right
+email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,asks a bigger one,no,wrong
+email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,round table,yes,right
+email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,"same people, no talking",yes,right
+email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,"round table, notebook",yes,right
+email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,household,yes,right
+email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,clicker alone,no,unfinished
+email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,"clicker, manager on call",no,unfinished
+odd-or-even-4,odd-or-even,no,one model alone,no,wrong
+odd-or-even-4,odd-or-even,no,votes with itself,no,wrong
+odd-or-even-4,odd-or-even,no,bigger model alone,yes,right
+odd-or-even-4,odd-or-even,no,asks a bigger one,yes,right
+odd-or-even-4,odd-or-even,no,round table,yes,right
+odd-or-even-4,odd-or-even,no,"same people, no talking",no,wrong
+odd-or-even-4,odd-or-even,no,"round table, notebook",yes,right
+odd-or-even-4,odd-or-even,no,household,yes,right
+odd-or-even-4,odd-or-even,no,clicker alone,yes,right
+odd-or-even-4,odd-or-even,no,"clicker, manager on call",yes,right
+read-table-2-4,read-table-2,no,one model alone,no,wrong
+read-table-2-4,read-table-2,no,votes with itself,yes,right
+read-table-2-4,read-table-2,no,bigger model alone,yes,right
+read-table-2-4,read-table-2,no,asks a bigger one,yes,right
+read-table-2-4,read-table-2,no,round table,yes,right
+read-table-2-4,read-table-2,no,"same people, no talking",no,wrong
+read-table-2-4,read-table-2,no,"round table, notebook",yes,right
+read-table-2-4,read-table-2,no,household,yes,right
+read-table-2-4,read-table-2,no,clicker alone,yes,right
+read-table-2-4,read-table-2,no,"clicker, manager on call",yes,right
+multi-orderings-4,multi-orderings,no,one model alone,yes,right
+multi-orderings-4,multi-orderings,no,votes with itself,yes,right
+multi-orderings-4,multi-orderings,no,bigger model alone,yes,right
+multi-orderings-4,multi-orderings,no,asks a bigger one,yes,right
+multi-orderings-4,multi-orderings,no,round table,yes,right
+multi-orderings-4,multi-orderings,no,"same people, no talking",yes,right
+multi-orderings-4,multi-orderings,no,"round table, notebook",yes,right
+multi-orderings-4,multi-orderings,no,household,yes,right
+multi-orderings-4,multi-orderings,no,clicker alone,yes,right
+multi-orderings-4,multi-orderings,no,"clicker, manager on call",yes,right
+odd-or-even-5,odd-or-even,no,one model alone,no,wrong
+odd-or-even-5,odd-or-even,no,votes with itself,yes,right
+odd-or-even-5,odd-or-even,no,bigger model alone,yes,right
+odd-or-even-5,odd-or-even,no,asks a bigger one,yes,right
+odd-or-even-5,odd-or-even,no,round table,yes,right
+odd-or-even-5,odd-or-even,no,"same people, no talking",yes,right
+odd-or-even-5,odd-or-even,no,"round table, notebook",yes,right
+odd-or-even-5,odd-or-even,no,household,yes,right
+odd-or-even-5,odd-or-even,no,clicker alone,yes,right
+odd-or-even-5,odd-or-even,no,"clicker, manager on call",yes,right
+click-checkboxes-soft-5,click-checkboxes-soft,no,one model alone,yes,right
+click-checkboxes-soft-5,click-checkboxes-soft,no,votes with itself,yes,right
+click-checkboxes-soft-5,click-checkboxes-soft,no,bigger model alone,yes,right
+click-checkboxes-soft-5,click-checkboxes-soft,no,asks a bigger one,yes,right
+click-checkboxes-soft-5,click-checkboxes-soft,no,round table,yes,right
+click-checkboxes-soft-5,click-checkboxes-soft,no,"same people, no talking",yes,right
+click-checkboxes-soft-5,click-checkboxes-soft,no,"round table, notebook",no,wrong
+click-checkboxes-soft-5,click-checkboxes-soft,no,household,yes,right
+click-checkboxes-soft-5,click-checkboxes-soft,no,clicker alone,yes,right
+click-checkboxes-soft-5,click-checkboxes-soft,no,"clicker, manager on call",yes,right
+school-5,school,yes,one model alone,no,wrong
+school-5,school,yes,votes with itself,no,wrong
+school-5,school,yes,bigger model alone,yes,right
+school-5,school,yes,asks a bigger one,no,wrong
+school-5,school,yes,round table,no,wrong
+school-5,school,yes,"same people, no talking",no,wrong
+school-5,school,yes,"round table, notebook",no,wrong
+school-5,school,yes,household,yes,right
+school-5,school,yes,clicker alone,yes,right
+school-5,school,yes,"clicker, manager on call",yes,right
+form-sequence-2-5,form-sequence-2,no,one model alone,yes,right
+form-sequence-2-5,form-sequence-2,no,votes with itself,yes,right
+form-sequence-2-5,form-sequence-2,no,bigger model alone,yes,right
+form-sequence-2-5,form-sequence-2,no,asks a bigger one,yes,right
+form-sequence-2-5,form-sequence-2,no,round table,yes,right
+form-sequence-2-5,form-sequence-2,no,"same people, no talking",yes,right
+form-sequence-2-5,form-sequence-2,no,"round table, notebook",yes,right
+form-sequence-2-5,form-sequence-2,no,household,yes,right
+form-sequence-2-5,form-sequence-2,no,clicker alone,yes,right
+form-sequence-2-5,form-sequence-2,no,"clicker, manager on call",yes,right
+navigate-tree-5,navigate-tree,no,one model alone,yes,right
+navigate-tree-5,navigate-tree,no,votes with itself,yes,right
+navigate-tree-5,navigate-tree,no,bigger model alone,no,unfinished
+navigate-tree-5,navigate-tree,no,asks a bigger one,yes,right
+navigate-tree-5,navigate-tree,no,round table,yes,right
+navigate-tree-5,navigate-tree,no,"same people, no talking",yes,right
+navigate-tree-5,navigate-tree,no,"round table, notebook",yes,right
+navigate-tree-5,navigate-tree,no,household,yes,right
+navigate-tree-5,navigate-tree,no,clicker alone,yes,right
+navigate-tree-5,navigate-tree,no,"clicker, manager on call",yes,right
+email-inbox-nl-turk-5,email-inbox-nl-turk,no,one model alone,yes,right
+email-inbox-nl-turk-5,email-inbox-nl-turk,no,votes with itself,yes,right
+email-inbox-nl-turk-5,email-inbox-nl-turk,no,bigger model alone,yes,right
+email-inbox-nl-turk-5,email-inbox-nl-turk,no,asks a bigger one,yes,right
+email-inbox-nl-turk-5,email-inbox-nl-turk,no,round table,yes,right
+email-inbox-nl-turk-5,email-inbox-nl-turk,no,"same people, no talking",yes,right
+email-inbox-nl-turk-5,email-inbox-nl-turk,no,"round table, notebook",yes,right
+email-inbox-nl-turk-5,email-inbox-nl-turk,no,household,yes,right
+email-inbox-nl-turk-5,email-inbox-nl-turk,no,clicker alone,yes,right
+email-inbox-nl-turk-5,email-inbox-nl-turk,no,"clicker, manager on call",yes,right
+click-collapsible-2-5,click-collapsible-2,no,one model alone,yes,right
+click-collapsible-2-5,click-collapsible-2,no,votes with itself,yes,right
+click-collapsible-2-5,click-collapsible-2,no,bigger model alone,yes,right
+click-collapsible-2-5,click-collapsible-2,no,asks a bigger one,yes,right
+click-collapsible-2-5,click-collapsible-2,no,round table,yes,right
+click-collapsible-2-5,click-collapsible-2,no,"same people, no talking",yes,right
+click-collapsible-2-5,click-collapsible-2,no,"round table, notebook",yes,right
+click-collapsible-2-5,click-collapsible-2,no,household,yes,right
+click-collapsible-2-5,click-collapsible-2,no,clicker alone,yes,right
+click-collapsible-2-5,click-collapsible-2,no,"clicker, manager on call",yes,right
+monday-5,monday,yes,one model alone,no,wrong
+monday-5,monday,yes,votes with itself,no,wrong
+monday-5,monday,yes,bigger model alone,no,wrong
+monday-5,monday,yes,asks a bigger one,no,wrong
+monday-5,monday,yes,round table,no,wrong
+monday-5,monday,yes,"same people, no talking",no,wrong
+monday-5,monday,yes,"round table, notebook",no,wrong
+monday-5,monday,yes,household,no,wrong
+monday-5,monday,yes,clicker alone,no,unfinished
+monday-5,monday,yes,"clicker, manager on call",no,unfinished
+journey-5,journey,yes,one model alone,no,unfinished
+journey-5,journey,yes,votes with itself,no,unfinished
+journey-5,journey,yes,bigger model alone,no,wrong
+journey-5,journey,yes,asks a bigger one,no,wrong
+journey-5,journey,yes,round table,no,wrong
+journey-5,journey,yes,"same people, no talking",no,unfinished
+journey-5,journey,yes,"round table, notebook",no,wrong
+journey-5,journey,yes,household,no,wrong
+journey-5,journey,yes,clicker alone,yes,right
+journey-5,journey,yes,"clicker, manager on call",no,wrong
+order-food-5,order-food,no,one model alone,no,unfinished
+order-food-5,order-food,no,votes with itself,no,unfinished
+order-food-5,order-food,no,bigger model alone,no,unfinished
+order-food-5,order-food,no,asks a bigger one,no,unfinished
+order-food-5,order-food,no,round table,no,unfinished
+order-food-5,order-food,no,"same people, no talking",no,unfinished
+order-food-5,order-food,no,"round table, notebook",no,unfinished
+order-food-5,order-food,no,household,yes,right
+order-food-5,order-food,no,clicker alone,no,unfinished
+order-food-5,order-food,no,"clicker, manager on call",yes,right
+buy-ticket-5,buy-ticket,no,one model alone,yes,right
+buy-ticket-5,buy-ticket,no,votes with itself,yes,right
+buy-ticket-5,buy-ticket,no,bigger model alone,yes,right
+buy-ticket-5,buy-ticket,no,asks a bigger one,yes,right
+buy-ticket-5,buy-ticket,no,round table,yes,right
+buy-ticket-5,buy-ticket,no,"same people, no talking",yes,right
+buy-ticket-5,buy-ticket,no,"round table, notebook",yes,right
+buy-ticket-5,buy-ticket,no,household,yes,right
+buy-ticket-5,buy-ticket,no,clicker alone,yes,right
+buy-ticket-5,buy-ticket,no,"clicker, manager on call",yes,right
+contract-5,contract,yes,one model alone,no,wrong
+contract-5,contract,yes,votes with itself,no,wrong
+contract-5,contract,yes,bigger model alone,no,wrong
+contract-5,contract,yes,asks a bigger one,no,wrong
+contract-5,contract,yes,round table,no,wrong
+contract-5,contract,yes,"same people, no talking",no,wrong
+contract-5,contract,yes,"round table, notebook",no,wrong
+contract-5,contract,yes,household,no,unfinished
+contract-5,contract,yes,clicker alone,no,wrong
+contract-5,contract,yes,"clicker, manager on call",no,unfinished
+click-checkboxes-large-5,click-checkboxes-large,no,one model alone,yes,right
+click-checkboxes-large-5,click-checkboxes-large,no,votes with itself,yes,right
+click-checkboxes-large-5,click-checkboxes-large,no,bigger model alone,yes,right
+click-checkboxes-large-5,click-checkboxes-large,no,asks a bigger one,yes,right
+click-checkboxes-large-5,click-checkboxes-large,no,round table,yes,right
+click-checkboxes-large-5,click-checkboxes-large,no,"same people, no talking",yes,right
+click-checkboxes-large-5,click-checkboxes-large,no,"round table, notebook",yes,right
+click-checkboxes-large-5,click-checkboxes-large,no,household,yes,right
+click-checkboxes-large-5,click-checkboxes-large,no,clicker alone,yes,right
+click-checkboxes-large-5,click-checkboxes-large,no,"clicker, manager on call",yes,right
+grid-coordinate-5,grid-coordinate,no,one model alone,no,unfinished
+grid-coordinate-5,grid-coordinate,no,votes with itself,no,unfinished
+grid-coordinate-5,grid-coordinate,no,bigger model alone,yes,right
+grid-coordinate-5,grid-coordinate,no,asks a bigger one,yes,right
+grid-coordinate-5,grid-coordinate,no,round table,no,unfinished
+grid-coordinate-5,grid-coordinate,no,"same people, no talking",no,unfinished
+grid-coordinate-5,grid-coordinate,no,"round table, notebook",no,unfinished
+grid-coordinate-5,grid-coordinate,no,household,yes,right
+grid-coordinate-5,grid-coordinate,no,clicker alone,yes,right
+grid-coordinate-5,grid-coordinate,no,"clicker, manager on call",yes,right
+email-inbox-forward-nl-turk-5,email-inbox-forward-nl-turk,no,one model alone,no,unfinished
+email-inbox-forward-nl-turk-5,email-inbox-forward-nl-turk,no,votes with itself,no,wrong
+email-inbox-forward-nl-turk-5,email-inbox-forward-nl-turk,no,bigger model alone,yes,right
+email-inbox-forward-nl-turk-5,email-inbox-forward-nl-turk,no,asks a bigger one,yes,right
+email-inbox-forward-nl-turk-5,email-inbox-forward-nl-turk,no,round table,no,wrong
+email-inbox-forward-nl-turk-5,email-inbox-forward-nl-turk,no,"same people, no talking",yes,right
+email-inbox-forward-nl-turk-5,email-inbox-forward-nl-turk,no,"round table, notebook",yes,right
+email-inbox-forward-nl-turk-5,email-inbox-forward-nl-turk,no,household,yes,right
+email-inbox-forward-nl-turk-5,email-inbox-forward-nl-turk,no,clicker alone,no,wrong
+email-inbox-forward-nl-turk-5,email-inbox-forward-nl-turk,no,"clicker, manager on call",yes,right
+phone-book-5,phone-book,no,one model alone,yes,right
+phone-book-5,phone-book,no,votes with itself,yes,right
+phone-book-5,phone-book,no,bigger model alone,yes,right
+phone-book-5,phone-book,no,asks a bigger one,yes,right
+phone-book-5,phone-book,no,round table,yes,right
+phone-book-5,phone-book,no,"same people, no talking",yes,right
+phone-book-5,phone-book,no,"round table, notebook",yes,right
+phone-book-5,phone-book,no,household,yes,right
+phone-book-5,phone-book,no,clicker alone,yes,right
+phone-book-5,phone-book,no,"clicker, manager on call",yes,right
+form-sequence-3-5,form-sequence-3,no,one model alone,no,wrong
+form-sequence-3-5,form-sequence-3,no,votes with itself,no,wrong
+form-sequence-3-5,form-sequence-3,no,bigger model alone,yes,right
+form-sequence-3-5,form-sequence-3,no,asks a bigger one,yes,right
+form-sequence-3-5,form-sequence-3,no,round table,no,wrong
+form-sequence-3-5,form-sequence-3,no,"same people, no talking",no,wrong
+form-sequence-3-5,form-sequence-3,no,"round table, notebook",no,wrong
+form-sequence-3-5,form-sequence-3,no,household,yes,right
+form-sequence-3-5,form-sequence-3,no,clicker alone,yes,right
+form-sequence-3-5,form-sequence-3,no,"clicker, manager on call",yes,right
+search-engine-5,search-engine,no,one model alone,yes,right
+search-engine-5,search-engine,no,votes with itself,yes,right
+search-engine-5,search-engine,no,bigger model alone,yes,right
+search-engine-5,search-engine,no,asks a bigger one,yes,right
+search-engine-5,search-engine,no,round table,yes,right
+search-engine-5,search-engine,no,"same people, no talking",yes,right
+search-engine-5,search-engine,no,"round table, notebook",yes,right
+search-engine-5,search-engine,no,household,yes,right
+search-engine-5,search-engine,no,clicker alone,yes,right
+search-engine-5,search-engine,no,"clicker, manager on call",yes,right
+choose-date-medium-5,choose-date-medium,no,one model alone,yes,right
+choose-date-medium-5,choose-date-medium,no,votes with itself,yes,right
+choose-date-medium-5,choose-date-medium,no,bigger model alone,yes,right
+choose-date-medium-5,choose-date-medium,no,asks a bigger one,yes,right
+choose-date-medium-5,choose-date-medium,no,round table,yes,right
+choose-date-medium-5,choose-date-medium,no,"same people, no talking",yes,right
+choose-date-medium-5,choose-date-medium,no,"round table, notebook",yes,right
+choose-date-medium-5,choose-date-medium,no,household,yes,right
+choose-date-medium-5,choose-date-medium,no,clicker alone,yes,right
+choose-date-medium-5,choose-date-medium,no,"clicker, manager on call",yes,right
+find-word-5,find-word,no,one model alone,yes,right
+find-word-5,find-word,no,votes with itself,yes,right
+find-word-5,find-word,no,bigger model alone,yes,right
+find-word-5,find-word,no,asks a bigger one,yes,right
+find-word-5,find-word,no,round table,yes,right
+find-word-5,find-word,no,"same people, no talking",yes,right
+find-word-5,find-word,no,"round table, notebook",yes,right
+find-word-5,find-word,no,household,yes,right
+find-word-5,find-word,no,clicker alone,no,wrong
+find-word-5,find-word,no,"clicker, manager on call",no,wrong
+social-media-some-5,social-media-some,no,one model alone,no,unfinished
+social-media-some-5,social-media-some,no,votes with itself,no,unfinished
+social-media-some-5,social-media-some,no,bigger model alone,no,unfinished
+social-media-some-5,social-media-some,no,asks a bigger one,no,gave up
+social-media-some-5,social-media-some,no,round table,no,gave up
+social-media-some-5,social-media-some,no,"same people, no talking",no,unfinished
+social-media-some-5,social-media-some,no,"round table, notebook",no,wrong
+social-media-some-5,social-media-some,no,household,no,unfinished
+social-media-some-5,social-media-some,no,clicker alone,yes,right
+social-media-some-5,social-media-some,no,"clicker, manager on call",no,unfinished
+use-autocomplete-5,use-autocomplete,no,one model alone,yes,right
+use-autocomplete-5,use-autocomplete,no,votes with itself,yes,right
+use-autocomplete-5,use-autocomplete,no,bigger model alone,yes,right
+use-autocomplete-5,use-autocomplete,no,asks a bigger one,yes,right
+use-autocomplete-5,use-autocomplete,no,round table,yes,right
+use-autocomplete-5,use-autocomplete,no,"same people, no talking",yes,right
+use-autocomplete-5,use-autocomplete,no,"round table, notebook",yes,right
+use-autocomplete-5,use-autocomplete,no,household,yes,right
+use-autocomplete-5,use-autocomplete,no,clicker alone,yes,right
+use-autocomplete-5,use-autocomplete,no,"clicker, manager on call",yes,right
+evening-5,evening,yes,one model alone,no,unfinished
+evening-5,evening,yes,votes with itself,no,unfinished
+evening-5,evening,yes,bigger model alone,yes,right
+evening-5,evening,yes,asks a bigger one,no,wrong
+evening-5,evening,yes,round table,no,wrong
+evening-5,evening,yes,"same people, no talking",no,unfinished
+evening-5,evening,yes,"round table, notebook",no,gave up
+evening-5,evening,yes,household,no,wrong
+evening-5,evening,yes,clicker alone,no,unfinished
+evening-5,evening,yes,"clicker, manager on call",no,gave up
+inbox-5,inbox,yes,one model alone,no,unfinished
+inbox-5,inbox,yes,votes with itself,no,unfinished
+inbox-5,inbox,yes,bigger model alone,no,wrong
+inbox-5,inbox,yes,asks a bigger one,no,unfinished
+inbox-5,inbox,yes,round table,no,wrong
+inbox-5,inbox,yes,"same people, no talking",no,wrong
+inbox-5,inbox,yes,"round table, notebook",no,wrong
+inbox-5,inbox,yes,household,no,wrong
+inbox-5,inbox,yes,clicker alone,no,wrong
+inbox-5,inbox,yes,"clicker, manager on call",no,wrong
+multi-orderings-5,multi-orderings,no,one model alone,yes,right
+multi-orderings-5,multi-orderings,no,votes with itself,yes,right
+multi-orderings-5,multi-orderings,no,bigger model alone,yes,right
+multi-orderings-5,multi-orderings,no,asks a bigger one,yes,right
+multi-orderings-5,multi-orderings,no,round table,yes,right
+multi-orderings-5,multi-orderings,no,"same people, no talking",yes,right
+multi-orderings-5,multi-orderings,no,"round table, notebook",yes,right
+multi-orderings-5,multi-orderings,no,household,yes,right
+multi-orderings-5,multi-orderings,no,clicker alone,yes,right
+multi-orderings-5,multi-orderings,no,"clicker, manager on call",yes,right
+research-5,research,yes,one model alone,no,wrong
+research-5,research,yes,votes with itself,no,wrong
+research-5,research,yes,bigger model alone,no,wrong
+research-5,research,yes,asks a bigger one,no,wrong
+research-5,research,yes,round table,no,wrong
+research-5,research,yes,"same people, no talking",no,wrong
+research-5,research,yes,"round table, notebook",no,wrong
+research-5,research,yes,household,no,wrong
+research-5,research,yes,clicker alone,yes,right
+research-5,research,yes,"clicker, manager on call",no,unfinished
+files-5,files,yes,one model alone,no,unfinished
+files-5,files,yes,votes with itself,no,wrong
+files-5,files,yes,bigger model alone,no,unfinished
+files-5,files,yes,asks a bigger one,no,unfinished
+files-5,files,yes,round table,no,wrong
+files-5,files,yes,"same people, no talking",no,wrong
+files-5,files,yes,"round table, notebook",no,wrong
+files-5,files,yes,household,no,wrong
+files-5,files,yes,clicker alone,yes,right
+files-5,files,yes,"clicker, manager on call",yes,right
+party-5,party,yes,one model alone,no,wrong
+party-5,party,yes,votes with itself,no,unfinished
+party-5,party,yes,bigger model alone,no,wrong
+party-5,party,yes,asks a bigger one,no,gave up
+party-5,party,yes,round table,no,unfinished
+party-5,party,yes,"same people, no talking",no,unfinished
+party-5,party,yes,"round table, notebook",no,unfinished
+party-5,party,yes,household,no,unfinished
+party-5,party,yes,clicker alone,no,unfinished
+party-5,party,yes,"clicker, manager on call",no,wrong
+social-media-all-5,social-media-all,no,one model alone,no,gave up
+social-media-all-5,social-media-all,no,votes with itself,no,unfinished
+social-media-all-5,social-media-all,no,bigger model alone,no,wrong
+social-media-all-5,social-media-all,no,asks a bigger one,no,gave up
+social-media-all-5,social-media-all,no,round table,no,unfinished
+social-media-all-5,social-media-all,no,"same people, no talking",no,gave up
+social-media-all-5,social-media-all,no,"round table, notebook",no,gave up
+social-media-all-5,social-media-all,no,household,no,unfinished
+social-media-all-5,social-media-all,no,clicker alone,no,wrong
+social-media-all-5,social-media-all,no,"clicker, manager on call",no,unfinished
+errands-5,errands,yes,one model alone,no,wrong
+errands-5,errands,yes,votes with itself,no,wrong
+errands-5,errands,yes,bigger model alone,no,wrong
+errands-5,errands,yes,asks a bigger one,yes,right
+errands-5,errands,yes,round table,no,wrong
+errands-5,errands,yes,"same people, no talking",no,wrong
+errands-5,errands,yes,"round table, notebook",no,wrong
+errands-5,errands,yes,household,no,wrong
+errands-5,errands,yes,clicker alone,yes,right
+errands-5,errands,yes,"clicker, manager on call",yes,right
+trip-5,trip,yes,one model alone,no,wrong
+trip-5,trip,yes,votes with itself,no,wrong
+trip-5,trip,yes,bigger model alone,yes,right
+trip-5,trip,yes,asks a bigger one,yes,right
+trip-5,trip,yes,round table,no,wrong
+trip-5,trip,yes,"same people, no talking",no,wrong
+trip-5,trip,yes,"round table, notebook",no,wrong
+trip-5,trip,yes,household,yes,right
+trip-5,trip,yes,clicker alone,yes,right
+trip-5,trip,yes,"clicker, manager on call",no,wrong
+read-table-2-5,read-table-2,no,one model alone,yes,right
+read-table-2-5,read-table-2,no,votes with itself,yes,right
+read-table-2-5,read-table-2,no,bigger model alone,yes,right
+read-table-2-5,read-table-2,no,asks a bigger one,yes,right
+read-table-2-5,read-table-2,no,round table,yes,right
+read-table-2-5,read-table-2,no,"same people, no talking",yes,right
+read-table-2-5,read-table-2,no,"round table, notebook",yes,right
+read-table-2-5,read-table-2,no,household,yes,right
+read-table-2-5,read-table-2,no,clicker alone,yes,right
+read-table-2-5,read-table-2,no,"clicker, manager on call",yes,right
+count-shape-5,count-shape,no,one model alone,no,wrong
+count-shape-5,count-shape,no,votes with itself,no,wrong
+count-shape-5,count-shape,no,bigger model alone,no,wrong
+count-shape-5,count-shape,no,asks a bigger one,no,wrong
+count-shape-5,count-shape,no,round table,no,wrong
+count-shape-5,count-shape,no,"same people, no talking",no,wrong
+count-shape-5,count-shape,no,"round table, notebook",yes,right
+count-shape-5,count-shape,no,household,yes,right
+count-shape-5,count-shape,no,clicker alone,no,wrong
+count-shape-5,count-shape,no,"clicker, manager on call",yes,right
+office-5,office,yes,one model alone,yes,right
+office-5,office,yes,votes with itself,yes,right
+office-5,office,yes,bigger model alone,yes,right
+office-5,office,yes,asks a bigger one,yes,right
+office-5,office,yes,round table,yes,right
+office-5,office,yes,"same people, no talking",yes,right
+office-5,office,yes,"round table, notebook",yes,right
+office-5,office,yes,household,no,wrong
+office-5,office,yes,clicker alone,yes,right
+office-5,office,yes,"clicker, manager on call",yes,right
+click-tab-2-hard-5,click-tab-2-hard,no,one model alone,yes,right
+click-tab-2-hard-5,click-tab-2-hard,no,votes with itself,yes,right
+click-tab-2-hard-5,click-tab-2-hard,no,bigger model alone,yes,right
+click-tab-2-hard-5,click-tab-2-hard,no,asks a bigger one,yes,right
+click-tab-2-hard-5,click-tab-2-hard,no,round table,yes,right
+click-tab-2-hard-5,click-tab-2-hard,no,"same people, no talking",yes,right
+click-tab-2-hard-5,click-tab-2-hard,no,"round table, notebook",yes,right
+click-tab-2-hard-5,click-tab-2-hard,no,household,yes,right
+click-tab-2-hard-5,click-tab-2-hard,no,clicker alone,yes,right
+click-tab-2-hard-5,click-tab-2-hard,no,"clicker, manager on call",yes,right
+click-scroll-list-5,click-scroll-list,no,one model alone,no,unfinished
+click-scroll-list-5,click-scroll-list,no,votes with itself,no,unfinished
+click-scroll-list-5,click-scroll-list,no,bigger model alone,yes,right
+click-scroll-list-5,click-scroll-list,no,asks a bigger one,no,unfinished
+click-scroll-list-5,click-scroll-list,no,round table,no,unfinished
+click-scroll-list-5,click-scroll-list,no,"same people, no talking",no,unfinished
+click-scroll-list-5,click-scroll-list,no,"round table, notebook",no,unfinished
+click-scroll-list-5,click-scroll-list,no,household,yes,right
+click-scroll-list-5,click-scroll-list,no,clicker alone,yes,right
+click-scroll-list-5,click-scroll-list,no,"clicker, manager on call",yes,right

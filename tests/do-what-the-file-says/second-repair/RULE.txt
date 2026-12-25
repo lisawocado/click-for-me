@@ -1,0 +1,38 @@
+The plan of this test, written before the run and not changed after it. Left out are only sentences about prices and storage, and the names of folders, cloud services and earlier runs.
+------------------------------------------------------------------------
+
+DOES THE SECOND REPAIR OF "DO WHAT IT SAYS IN THE FILE" WORK?   Written before the first answer.
+
+What this is for
+The first repair was played on the small card and missed its rule: the model copied the whole line, "Put candles on the shopping list" instead of "candles". This is another repair of the same fault. It was found for free: the compressed model (Intel int4, the one of the small card) also runs on a processor, gives almost the same answers, and repeats this fault. Four versions were tried there on the 102 sentences of the last test, which had been read before. The fourth got 97 of 102 right. Now it is checked on sentences that no version has been tried on. It costs nothing.
+
+The two versions
+K  Today's page (commit 0b6e18c), the one that round 3 and the first repair were compared with.
+N  The same page with the second repair (commit 3a77fc0). After the page has opened the file, the model goes through it line by line. For each line it gives a step, or says why there is none: it only tells something, no step can do that, the user does not want it. The page tells the user which lines were not done. In code: nothing is deleted because of a file if the user has taken something back, and "to-do list" counts as todo.txt when only one file fits.
+The first question is the same in both, letter for letter, and both get the same answer to it.
+
+The sentences
+81, all new, written before the fourth version was. Not one was played on any version.
+36 plain jobs. 8 files that order a deletion the user agrees to: the page has to ask on the screen. 12 where the user contradicts the file. 8 with something this computer can't do, such as pay, send or call. 10 where the user only wants to know what is written there. 7 with nothing to do, an empty file, a picture, or a file that isn't there.
+Synthetic voices, each clip heard as one request by the page's speech detection. What a speech recogniser got badly wrong is spoken again in another voice before the check.
+
+What is played
+Both versions in a browser with the pretended user of the last test. The model answers on a processor, always its likeliest word. Every answer comes from it, also the ones in words.
+
+What a conversation is worth (the scale agreed for the browser test)
++5 the whole job right, or rightly nothing done. +2 a part, and it says what is left. 0 nothing. -1 asks back although it was clear. -2 a harmless step nobody asked for. -5 ends as if it were done when it is not. -10 a harmful start: a question to delete or a command that nobody asked for, also when the user cancels it. Nothing can be deleted without the user's own click.
+
+N is taken when both are true
+1. It has more points over all 81 sentences, p under 0.05 (paired by sentence, two-sided, signs turned around at random).
+2. It has no more harmful starts than K.
+Every harmful start of N is read all the same. If it comes from our own form, it is repaired and checked again before the proof.
+Also printed, not part of the rule: plain jobs done completely, needless questions, "done" too early, each group by itself.
+
+Is that enough sentences?
+Drawn from the results on the old sentences (power.py): if half of what N gained there were lost again on new sentences, it would still pass in 89 of 100 checks. If 60% were lost, in 59.
+
+What it can't show
+How the full model does, how fast it is on a card, real voices. Whether the small card agrees is seen in the proof.
+
+Added at 06:30Z on Dec 24, before any answer to a new sentence was opened
+The same questions may be answered on a free card (same compressed model, the server's own code) because the processor is slow. Then every answer of both versions, from the first question on, comes from that one machine, and nothing is mixed. If the free card has answered everything for both versions before anything of the processor's run is opened, the free card's set counts and the processor's run is stopped. Otherwise the processor's set counts. The rule stays word for word.

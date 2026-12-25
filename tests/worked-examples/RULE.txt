@@ -1,0 +1,42 @@
+The plan of this test, written before the run and not changed after it. Left out are only sentences about prices and storage, and the names of folders, cloud services and earlier runs.
+------------------------------------------------------------------------
+
+WORKED EXAMPLES FOR THE SMALL MODEL. Written before any counted job was played. Not changed afterwards.
+
+QUESTION
+Does Qwen3-Omni, which finished 79 of 180 browser jobs alone, finish more of them when a few worked examples stand in its prompt? No training, no second model.
+
+FOUR VERSIONS, the same jobs, the same page, the same questions. Only the end of the system text differs.
+  none    as it is (line-up "alone" of the team test, with the wording that belongs to the repaired page: what "more below" and "switched off" mean)
+  fixed   the same four worked examples for every page, 697 tokens
+  picked  up to four examples from a library of 30, the ones most like the page at hand, at most 760 tokens. Chosen once when a page opens, by the words, kinds of controls, button names and signs that something goes on below, that they share, rare ones counting more. No model is asked. For some pages nothing in the library is really alike; what fills the room there is close to chance.
+  filler  four short texts about bread, tides, lighthouses and bees, 688 tokens, in the same frame. It shows what more text does by itself.
+An example is one moment of a job on another page: the job, the steps so far, the controls, and then the right next step with one sentence that says why. In the words the model always gets, without the picture.
+
+WHO SOLVED THE EXAMPLES
+Qwen3.8-27B solved 10 of the 30 in an earlier run on practice jobs, a Claude model the other 20. Every one was played to its end on the page used here, and the page took it as right.
+
+HOW THE EXAMPLES ARE KEPT APART FROM THE JOBS
+1. No example comes from one of the 30 kinds of page that are judged. apart.py checks it on the machine and ends the run if it finds one.
+2. Not used either, because they are the same page under another name: twins of judged pages that differ only in their level or in a delay, and all email pages.
+3. Some library pages are relatives of judged pages, often their simpler sisters: the login form without the pop-up, read-table (judged: read-table-2), social-media (judged: social-media-all and -some). "Relative" means that a quarter or more of the page's own code also stands in a judged page. The library has 13 such pages. Two more pairs share little code but ask for much the same: enter-date with choose-date-medium, and scroll-text-2 with sign-agreement. scroll-text-2 is one of the four fixed examples, and sign-agreement is a part of 20 long jobs. So the gains are also counted for the jobs without any such page, for "fixed" and for "picked".
+4. The fixed examples were chosen knowing what the model did wrong on these kinds of page in the team test: it repeats a step that is done, presses Submit too early, doesn't scroll. So "fixed" can't show what examples do for mistakes that nobody has looked at.
+5. The jobs are new versions, made after the examples' pages were chosen. No version was played by a model before. Our hand-written rules finished every counted job through the same page and steps, so each one can be finished. For that, 14 of 374 versions were passed over (8 of click-checkboxes-large, 5 of order-food, 1 of social-media-all): they need 12 steps or more even without a mistake, and a short job has 15.
+
+JOBS
+360: ten new versions of each of the 24 short kinds and the 12 long kinds. At most 15 steps for a short job, 40 for a long one, as in the team test. The page is the corrected one (page.cjs facea0d5, words.mjs 9da097e4, run.mjs 879bb00d). Repaired before this run: pictures loaded too late, dots from earlier clicks, "the page changed" when nothing had, no scroll bars and no word that a box goes on below, switched-off fields that looked usable, an open list shown as one item, thin letters missing from the list, the open page of a result list not marked. The mail pages take a forward only with the exact name and never say so, so the job now adds "Write the name exactly as it stands here." Our rules had also read the flight times wrong, so that no job ever asked for the shortest flight; now some do. The 79 of 180 were counted on the page with these faults and other jobs, so the numbers here can't be set beside them. "none" is the comparison, in this run.
+
+THE RULE
+"fixed" helps if it finishes more jobs than "none" AND more than "filler", each with a chance below 0.025. The same for "picked". Chance: how often a lead at least as large comes out when the names of the two versions are swapped at random for each kind of page as a whole (exact, one direction, the test of the team test). 0.025 because two versions can win.
+If neither passes, the result is "not shown". It isn't called a limit of the model.
+Not part of the rule, but reported next to it: jobs ended by a wrong last click (should not be more than without examples), the time for one step (the model is chosen for its speed), words copied out of an example, unreadable answers.
+Counts without a verdict: picked against fixed, filler against none, pages with and without a relative.
+
+HOW LARGE A GAIN 360 JOBS CAN SHOW (worked out before, from the results of the team test)
+If the gain is spread over all kinds of page: a true gain of 24 jobs (7 points in 100) passes about 8 times in 10, one of 32 jobs (9 points) nearly always, one of 16 jobs (4 to 5 points) 4 times in 10. If it sits in only a quarter of the kinds, even 30 jobs more pass only 6 times in 10. No true gain passes about once in 100 for each version. Without examples the model finished only 4 of 60 long jobs in the team test, so most of a gain has to come from the short ones. A small gain, or one on few kinds of page, can be missed, and "not shown" won't mean "no gain".
+
+WHAT IT CAN'T SAY
+Typed jobs on small test pages, not spoken ones and not real websites. The 8-bit model on an L40S, not the full model. One set of examples, one form, one place in the prompt.
+
+THE RUN
+One L40S (48 GB). Once. Checks on the machine first (at most 2 minutes), then five practice jobs with each version, only to see that they are played, answered and have the right length. Ending there is 90: not used. Then the 360 jobs with all four versions at the same time, six pages each. A finished job is never played again; one that was cut off starts from its beginning. A second pair of eyes (witness.cjs) reads the page beside us. A job in which we showed or told the model something that wasn't so is broken off at that step and played again, twice at most, before anyone knows how it would have ended. If it happens three times, the job counts for none of the four versions. A request that the server refuses loses the job; with more than five of them a version gets no verdict. If the server dies, it is started again once and the missing jobs are played. After that the time for one step without other load: six other jobs for each version, one at a time. What the extra text costs is read from the counted jobs, where all versions run at the same time under the same load. A run that isn't complete gives no verdict for the versions that miss jobs. Results are saved every 8 minutes, and the machine only ends when the last copy is confirmed.

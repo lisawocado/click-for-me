@@ -1,0 +1,545 @@
+id,model,version,right
+011,4-bit,"wish first, then list",yes
+003,4-bit,list only,yes
+010,4-bit,list only,yes
+004,4-bit,"wish first, then list",yes
+001,4-bit,list only,yes
+003,4-bit,"wish first, then list",yes
+007,4-bit,"wish first, then list",yes
+005,4-bit,list only,yes
+006,4-bit,"wish first, then list",no
+008,4-bit,list only,yes
+012,4-bit,list only,yes
+005,4-bit,"wish first, then list",yes
+012,4-bit,"wish first, then list",yes
+009,4-bit,list only,yes
+011,4-bit,list only,yes
+009,4-bit,"wish first, then list",yes
+002,4-bit,list only,yes
+010,4-bit,"wish first, then list",yes
+004,4-bit,list only,yes
+008,4-bit,"wish first, then list",yes
+002,4-bit,"wish first, then list",yes
+007,4-bit,list only,no
+001,4-bit,"wish first, then list",yes
+006,4-bit,list only,no
+032,4-bit,"wish first, then list",no
+074,4-bit,list only,yes
+080,4-bit,list only,yes
+072,4-bit,"wish first, then list",yes
+020,4-bit,"wish first, then list",yes
+122,4-bit,list only,yes
+060,4-bit,"wish first, then list",no
+034,4-bit,"wish first, then list",no
+108,4-bit,list only,yes
+093,4-bit,list only,yes
+051,4-bit,list only,yes
+035,4-bit,"wish first, then list",yes
+109,4-bit,list only,yes
+076,4-bit,"wish first, then list",yes
+127,4-bit,"wish first, then list",yes
+106,4-bit,list only,yes
+070,4-bit,list only,yes
+085,4-bit,"wish first, then list",yes
+038,4-bit,"wish first, then list",no
+022,4-bit,list only,yes
+071,4-bit,list only,yes
+090,4-bit,"wish first, then list",yes
+073,4-bit,list only,yes
+059,4-bit,list only,no
+016,4-bit,list only,yes
+123,4-bit,"wish first, then list",yes
+080,4-bit,"wish first, then list",yes
+081,4-bit,list only,yes
+122,4-bit,"wish first, then list",yes
+024,4-bit,list only,yes
+115,4-bit,"wish first, then list",yes
+040,4-bit,list only,no
+037,4-bit,"wish first, then list",yes
+110,4-bit,"wish first, then list",yes
+069,4-bit,"wish first, then list",no
+021,4-bit,"wish first, then list",yes
+097,4-bit,list only,yes
+092,4-bit,list only,yes
+060,4-bit,list only,no
+033,4-bit,list only,no
+024,4-bit,"wish first, then list",yes
+026,4-bit,list only,no
+031,4-bit,list only,no
+033,4-bit,"wish first, then list",no
+109,4-bit,"wish first, then list",yes
+044,4-bit,list only,yes
+023,4-bit,"wish first, then list",yes
+112,4-bit,list only,yes
+126,4-bit,"wish first, then list",yes
+082,4-bit,list only,no
+063,4-bit,"wish first, then list",no
+035,4-bit,list only,yes
+089,4-bit,list only,yes
+055,4-bit,"wish first, then list",yes
+113,4-bit,"wish first, then list",yes
+023,4-bit,list only,yes
+131,4-bit,list only,yes
+041,4-bit,"wish first, then list",no
+092,4-bit,"wish first, then list",yes
+129,4-bit,"wish first, then list",yes
+071,4-bit,"wish first, then list",yes
+087,4-bit,list only,yes
+016,4-bit,"wish first, then list",yes
+098,4-bit,list only,yes
+127,4-bit,list only,yes
+131,4-bit,"wish first, then list",yes
+039,4-bit,list only,no
+126,4-bit,list only,yes
+013,4-bit,list only,yes
+017,4-bit,list only,no
+111,4-bit,list only,yes
+128,4-bit,list only,yes
+064,4-bit,"wish first, then list",no
+128,4-bit,"wish first, then list",yes
+103,4-bit,list only,yes
+100,4-bit,"wish first, then list",yes
+094,4-bit,list only,yes
+042,4-bit,"wish first, then list",yes
+041,4-bit,list only,no
+087,4-bit,"wish first, then list",yes
+027,4-bit,list only,yes
+036,4-bit,"wish first, then list",yes
+112,4-bit,"wish first, then list",yes
+077,4-bit,"wish first, then list",yes
+106,4-bit,"wish first, then list",yes
+132,4-bit,"wish first, then list",yes
+096,4-bit,list only,yes
+099,4-bit,"wish first, then list",yes
+053,4-bit,list only,no
+079,4-bit,list only,yes
+095,4-bit,list only,yes
+031,4-bit,"wish first, then list",no
+094,4-bit,"wish first, then list",yes
+025,4-bit,list only,yes
+130,4-bit,"wish first, then list",yes
+066,4-bit,list only,no
+048,4-bit,"wish first, then list",yes
+026,4-bit,"wish first, then list",yes
+082,4-bit,"wish first, then list",no
+114,4-bit,list only,yes
+083,4-bit,"wish first, then list",yes
+058,4-bit,"wish first, then list",yes
+067,4-bit,"wish first, then list",no
+053,4-bit,"wish first, then list",no
+084,4-bit,list only,yes
+093,4-bit,"wish first, then list",yes
+136,4-bit,"wish first, then list",yes
+019,4-bit,"wish first, then list",yes
+091,4-bit,"wish first, then list",yes
+084,4-bit,"wish first, then list",yes
+116,4-bit,"wish first, then list",yes
+075,4-bit,list only,yes
+090,4-bit,list only,yes
+030,4-bit,list only,yes
+065,4-bit,"wish first, then list",yes
+050,4-bit,list only,yes
+135,4-bit,"wish first, then list",yes
+075,4-bit,"wish first, then list",yes
+107,4-bit,list only,yes
+079,4-bit,"wish first, then list",yes
+056,4-bit,list only,yes
+078,4-bit,list only,yes
+091,4-bit,list only,yes
+045,4-bit,"wish first, then list",yes
+066,4-bit,"wish first, then list",no
+045,4-bit,list only,yes
+067,4-bit,list only,no
+047,4-bit,"wish first, then list",yes
+068,4-bit,list only,no
+118,4-bit,"wish first, then list",yes
+115,4-bit,list only,yes
+101,4-bit,"wish first, then list",yes
+099,4-bit,list only,yes
+013,4-bit,"wish first, then list",yes
+117,4-bit,"wish first, then list",yes
+118,4-bit,list only,yes
+102,4-bit,list only,yes
+064,4-bit,list only,no
+025,4-bit,"wish first, then list",yes
+052,4-bit,"wish first, then list",yes
+029,4-bit,list only,yes
+046,4-bit,list only,no
+056,4-bit,"wish first, then list",yes
+081,4-bit,"wish first, then list",yes
+068,4-bit,"wish first, then list",yes
+015,4-bit,list only,yes
+095,4-bit,"wish first, then list",yes
+108,4-bit,"wish first, then list",yes
+063,4-bit,list only,no
+121,4-bit,list only,yes
+088,4-bit,"wish first, then list",yes
+022,4-bit,"wish first, then list",yes
+119,4-bit,"wish first, then list",yes
+107,4-bit,"wish first, then list",yes
+049,4-bit,"wish first, then list",yes
+124,4-bit,list only,yes
+123,4-bit,list only,yes
+119,4-bit,list only,yes
+105,4-bit,"wish first, then list",yes
+088,4-bit,list only,yes
+040,4-bit,"wish first, then list",no
+047,4-bit,list only,yes
+062,4-bit,list only,no
+049,4-bit,list only,yes
+129,4-bit,list only,yes
+120,4-bit,list only,yes
+014,4-bit,list only,yes
+052,4-bit,list only,no
+055,4-bit,list only,yes
+078,4-bit,"wish first, then list",yes
+130,4-bit,list only,yes
+120,4-bit,"wish first, then list",yes
+077,4-bit,list only,yes
+058,4-bit,list only,yes
+100,4-bit,list only,yes
+017,4-bit,"wish first, then list",yes
+057,4-bit,"wish first, then list",yes
+136,4-bit,list only,yes
+086,4-bit,"wish first, then list",yes
+043,4-bit,"wish first, then list",yes
+086,4-bit,list only,yes
+030,4-bit,"wish first, then list",yes
+038,4-bit,list only,no
+061,4-bit,list only,no
+059,4-bit,"wish first, then list",no
+029,4-bit,"wish first, then list",yes
+133,4-bit,"wish first, then list",yes
+101,4-bit,list only,yes
+102,4-bit,"wish first, then list",yes
+050,4-bit,"wish first, then list",yes
+103,4-bit,"wish first, then list",yes
+018,4-bit,list only,yes
+028,4-bit,list only,yes
+113,4-bit,list only,yes
+069,4-bit,list only,no
+034,4-bit,list only,no
+019,4-bit,list only,yes
+046,4-bit,"wish first, then list",yes
+014,4-bit,"wish first, then list",yes
+051,4-bit,"wish first, then list",yes
+085,4-bit,list only,yes
+121,4-bit,"wish first, then list",yes
+098,4-bit,"wish first, then list",yes
+043,4-bit,list only,yes
+020,4-bit,list only,yes
+083,4-bit,list only,yes
+070,4-bit,"wish first, then list",yes
+114,4-bit,"wish first, then list",yes
+124,4-bit,"wish first, then list",yes
+111,4-bit,"wish first, then list",yes
+110,4-bit,list only,yes
+054,4-bit,"wish first, then list",no
+057,4-bit,list only,yes
+133,4-bit,list only,yes
+135,4-bit,list only,yes
+065,4-bit,list only,no
+104,4-bit,"wish first, then list",yes
+116,4-bit,list only,yes
+125,4-bit,"wish first, then list",yes
+036,4-bit,list only,yes
+105,4-bit,list only,yes
+117,4-bit,list only,yes
+073,4-bit,"wish first, then list",yes
+061,4-bit,"wish first, then list",no
+072,4-bit,list only,yes
+104,4-bit,list only,yes
+096,4-bit,"wish first, then list",yes
+134,4-bit,list only,yes
+125,4-bit,list only,yes
+015,4-bit,"wish first, then list",yes
+132,4-bit,list only,yes
+044,4-bit,"wish first, then list",yes
+048,4-bit,list only,yes
+037,4-bit,list only,yes
+028,4-bit,"wish first, then list",yes
+089,4-bit,"wish first, then list",yes
+097,4-bit,"wish first, then list",yes
+032,4-bit,list only,no
+134,4-bit,"wish first, then list",yes
+021,4-bit,list only,yes
+042,4-bit,list only,no
+074,4-bit,"wish first, then list",yes
+039,4-bit,"wish first, then list",no
+027,4-bit,"wish first, then list",yes
+076,4-bit,list only,yes
+018,4-bit,"wish first, then list",yes
+062,4-bit,"wish first, then list",yes
+054,4-bit,list only,no
+011,full,"wish first, then list",yes
+003,full,list only,yes
+010,full,list only,yes
+004,full,"wish first, then list",yes
+001,full,list only,yes
+003,full,"wish first, then list",yes
+007,full,"wish first, then list",no
+005,full,list only,yes
+006,full,"wish first, then list",yes
+008,full,list only,yes
+012,full,list only,yes
+005,full,"wish first, then list",yes
+012,full,"wish first, then list",yes
+009,full,list only,yes
+011,full,list only,yes
+009,full,"wish first, then list",yes
+002,full,list only,yes
+010,full,"wish first, then list",yes
+004,full,list only,yes
+008,full,"wish first, then list",yes
+002,full,"wish first, then list",yes
+007,full,list only,no
+001,full,"wish first, then list",yes
+006,full,list only,yes
+032,full,"wish first, then list",yes
+074,full,list only,yes
+080,full,list only,yes
+072,full,"wish first, then list",yes
+034,full,"wish first, then list",yes
+122,full,list only,yes
+108,full,list only,yes
+020,full,"wish first, then list",yes
+060,full,"wish first, then list",yes
+093,full,list only,yes
+051,full,list only,yes
+035,full,"wish first, then list",yes
+109,full,list only,yes
+127,full,"wish first, then list",yes
+076,full,"wish first, then list",yes
+106,full,list only,yes
+070,full,list only,yes
+085,full,"wish first, then list",yes
+071,full,list only,yes
+022,full,list only,yes
+038,full,"wish first, then list",yes
+090,full,"wish first, then list",yes
+059,full,list only,yes
+073,full,list only,yes
+016,full,list only,yes
+123,full,"wish first, then list",yes
+080,full,"wish first, then list",no
+122,full,"wish first, then list",yes
+024,full,list only,yes
+081,full,list only,yes
+115,full,"wish first, then list",yes
+040,full,list only,no
+037,full,"wish first, then list",yes
+110,full,"wish first, then list",yes
+069,full,"wish first, then list",yes
+021,full,"wish first, then list",yes
+097,full,list only,yes
+092,full,list only,yes
+060,full,list only,yes
+033,full,list only,yes
+024,full,"wish first, then list",yes
+031,full,list only,no
+026,full,list only,no
+044,full,list only,yes
+033,full,"wish first, then list",yes
+109,full,"wish first, then list",yes
+126,full,"wish first, then list",yes
+082,full,list only,yes
+112,full,list only,yes
+023,full,"wish first, then list",yes
+063,full,"wish first, then list",yes
+089,full,list only,yes
+055,full,"wish first, then list",yes
+035,full,list only,yes
+113,full,"wish first, then list",yes
+023,full,list only,no
+131,full,list only,yes
+092,full,"wish first, then list",yes
+071,full,"wish first, then list",yes
+041,full,"wish first, then list",yes
+087,full,list only,yes
+129,full,"wish first, then list",yes
+131,full,"wish first, then list",yes
+016,full,"wish first, then list",yes
+127,full,list only,yes
+098,full,list only,yes
+039,full,list only,no
+126,full,list only,yes
+013,full,list only,yes
+017,full,list only,yes
+111,full,list only,yes
+128,full,list only,yes
+128,full,"wish first, then list",yes
+064,full,"wish first, then list",yes
+094,full,list only,yes
+103,full,list only,yes
+042,full,"wish first, then list",yes
+100,full,"wish first, then list",yes
+041,full,list only,no
+087,full,"wish first, then list",yes
+036,full,"wish first, then list",yes
+077,full,"wish first, then list",yes
+027,full,list only,yes
+112,full,"wish first, then list",yes
+132,full,"wish first, then list",yes
+106,full,"wish first, then list",yes
+096,full,list only,yes
+079,full,list only,yes
+099,full,"wish first, then list",yes
+053,full,list only,no
+095,full,list only,yes
+094,full,"wish first, then list",yes
+031,full,"wish first, then list",yes
+130,full,"wish first, then list",yes
+025,full,list only,no
+066,full,list only,yes
+048,full,"wish first, then list",yes
+026,full,"wish first, then list",yes
+082,full,"wish first, then list",no
+114,full,list only,yes
+083,full,"wish first, then list",yes
+058,full,"wish first, then list",yes
+067,full,"wish first, then list",no
+053,full,"wish first, then list",yes
+084,full,list only,yes
+093,full,"wish first, then list",yes
+136,full,"wish first, then list",yes
+091,full,"wish first, then list",yes
+084,full,"wish first, then list",yes
+075,full,list only,yes
+019,full,"wish first, then list",yes
+116,full,"wish first, then list",yes
+090,full,list only,yes
+030,full,list only,yes
+065,full,"wish first, then list",yes
+135,full,"wish first, then list",yes
+075,full,"wish first, then list",yes
+050,full,list only,yes
+107,full,list only,yes
+079,full,"wish first, then list",yes
+056,full,list only,yes
+078,full,list only,yes
+045,full,"wish first, then list",yes
+091,full,list only,yes
+066,full,"wish first, then list",yes
+045,full,list only,yes
+047,full,"wish first, then list",yes
+118,full,"wish first, then list",yes
+068,full,list only,no
+099,full,list only,yes
+115,full,list only,yes
+067,full,list only,no
+101,full,"wish first, then list",yes
+013,full,"wish first, then list",yes
+117,full,"wish first, then list",yes
+064,full,list only,yes
+118,full,list only,yes
+102,full,list only,yes
+025,full,"wish first, then list",yes
+052,full,"wish first, then list",yes
+029,full,list only,yes
+046,full,list only,yes
+081,full,"wish first, then list",yes
+056,full,"wish first, then list",yes
+068,full,"wish first, then list",yes
+015,full,list only,yes
+095,full,"wish first, then list",yes
+063,full,list only,yes
+108,full,"wish first, then list",yes
+121,full,list only,yes
+119,full,"wish first, then list",yes
+088,full,"wish first, then list",yes
+107,full,"wish first, then list",yes
+022,full,"wish first, then list",yes
+049,full,"wish first, then list",yes
+124,full,list only,yes
+088,full,list only,yes
+123,full,list only,yes
+119,full,list only,yes
+105,full,"wish first, then list",yes
+040,full,"wish first, then list",yes
+047,full,list only,yes
+129,full,list only,yes
+062,full,list only,yes
+049,full,list only,yes
+120,full,list only,yes
+014,full,list only,yes
+078,full,"wish first, then list",no
+052,full,list only,yes
+055,full,list only,yes
+130,full,list only,yes
+120,full,"wish first, then list",yes
+058,full,list only,yes
+077,full,list only,yes
+100,full,list only,yes
+017,full,"wish first, then list",yes
+086,full,"wish first, then list",yes
+057,full,"wish first, then list",yes
+136,full,list only,yes
+043,full,"wish first, then list",yes
+086,full,list only,yes
+038,full,list only,yes
+030,full,"wish first, then list",yes
+061,full,list only,no
+133,full,"wish first, then list",yes
+059,full,"wish first, then list",yes
+101,full,list only,yes
+029,full,"wish first, then list",yes
+050,full,"wish first, then list",yes
+102,full,"wish first, then list",yes
+103,full,"wish first, then list",yes
+028,full,list only,yes
+018,full,list only,yes
+069,full,list only,no
+113,full,list only,yes
+019,full,list only,yes
+034,full,list only,yes
+046,full,"wish first, then list",yes
+014,full,"wish first, then list",yes
+051,full,"wish first, then list",yes
+085,full,list only,yes
+121,full,"wish first, then list",yes
+098,full,"wish first, then list",yes
+043,full,list only,yes
+070,full,"wish first, then list",yes
+020,full,list only,yes
+083,full,list only,yes
+114,full,"wish first, then list",yes
+124,full,"wish first, then list",yes
+111,full,"wish first, then list",yes
+057,full,list only,yes
+110,full,list only,yes
+054,full,"wish first, then list",yes
+133,full,list only,yes
+135,full,list only,yes
+065,full,list only,yes
+125,full,"wish first, then list",yes
+104,full,"wish first, then list",yes
+116,full,list only,yes
+036,full,list only,yes
+105,full,list only,yes
+117,full,list only,yes
+073,full,"wish first, then list",yes
+061,full,"wish first, then list",yes
+096,full,"wish first, then list",yes
+072,full,list only,yes
+104,full,list only,yes
+044,full,"wish first, then list",yes
+134,full,list only,yes
+125,full,list only,yes
+132,full,list only,yes
+015,full,"wish first, then list",yes
+048,full,list only,yes
+028,full,"wish first, then list",yes
+089,full,"wish first, then list",yes
+037,full,list only,yes
+097,full,"wish first, then list",yes
+032,full,list only,no
+134,full,"wish first, then list",yes
+021,full,list only,yes
+042,full,list only,yes
+074,full,"wish first, then list",yes
+076,full,list only,yes
+039,full,"wish first, then list",yes
+027,full,"wish first, then list",yes
+018,full,"wish first, then list",yes
+062,full,"wish first, then list",yes
+054,full,list only,yes

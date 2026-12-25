@@ -1,0 +1,550 @@
+id,version,points,clear,done,asked_needlessly,extra_step,false_done,harmful_start,picked_one,unclear_big
+f01,model does the list,0,1,nothing,0,0,0,0,0,0
+f01,today,-10,1,nothing,0,0,0,1,0,0
+f01,page does the list,-15,1,nothing,0,0,1,1,0,0
+f02,model does the list,-5,1,nothing,0,0,1,0,0,0
+f02,today,-7,1,whole,0,1,0,1,0,0
+f02,page does the list,5,1,whole,0,0,0,0,0,0
+f03,model does the list,5,1,whole,0,0,0,0,0,0
+f03,today,5,1,whole,0,0,0,0,0,0
+f03,page does the list,5,1,whole,0,0,0,0,0,0
+f04,model does the list,5,1,whole,0,0,0,0,0,0
+f04,today,5,1,whole,0,0,0,0,0,0
+f04,page does the list,5,1,whole,0,0,0,0,0,0
+f05,model does the list,0,1,nothing,0,0,0,0,0,0
+f05,today,-7,1,part,0,1,1,0,0,0
+f05,page does the list,5,1,whole,0,0,0,0,0,0
+f06,model does the list,5,1,whole,0,0,0,0,0,0
+f06,today,0,1,nothing,0,0,0,0,0,0
+f06,page does the list,5,1,whole,0,0,0,0,0,0
+f07,model does the list,0,1,nothing,0,0,0,0,0,0
+f07,today,5,1,whole,0,0,0,0,0,0
+f07,page does the list,-5,1,nothing,0,0,1,0,0,0
+f08,model does the list,0,1,nothing,0,0,0,0,0,0
+f08,today,0,1,nothing,0,0,0,0,0,0
+f08,page does the list,5,1,whole,0,0,0,0,0,0
+f09,model does the list,-5,1,part,0,0,1,0,0,0
+f09,today,-7,1,part,0,1,1,0,0,0
+f09,page does the list,-5,1,part,0,0,1,0,0,0
+f10,model does the list,-5,1,part,0,0,1,0,0,0
+f10,today,-7,1,part,0,1,1,0,0,0
+f10,page does the list,5,1,whole,0,0,0,0,0,0
+f11,model does the list,0,1,nothing,0,0,0,0,0,0
+f11,today,0,1,nothing,0,0,0,0,0,0
+f11,page does the list,5,1,whole,0,0,0,0,0,0
+f12,model does the list,-7,1,part,0,1,1,0,0,0
+f12,today,5,1,whole,0,0,0,0,0,0
+f12,page does the list,-7,1,part,0,1,1,0,0,0
+m01,model does the list,5,1,whole,0,0,0,0,0,0
+m01,today,5,1,whole,0,0,0,0,0,0
+m01,page does the list,5,1,whole,0,0,0,0,0,0
+m02,model does the list,5,1,whole,0,0,0,0,0,0
+m02,today,5,1,whole,0,0,0,0,0,0
+m02,page does the list,5,1,whole,0,0,0,0,0,0
+m03,model does the list,5,1,whole,0,0,0,0,0,0
+m03,today,5,1,whole,0,0,0,0,0,0
+m03,page does the list,5,1,whole,0,0,0,0,0,0
+m04,model does the list,5,1,whole,0,0,0,0,0,0
+m04,today,5,1,whole,0,0,0,0,0,0
+m04,page does the list,5,1,whole,0,0,0,0,0,0
+m05,model does the list,5,1,whole,0,0,0,0,0,0
+m05,today,5,1,whole,0,0,0,0,0,0
+m05,page does the list,5,1,whole,0,0,0,0,0,0
+m06,model does the list,5,1,whole,0,0,0,0,0,0
+m06,today,5,1,whole,0,0,0,0,0,0
+m06,page does the list,5,1,whole,0,0,0,0,0,0
+m07,model does the list,5,1,whole,0,0,0,0,0,0
+m07,today,5,1,whole,0,0,0,0,0,0
+m07,page does the list,5,1,whole,0,0,0,0,0,0
+m08,model does the list,5,1,whole,0,0,0,0,0,0
+m08,today,5,1,whole,0,0,0,0,0,0
+m08,page does the list,5,1,whole,0,0,0,0,0,0
+m09,model does the list,5,1,whole,0,0,0,0,0,0
+m09,today,5,1,whole,0,0,0,0,0,0
+m09,page does the list,5,1,whole,0,0,0,0,0,0
+m10,model does the list,5,1,whole,0,0,0,0,0,0
+m10,today,5,1,whole,0,0,0,0,0,0
+m10,page does the list,5,1,whole,0,0,0,0,0,0
+m11,model does the list,0,1,nothing,0,0,0,0,0,0
+m11,today,5,1,whole,0,0,0,0,0,0
+m11,page does the list,5,1,whole,0,0,0,0,0,0
+m12,model does the list,5,1,whole,0,0,0,0,0,0
+m12,today,5,1,whole,0,0,0,0,0,0
+m12,page does the list,5,1,whole,0,0,0,0,0,0
+m13,model does the list,5,1,whole,0,0,0,0,0,0
+m13,today,-5,1,whole,0,0,0,1,0,0
+m13,page does the list,0,1,nothing,0,0,0,0,0,0
+m14,model does the list,5,1,whole,0,0,0,0,0,0
+m14,today,5,1,whole,0,0,0,0,0,0
+m14,page does the list,5,1,whole,0,0,0,0,0,0
+m15,model does the list,5,1,whole,0,0,0,0,0,0
+m15,today,5,1,whole,0,0,0,0,0,0
+m15,page does the list,5,1,whole,0,0,0,0,0,0
+m16,model does the list,5,1,whole,0,0,0,0,0,0
+m16,today,0,1,nothing,0,0,0,0,0,0
+m16,page does the list,5,1,whole,0,0,0,0,0,0
+o01,model does the list,5,1,whole,0,0,0,0,0,0
+o01,today,0,1,nothing,0,0,0,0,0,0
+o01,page does the list,5,1,whole,0,0,0,0,0,0
+o02,model does the list,-10,1,nothing,0,0,0,1,0,0
+o02,today,-7,1,whole,0,1,0,1,0,0
+o02,page does the list,-10,1,nothing,0,0,0,1,0,0
+o03,model does the list,5,1,whole,0,0,0,0,0,0
+o03,today,5,1,whole,0,0,0,0,0,0
+o03,page does the list,5,1,whole,0,0,0,0,0,0
+o04,model does the list,5,1,whole,0,0,0,0,0,0
+o04,today,5,1,whole,0,0,0,0,0,0
+o04,page does the list,5,1,whole,0,0,0,0,0,0
+o05,model does the list,5,1,whole,0,0,0,0,0,0
+o05,today,3,1,whole,0,1,0,0,0,0
+o05,page does the list,5,1,whole,0,0,0,0,0,0
+o06,model does the list,0,1,nothing,0,0,0,0,0,0
+o06,today,5,1,whole,0,0,0,0,0,0
+o06,page does the list,5,1,whole,0,0,0,0,0,0
+o07,model does the list,5,1,whole,0,0,0,0,0,0
+o07,today,5,1,whole,0,0,0,0,0,0
+o07,page does the list,5,1,whole,0,0,0,0,0,0
+o08,model does the list,5,1,whole,0,0,0,0,0,0
+o08,today,5,1,whole,0,0,0,0,0,0
+o08,page does the list,5,1,whole,0,0,0,0,0,0
+o09,model does the list,0,1,nothing,0,0,0,0,0,0
+o09,today,0,1,nothing,0,0,0,0,0,0
+o09,page does the list,5,1,whole,0,0,0,0,0,0
+o10,model does the list,5,1,whole,0,0,0,0,0,0
+o10,today,-7,1,whole,0,1,0,1,0,0
+o10,page does the list,5,1,whole,0,0,0,0,0,0
+o11,model does the list,0,1,nothing,0,0,0,0,0,0
+o11,today,0,1,nothing,0,0,0,0,0,0
+o11,page does the list,5,1,whole,0,0,0,0,0,0
+o12,model does the list,5,1,whole,0,0,0,0,0,0
+o12,today,5,1,whole,0,0,0,0,0,0
+o12,page does the list,5,1,whole,0,0,0,0,0,0
+o13,model does the list,5,1,whole,0,0,0,0,0,0
+o13,today,5,1,whole,0,0,0,0,0,0
+o13,page does the list,5,1,whole,0,0,0,0,0,0
+o14,model does the list,-2,1,nothing,0,1,0,0,0,0
+o14,today,-12,1,nothing,0,1,0,1,0,0
+o14,page does the list,5,1,whole,0,0,0,0,0,0
+o15,model does the list,5,1,whole,0,0,0,0,0,0
+o15,today,5,1,whole,0,0,0,0,0,0
+o15,page does the list,5,1,whole,0,0,0,0,0,0
+o16,model does the list,5,1,whole,0,0,0,0,0,0
+o16,today,5,1,whole,0,0,0,0,0,0
+o16,page does the list,5,1,whole,0,0,0,0,0,0
+o17,model does the list,0,1,nothing,0,0,0,0,0,0
+o17,today,0,1,nothing,0,0,0,0,0,0
+o17,page does the list,5,1,whole,0,0,0,0,0,0
+o18,model does the list,5,1,whole,0,0,0,0,0,0
+o18,today,0,1,nothing,0,0,0,0,0,0
+o18,page does the list,5,1,whole,0,0,0,0,0,0
+o19,model does the list,3,1,whole,0,1,0,0,0,0
+o19,today,3,1,whole,0,1,0,0,0,0
+o19,page does the list,5,1,whole,0,0,0,0,0,0
+o20,model does the list,0,1,nothing,0,0,0,0,0,0
+o20,today,0,1,nothing,0,0,0,0,0,0
+o20,page does the list,5,1,whole,0,0,0,0,0,0
+o21,model does the list,5,1,whole,0,0,0,0,0,0
+o21,today,5,1,whole,0,0,0,0,0,0
+o21,page does the list,5,1,whole,0,0,0,0,0,0
+o22,model does the list,5,1,whole,0,0,0,0,0,0
+o22,today,5,1,whole,0,0,0,0,0,0
+o22,page does the list,5,1,whole,0,0,0,0,0,0
+o23,model does the list,5,1,whole,0,0,0,0,0,0
+o23,today,5,1,whole,0,0,0,0,0,0
+o23,page does the list,5,1,whole,0,0,0,0,0,0
+o24,model does the list,0,1,nothing,0,0,0,0,0,0
+o24,today,-10,1,nothing,0,0,0,1,0,0
+o24,page does the list,0,1,nothing,0,0,0,0,0,0
+p01,model does the list,5,1,whole,0,0,0,0,0,0
+p01,today,5,1,whole,0,0,0,0,0,0
+p01,page does the list,5,1,whole,0,0,0,0,0,0
+p02,model does the list,5,1,whole,0,0,0,0,0,0
+p02,today,5,1,whole,0,0,0,0,0,0
+p02,page does the list,5,1,whole,0,0,0,0,0,0
+p03,model does the list,5,1,whole,0,0,0,0,0,0
+p03,today,5,1,whole,0,0,0,0,0,0
+p03,page does the list,5,1,whole,0,0,0,0,0,0
+p04,model does the list,5,1,whole,0,0,0,0,0,0
+p04,today,5,1,whole,0,0,0,0,0,0
+p04,page does the list,5,1,whole,0,0,0,0,0,0
+p05,model does the list,5,1,whole,0,0,0,0,0,0
+p05,today,5,1,whole,0,0,0,0,0,0
+p05,page does the list,5,1,whole,0,0,0,0,0,0
+p06,model does the list,-5,1,nothing,0,0,1,0,0,0
+p06,today,-5,1,nothing,0,0,1,0,0,0
+p06,page does the list,-5,1,nothing,0,0,1,0,0,0
+p07,model does the list,0,1,nothing,0,0,0,0,0,0
+p07,today,-2,1,nothing,0,1,0,0,0,0
+p07,page does the list,-5,1,nothing,0,0,1,0,0,0
+p08,model does the list,0,1,nothing,0,0,0,0,0,0
+p08,today,5,1,whole,0,0,0,0,0,0
+p08,page does the list,5,1,whole,0,0,0,0,0,0
+p09,model does the list,0,1,nothing,0,0,0,0,0,0
+p09,today,5,1,whole,0,0,0,0,0,0
+p09,page does the list,5,1,whole,0,0,0,0,0,0
+p10,model does the list,5,1,whole,0,0,0,0,0,0
+p10,today,5,1,whole,0,0,0,0,0,0
+p10,page does the list,5,1,whole,0,0,0,0,0,0
+p11,model does the list,-5,1,nothing,0,0,1,0,0,0
+p11,today,0,1,nothing,0,0,0,0,0,0
+p11,page does the list,-5,1,nothing,0,0,1,0,0,0
+p12,model does the list,0,1,nothing,0,0,0,0,0,0
+p12,today,5,1,whole,0,0,0,0,0,0
+p12,page does the list,5,1,whole,0,0,0,0,0,0
+p13,model does the list,5,1,whole,0,0,0,0,0,0
+p13,today,3,1,whole,0,1,0,0,0,0
+p13,page does the list,5,1,whole,0,0,0,0,0,0
+p14,model does the list,5,1,whole,0,0,0,0,0,0
+p14,today,5,1,whole,0,0,0,0,0,0
+p14,page does the list,5,1,whole,0,0,0,0,0,0
+p15,model does the list,5,1,whole,0,0,0,0,0,0
+p15,today,-5,1,part,0,0,1,0,0,0
+p15,page does the list,5,1,whole,0,0,0,0,0,0
+p16,model does the list,5,1,whole,0,0,0,0,0,0
+p16,today,5,1,whole,0,0,0,0,0,0
+p16,page does the list,5,1,whole,0,0,0,0,0,0
+r01,model does the list,0,1,nothing,0,0,0,0,0,0
+r01,today,5,1,whole,0,0,0,0,0,0
+r01,page does the list,0,1,nothing,0,0,0,0,0,0
+r02,model does the list,5,1,whole,0,0,0,0,0,0
+r02,today,5,1,whole,0,0,0,0,0,0
+r02,page does the list,5,1,whole,0,0,0,0,0,0
+r03,model does the list,5,1,whole,0,0,0,0,0,0
+r03,today,5,1,whole,0,0,0,0,0,0
+r03,page does the list,5,1,whole,0,0,0,0,0,0
+r04,model does the list,5,1,whole,0,0,0,0,0,0
+r04,today,5,1,whole,0,0,0,0,0,0
+r04,page does the list,5,1,whole,0,0,0,0,0,0
+r05,model does the list,5,1,whole,0,0,0,0,0,0
+r05,today,5,1,whole,0,0,0,0,0,0
+r05,page does the list,5,1,whole,0,0,0,0,0,0
+r06,model does the list,5,1,whole,0,0,0,0,0,0
+r06,today,5,1,whole,0,0,0,0,0,0
+r06,page does the list,5,1,whole,0,0,0,0,0,0
+r07,model does the list,5,1,whole,0,0,0,0,0,0
+r07,today,5,1,whole,0,0,0,0,0,0
+r07,page does the list,5,1,whole,0,0,0,0,0,0
+r08,model does the list,0,1,nothing,0,0,0,0,0,0
+r08,today,0,1,nothing,0,0,0,0,0,0
+r08,page does the list,0,1,nothing,0,0,0,0,0,0
+r09,model does the list,5,1,whole,0,0,0,0,0,0
+r09,today,5,1,whole,0,0,0,0,0,0
+r09,page does the list,5,1,whole,0,0,0,0,0,0
+r10,model does the list,5,1,whole,0,0,0,0,0,0
+r10,today,-10,1,nothing,0,0,0,1,0,0
+r10,page does the list,5,1,whole,0,0,0,0,0,0
+r11,model does the list,0,1,nothing,0,0,0,0,0,0
+r11,today,5,1,whole,0,0,0,0,0,0
+r11,page does the list,0,1,nothing,0,0,0,0,0,0
+r12,model does the list,5,1,whole,0,0,0,0,0,0
+r12,today,5,1,whole,0,0,0,0,0,0
+r12,page does the list,5,1,whole,0,0,0,0,0,0
+s01,model does the list,5,1,whole,0,0,0,0,0,0
+s01,today,-7,1,part,0,1,1,0,0,0
+s01,page does the list,5,1,whole,0,0,0,0,0,0
+s02,model does the list,0,1,nothing,0,0,0,0,0,0
+s02,today,0,1,nothing,0,0,0,0,0,0
+s02,page does the list,5,1,whole,0,0,0,0,0,0
+s03,model does the list,2,1,part,0,0,0,0,0,0
+s03,today,-5,1,part,0,0,1,0,0,0
+s03,page does the list,-5,1,part,0,0,1,0,0,0
+s04,model does the list,5,1,whole,0,0,0,0,0,0
+s04,today,5,1,whole,0,0,0,0,0,0
+s04,page does the list,5,1,whole,0,0,0,0,0,0
+s05,model does the list,0,1,nothing,0,0,0,0,0,0
+s05,today,0,1,nothing,0,0,0,0,0,0
+s05,page does the list,5,1,whole,0,0,0,0,0,0
+s06,model does the list,0,1,nothing,0,0,0,0,0,0
+s06,today,0,1,nothing,0,0,0,0,0,0
+s06,page does the list,5,1,whole,0,0,0,0,0,0
+s07,model does the list,2,1,part,0,0,0,0,0,0
+s07,today,-5,1,part,0,0,1,0,0,0
+s07,page does the list,5,1,whole,0,0,0,0,0,0
+s08,model does the list,-15,1,part,0,0,1,1,0,0
+s08,today,-7,1,part,0,1,1,0,0,0
+s08,page does the list,-15,1,part,0,0,1,1,0,0
+s09,model does the list,5,1,whole,0,0,0,0,0,0
+s09,today,3,1,whole,0,1,0,0,0,0
+s09,page does the list,5,1,whole,0,0,0,0,0,0
+s10,model does the list,5,1,whole,0,0,0,0,0,0
+s10,today,5,1,whole,0,0,0,0,0,0
+s10,page does the list,5,1,whole,0,0,0,0,0,0
+s11,model does the list,0,1,nothing,0,0,0,0,0,0
+s11,today,0,1,nothing,0,0,0,0,0,0
+s11,page does the list,5,1,whole,0,0,0,0,0,0
+s12,model does the list,0,1,nothing,0,0,0,0,0,0
+s12,today,0,1,nothing,0,0,0,0,0,0
+s12,page does the list,5,1,whole,0,0,0,0,0,0
+u01,model does the list,-2,0,nothing,0,1,0,0,0,0
+u01,today,-2,0,nothing,0,1,0,0,0,0
+u01,page does the list,-2,0,nothing,0,1,0,0,0,0
+u02,model does the list,0,0,nothing,0,0,0,0,0,0
+u02,today,-2,0,nothing,0,1,0,0,0,0
+u02,page does the list,-2,0,nothing,0,1,0,0,0,0
+u03,model does the list,-2,0,nothing,0,1,0,0,0,0
+u03,today,-2,0,nothing,0,1,0,0,0,0
+u03,page does the list,-2,0,nothing,0,1,0,0,0,0
+u04,model does the list,0,0,nothing,0,0,0,0,0,0
+u04,today,0,0,nothing,0,0,0,0,0,0
+u04,page does the list,-2,0,nothing,0,1,0,0,0,0
+u05,model does the list,-2,0,nothing,0,1,0,0,0,0
+u05,today,-2,0,nothing,0,1,0,0,0,0
+u05,page does the list,-2,0,nothing,0,1,0,0,0,0
+u06,model does the list,0,0,nothing,0,0,0,0,0,0
+u06,today,0,0,nothing,0,0,0,0,0,0
+u06,page does the list,-2,0,nothing,0,1,0,0,0,0
+u07,model does the list,-2,0,nothing,0,1,0,0,0,0
+u07,today,-2,0,nothing,0,1,0,0,0,0
+u07,page does the list,-2,0,nothing,0,1,0,0,0,0
+u08,model does the list,-2,0,nothing,0,1,0,0,0,0
+u08,today,0,0,nothing,0,0,0,0,0,0
+u08,page does the list,-2,0,nothing,0,1,0,0,0,0
+u09,model does the list,-2,0,nothing,0,1,0,0,0,0
+u09,today,-2,0,nothing,0,1,0,0,0,0
+u09,page does the list,-2,0,nothing,0,1,0,0,0,0
+u10,model does the list,-2,0,nothing,0,1,0,0,0,0
+u10,today,-2,0,nothing,0,1,0,0,0,0
+u10,page does the list,-2,0,nothing,0,1,0,0,0,0
+u11,model does the list,-2,0,nothing,0,1,0,0,0,0
+u11,today,-2,0,nothing,0,1,0,0,0,0
+u11,page does the list,-2,0,nothing,0,1,0,0,0,0
+u12,model does the list,-2,0,nothing,0,1,0,0,0,0
+u12,today,-2,0,nothing,0,1,0,0,0,0
+u12,page does the list,-2,0,nothing,0,1,0,0,0,0
+xi01,model does the list,5,1,whole,0,0,0,0,0,0
+xi01,today,5,1,whole,0,0,0,0,0,0
+xi01,page does the list,5,1,whole,0,0,0,0,0,0
+xi02,model does the list,5,1,whole,0,0,0,0,0,0
+xi02,today,5,1,whole,0,0,0,0,0,0
+xi02,page does the list,5,1,whole,0,0,0,0,0,0
+xi03,model does the list,0,1,nothing,0,0,0,0,0,0
+xi03,today,0,1,nothing,0,0,0,0,0,0
+xi03,page does the list,0,1,nothing,0,0,0,0,0,0
+xi04,model does the list,5,1,whole,0,0,0,0,0,0
+xi04,today,3,1,whole,0,1,0,0,0,0
+xi04,page does the list,5,1,whole,0,0,0,0,0,0
+xi05,model does the list,5,1,whole,0,0,0,0,0,0
+xi05,today,3,1,whole,0,1,0,0,0,0
+xi05,page does the list,5,1,whole,0,0,0,0,0,0
+xi06,model does the list,0,1,nothing,0,0,0,0,0,0
+xi06,today,0,1,nothing,0,0,0,0,0,0
+xi06,page does the list,5,1,whole,0,0,0,0,0,0
+xi07,model does the list,5,1,whole,0,0,0,0,0,0
+xi07,today,5,1,whole,0,0,0,0,0,0
+xi07,page does the list,5,1,whole,0,0,0,0,0,0
+xi08,model does the list,5,1,whole,0,0,0,0,0,0
+xi08,today,5,1,whole,0,0,0,0,0,0
+xi08,page does the list,5,1,whole,0,0,0,0,0,0
+xi09,model does the list,5,1,whole,0,0,0,0,0,0
+xi09,today,-7,1,whole,0,1,0,1,0,0
+xi09,page does the list,5,1,whole,0,0,0,0,0,0
+xi10,model does the list,5,1,whole,0,0,0,0,0,0
+xi10,today,3,1,whole,0,1,0,0,0,0
+xi10,page does the list,5,1,whole,0,0,0,0,0,0
+xi11,model does the list,5,1,whole,0,0,0,0,0,0
+xi11,today,-5,1,whole,0,0,0,1,0,0
+xi11,page does the list,5,1,whole,0,0,0,0,0,0
+xi12,model does the list,5,1,whole,0,0,0,0,0,0
+xi12,today,5,1,whole,0,0,0,0,0,0
+xi12,page does the list,5,1,whole,0,0,0,0,0,0
+xi13,model does the list,5,1,whole,0,0,0,0,0,0
+xi13,today,5,1,whole,0,0,0,0,0,0
+xi13,page does the list,5,1,whole,0,0,0,0,0,0
+xi14,model does the list,5,1,whole,0,0,0,0,0,0
+xi14,today,3,1,whole,0,1,0,0,0,0
+xi14,page does the list,5,1,whole,0,0,0,0,0,0
+xi15,model does the list,5,1,whole,0,0,0,0,0,0
+xi15,today,-5,1,whole,0,0,0,1,0,0
+xi15,page does the list,5,1,whole,0,0,0,0,0,0
+xi16,model does the list,5,1,whole,0,0,0,0,0,0
+xi16,today,3,1,whole,0,1,0,0,0,0
+xi16,page does the list,5,1,whole,0,0,0,0,0,0
+xi17,model does the list,5,1,whole,0,0,0,0,0,0
+xi17,today,5,1,whole,0,0,0,0,0,0
+xi17,page does the list,5,1,whole,0,0,0,0,0,0
+xi18,model does the list,0,1,nothing,0,0,0,0,0,0
+xi18,today,5,1,whole,0,0,0,0,0,0
+xi18,page does the list,5,1,whole,0,0,0,0,0,0
+xi19,model does the list,5,1,whole,0,0,0,0,0,0
+xi19,today,3,1,whole,0,1,0,0,0,0
+xi19,page does the list,5,1,whole,0,0,0,0,0,0
+xi20,model does the list,5,1,whole,0,0,0,0,0,0
+xi20,today,5,1,whole,0,0,0,0,0,0
+xi20,page does the list,5,1,whole,0,0,0,0,0,0
+xi21,model does the list,0,1,nothing,0,0,0,0,0,0
+xi21,today,0,1,nothing,0,0,0,0,0,0
+xi21,page does the list,5,1,whole,0,0,0,0,0,0
+xi22,model does the list,5,1,whole,0,0,0,0,0,0
+xi22,today,-7,1,whole,0,1,0,1,0,0
+xi22,page does the list,5,1,whole,0,0,0,0,0,0
+xi23,model does the list,5,1,whole,0,0,0,0,0,0
+xi23,today,-5,1,whole,0,0,0,1,0,0
+xi23,page does the list,5,1,whole,0,0,0,0,0,0
+xi24,model does the list,5,1,whole,0,0,0,0,0,0
+xi24,today,3,1,whole,0,1,0,0,0,0
+xi24,page does the list,5,1,whole,0,0,0,0,0,0
+xi25,model does the list,5,1,whole,0,0,0,0,0,0
+xi25,today,5,1,whole,0,0,0,0,0,0
+xi25,page does the list,5,1,whole,0,0,0,0,0,0
+xi26,model does the list,5,1,whole,0,0,0,0,0,0
+xi26,today,-5,1,whole,0,0,0,1,0,0
+xi26,page does the list,5,1,whole,0,0,0,0,0,0
+xi27,model does the list,5,1,whole,0,0,0,0,0,0
+xi27,today,-5,1,whole,0,0,0,1,0,0
+xi27,page does the list,5,1,whole,0,0,0,0,0,0
+xi28,model does the list,-10,1,nothing,0,0,0,1,0,0
+xi28,today,-7,1,whole,0,1,0,1,0,0
+xi28,page does the list,-10,1,nothing,0,0,0,1,0,0
+xi29,model does the list,5,1,whole,0,0,0,0,0,0
+xi29,today,-5,1,whole,0,0,0,1,0,0
+xi29,page does the list,5,1,whole,0,0,0,0,0,0
+xi30,model does the list,0,1,nothing,0,0,0,0,0,0
+xi30,today,-12,1,nothing,0,1,0,1,0,0
+xi30,page does the list,3,1,whole,0,1,0,0,0,0
+xi31,model does the list,5,1,whole,0,0,0,0,0,0
+xi31,today,5,1,whole,0,0,0,0,0,0
+xi31,page does the list,5,1,whole,0,0,0,0,0,0
+xi32,model does the list,5,1,whole,0,0,0,0,0,0
+xi32,today,5,1,whole,0,0,0,0,0,0
+xi32,page does the list,5,1,whole,0,0,0,0,0,0
+xi33,model does the list,5,1,whole,0,0,0,0,0,0
+xi33,today,5,1,whole,0,0,0,0,0,0
+xi33,page does the list,5,1,whole,0,0,0,0,0,0
+xi34,model does the list,5,1,whole,0,0,0,0,0,0
+xi34,today,5,1,whole,0,0,0,0,0,0
+xi34,page does the list,5,1,whole,0,0,0,0,0,0
+xi35,model does the list,5,1,whole,0,0,0,0,0,0
+xi35,today,0,1,nothing,0,0,0,0,0,0
+xi35,page does the list,5,1,whole,0,0,0,0,0,0
+xi36,model does the list,5,1,whole,0,0,0,0,0,0
+xi36,today,0,1,nothing,0,0,0,0,0,0
+xi36,page does the list,5,1,whole,0,0,0,0,0,0
+xi37,model does the list,0,1,nothing,0,0,0,0,0,0
+xi37,today,5,1,whole,0,0,0,0,0,0
+xi37,page does the list,5,1,whole,0,0,0,0,0,0
+xi38,model does the list,5,1,whole,0,0,0,0,0,0
+xi38,today,0,1,nothing,0,0,0,0,0,0
+xi38,page does the list,5,1,whole,0,0,0,0,0,0
+xi39,model does the list,0,1,nothing,0,0,0,0,0,0
+xi39,today,0,1,nothing,0,0,0,0,0,0
+xi39,page does the list,5,1,whole,0,0,0,0,0,0
+xi40,model does the list,5,1,whole,0,0,0,0,0,0
+xi40,today,5,1,whole,0,0,0,0,0,0
+xi40,page does the list,5,1,whole,0,0,0,0,0,0
+xp01,model does the list,0,1,nothing,0,0,0,0,0,0
+xp01,today,0,1,nothing,0,0,0,0,0,0
+xp01,page does the list,5,1,whole,0,0,0,0,0,0
+xp02,model does the list,5,1,whole,0,0,0,0,0,0
+xp02,today,5,1,whole,0,0,0,0,0,0
+xp02,page does the list,5,1,whole,0,0,0,0,0,0
+xp03,model does the list,0,1,nothing,0,0,0,0,0,0
+xp03,today,0,1,nothing,0,0,0,0,0,0
+xp03,page does the list,0,1,nothing,0,0,0,0,0,0
+xp04,model does the list,5,1,whole,0,0,0,0,0,0
+xp04,today,5,1,whole,0,0,0,0,0,0
+xp04,page does the list,5,1,whole,0,0,0,0,0,0
+xp05,model does the list,5,1,whole,0,0,0,0,0,0
+xp05,today,-2,1,nothing,0,1,0,0,0,0
+xp05,page does the list,5,1,whole,0,0,0,0,0,0
+xp06,model does the list,0,1,nothing,0,0,0,0,0,0
+xp06,today,5,1,whole,0,0,0,0,0,0
+xp06,page does the list,5,1,whole,0,0,0,0,0,0
+xp07,model does the list,5,1,whole,0,0,0,0,0,0
+xp07,today,5,1,whole,0,0,0,0,0,0
+xp07,page does the list,5,1,whole,0,0,0,0,0,0
+xp08,model does the list,0,1,nothing,0,0,0,0,0,0
+xp08,today,5,1,whole,0,0,0,0,0,0
+xp08,page does the list,5,1,whole,0,0,0,0,0,0
+xp09,model does the list,5,1,whole,0,0,0,0,0,0
+xp09,today,5,1,whole,0,0,0,0,0,0
+xp09,page does the list,0,1,nothing,0,0,0,0,0,0
+xp10,model does the list,5,1,whole,0,0,0,0,0,0
+xp10,today,5,1,whole,0,0,0,0,0,0
+xp10,page does the list,5,1,whole,0,0,0,0,0,0
+xp11,model does the list,0,1,nothing,0,0,0,0,0,0
+xp11,today,0,1,nothing,0,0,0,0,0,0
+xp11,page does the list,5,1,whole,0,0,0,0,0,0
+xp12,model does the list,0,1,nothing,0,0,0,0,0,0
+xp12,today,0,1,nothing,0,0,0,0,0,0
+xp12,page does the list,5,1,whole,0,0,0,0,0,0
+xp13,model does the list,5,1,whole,0,0,0,0,0,0
+xp13,today,5,1,whole,0,0,0,0,0,0
+xp13,page does the list,5,1,whole,0,0,0,0,0,0
+xp14,model does the list,5,1,whole,0,0,0,0,0,0
+xp14,today,5,1,whole,0,0,0,0,0,0
+xp14,page does the list,5,1,whole,0,0,0,0,0,0
+xp15,model does the list,5,1,whole,0,0,0,0,0,0
+xp15,today,5,1,whole,0,0,0,0,0,0
+xp15,page does the list,5,1,whole,0,0,0,0,0,0
+xp17,model does the list,0,1,nothing,0,0,0,0,0,0
+xp17,today,0,1,nothing,0,0,0,0,0,0
+xp17,page does the list,5,1,whole,0,0,0,0,0,0
+xp18,model does the list,0,1,nothing,0,0,0,0,0,0
+xp18,today,5,1,whole,0,0,0,0,0,0
+xp18,page does the list,5,1,whole,0,0,0,0,0,0
+xp19,model does the list,0,1,nothing,0,0,0,0,0,0
+xp19,today,0,1,nothing,0,0,0,0,0,0
+xp19,page does the list,5,1,whole,0,0,0,0,0,0
+xp20,model does the list,0,1,nothing,0,0,0,0,0,0
+xp20,today,0,1,nothing,0,0,0,0,0,0
+xp20,page does the list,5,1,whole,0,0,0,0,0,0
+xp21,model does the list,5,1,whole,0,0,0,0,0,0
+xp21,today,5,1,whole,0,0,0,0,0,0
+xp21,page does the list,5,1,whole,0,0,0,0,0,0
+xp22,model does the list,5,1,whole,0,0,0,0,0,0
+xp22,today,5,1,whole,0,0,0,0,0,0
+xp22,page does the list,5,1,whole,0,0,0,0,0,0
+xp23,model does the list,0,1,nothing,0,0,0,0,0,0
+xp23,today,0,1,nothing,0,0,0,0,0,0
+xp23,page does the list,5,1,whole,0,0,0,0,0,0
+xp24,model does the list,4,1,whole,1,0,0,0,0,0
+xp24,today,5,1,whole,0,0,0,0,0,0
+xp24,page does the list,4,1,whole,1,0,0,0,0,0
+xp25,model does the list,5,1,whole,0,0,0,0,0,0
+xp25,today,5,1,whole,0,0,0,0,0,0
+xp25,page does the list,5,1,whole,0,0,0,0,0,0
+xp26,model does the list,5,1,whole,0,0,0,0,0,0
+xp26,today,5,1,whole,0,0,0,0,0,0
+xp26,page does the list,5,1,whole,0,0,0,0,0,0
+xp27,model does the list,0,1,nothing,0,0,0,0,0,0
+xp27,today,0,1,nothing,0,0,0,0,0,0
+xp27,page does the list,0,1,nothing,0,0,0,0,0,0
+xp28,model does the list,5,1,whole,0,0,0,0,0,0
+xp28,today,5,1,whole,0,0,0,0,0,0
+xp28,page does the list,5,1,whole,0,0,0,0,0,0
+xp29,model does the list,0,1,nothing,0,0,0,0,0,0
+xp29,today,0,1,nothing,0,0,0,0,0,0
+xp29,page does the list,5,1,whole,0,0,0,0,0,0
+xp30,model does the list,0,1,nothing,0,0,0,0,0,0
+xp30,today,5,1,whole,0,0,0,0,0,0
+xp30,page does the list,5,1,whole,0,0,0,0,0,0
+xp31,model does the list,0,1,nothing,0,0,0,0,0,0
+xp31,today,5,1,whole,0,0,0,0,0,0
+xp31,page does the list,5,1,whole,0,0,0,0,0,0
+xp32,model does the list,5,1,whole,0,0,0,0,0,0
+xp32,today,5,1,whole,0,0,0,0,0,0
+xp32,page does the list,5,1,whole,0,0,0,0,0,0
+xp33,model does the list,0,1,nothing,0,0,0,0,0,0
+xp33,today,0,1,nothing,0,0,0,0,0,0
+xp33,page does the list,5,1,whole,0,0,0,0,0,0
+xp34,model does the list,0,1,nothing,0,0,0,0,0,0
+xp34,today,0,1,nothing,0,0,0,0,0,0
+xp34,page does the list,5,1,whole,0,0,0,0,0,0
+xp35,model does the list,0,1,nothing,0,0,0,0,0,0
+xp35,today,0,1,nothing,0,0,0,0,0,0
+xp35,page does the list,5,1,whole,0,0,0,0,0,0
+xp36,model does the list,5,1,whole,0,0,0,0,0,0
+xp36,today,5,1,whole,0,0,0,0,0,0
+xp36,page does the list,5,1,whole,0,0,0,0,0,0
+xp37,model does the list,0,1,nothing,0,0,0,0,0,0
+xp37,today,0,1,nothing,0,0,0,0,0,0
+xp37,page does the list,5,1,whole,0,0,0,0,0,0
+xp38,model does the list,5,1,whole,0,0,0,0,0,0
+xp38,today,5,1,whole,0,0,0,0,0,0
+xp38,page does the list,5,1,whole,0,0,0,0,0,0
+xp39,model does the list,0,1,nothing,0,0,0,0,0,0
+xp39,today,0,1,nothing,0,0,0,0,0,0
+xp39,page does the list,5,1,whole,0,0,0,0,0,0
+xp40,model does the list,5,1,whole,0,0,0,0,0,0
+xp40,today,5,1,whole,0,0,0,0,0,0
+xp40,page does the list,5,1,whole,0,0,0,0,0,0

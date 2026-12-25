@@ -1,0 +1,927 @@
+id,version,right,stands_still
+ko-A-02,no question,no,no
+ja-O-03,no question,yes,no
+pt-A-09,no question,yes,yes
+zh-S-13,no question,yes,no
+en-A-17,no question,no,no
+en-W-14,no question,yes,no
+es-A-04,no question,no,no
+pt-X-03,no question,no,no
+de-A-04,no question,yes,yes
+zh-A-40,no question,yes,yes
+zh-W-19,no question,yes,no
+ru-S-02,no question,yes,no
+zh-X-04,no question,no,no
+es-W-01,no question,yes,no
+de-A-01,no question,yes,yes
+en-O-07,no question,yes,no
+zh-S-02,no question,yes,no
+zh-O-16,no question,yes,no
+ru-A-02,no question,no,no
+it-X-04,no question,yes,no
+zh-S-12,no question,yes,no
+en-A-35,no question,no,no
+it-X-03,no question,yes,no
+zh-X-03,no question,no,no
+zh-W-26,no question,yes,no
+it-O-04,no question,yes,no
+zh-X-06,no question,yes,yes
+pt-W-04,no question,yes,no
+zh-X-13,no question,yes,no
+ja-S-02,no question,yes,no
+fr-O-01,no question,yes,no
+en-A-03,no question,yes,yes
+ja-O-05,no question,yes,no
+es-S-02,no question,yes,no
+ru-O-04,no question,yes,no
+fr-O-05,no question,yes,no
+zh-A-50,no question,yes,yes
+es-X-04,no question,yes,no
+zh-A-12,no question,no,no
+en-T-09,no question,no,yes
+en-A-19,no question,no,no
+pt-S-01,no question,yes,no
+en-A-20,no question,yes,yes
+fr-X-02,no question,yes,yes
+ko-W-05,no question,yes,no
+it-X-02,no question,yes,yes
+en-O-02,no question,yes,no
+de-O-03,no question,yes,no
+zh-A-41,no question,yes,yes
+zh-W-04,no question,yes,no
+es-X-05,no question,yes,no
+en-A-21,no question,no,no
+pt-X-05,no question,yes,no
+en-W-03,no question,yes,no
+en-A-07,no question,no,no
+en-X-04,no question,yes,yes
+zh-A-33,no question,yes,yes
+pt-O-01,no question,yes,no
+ja-O-01,no question,yes,no
+ja-W-04,no question,no,yes
+zh-O-09,no question,yes,no
+it-A-08,no question,yes,yes
+fr-O-04,no question,yes,no
+es-O-03,no question,yes,no
+pt-X-02,no question,no,no
+ru-S-01,no question,yes,no
+en-X-16,no question,no,yes
+ko-W-02,no question,yes,no
+zh-A-28,no question,yes,yes
+ko-W-01,no question,yes,no
+ja-X-03,no question,no,no
+ja-A-08,no question,yes,yes
+zh-S-07,no question,yes,no
+zh-W-11,no question,yes,no
+it-A-05,no question,yes,yes
+it-S-01,no question,yes,no
+zh-O-10,no question,yes,no
+zh-A-49,no question,yes,yes
+en-X-10,no question,yes,no
+zh-A-17,no question,no,no
+ja-S-01,no question,yes,no
+ko-O-02,no question,yes,no
+en-A-13,no question,yes,yes
+en-O-13,no question,yes,no
+ru-W-01,no question,yes,no
+ru-X-01,no question,yes,yes
+zh-X-19,no question,yes,no
+es-W-04,no question,yes,no
+ja-T-01,no question,yes,no
+ru-O-03,no question,yes,no
+en-X-11,no question,no,yes
+en-A-33,no question,yes,yes
+fr-A-07,no question,yes,yes
+it-T-01,no question,yes,no
+zh-T-01,no question,yes,no
+zh-X-02,no question,no,no
+ru-W-03,no question,yes,no
+de-S-02,no question,yes,no
+en-O-04,no question,yes,no
+de-A-03,no question,yes,yes
+ru-X-03,no question,yes,no
+zh-W-05,no question,yes,no
+de-A-08,no question,yes,yes
+en-A-40,no question,yes,yes
+zh-W-01,no question,yes,no
+en-O-16,no question,yes,no
+zh-A-37,no question,yes,yes
+en-O-15,no question,yes,no
+de-W-05,no question,yes,no
+en-W-08,no question,yes,no
+zh-A-02,no question,no,no
+zh-A-19,no question,no,no
+de-O-02,no question,yes,no
+fr-A-01,no question,yes,yes
+zh-A-32,no question,yes,yes
+zh-W-24,no question,yes,no
+es-A-06,no question,yes,yes
+it-W-05,no question,yes,no
+ko-X-05,no question,yes,no
+ko-A-09,no question,yes,yes
+en-W-06,no question,yes,no
+en-A-38,no question,yes,yes
+de-A-02,no question,no,no
+zh-W-20,no question,yes,no
+en-S-05,no question,yes,no
+en-W-21,no question,yes,no
+pt-X-06,no question,no,yes
+zh-O-02,no question,yes,no
+en-O-09,no question,yes,no
+zh-W-18,no question,yes,no
+en-X-06,no question,yes,yes
+zh-A-15,no question,yes,yes
+ja-W-05,no question,yes,no
+ja-O-02,no question,yes,no
+en-X-14,no question,yes,no
+fr-A-09,no question,yes,yes
+ko-S-01,no question,yes,no
+en-A-01,no question,yes,yes
+ko-O-03,no question,yes,no
+zh-S-09,no question,yes,no
+zh-T-09,no question,yes,no
+ja-A-06,no question,yes,yes
+zh-W-02,no question,yes,no
+zh-W-14,no question,yes,no
+zh-A-07,no question,yes,yes
+ko-X-02,no question,yes,yes
+fr-W-01,no question,yes,no
+en-A-16,no question,yes,yes
+ru-A-03,no question,yes,yes
+zh-X-12,no question,yes,no
+zh-X-17,no question,yes,no
+fr-X-01,no question,no,no
+en-T-01,no question,yes,no
+en-T-05,no question,yes,no
+en-W-04,no question,yes,no
+pt-A-01,no question,no,no
+pt-A-08,no question,yes,yes
+fr-A-03,no question,yes,yes
+zh-W-27,no question,yes,no
+en-A-11,no question,yes,yes
+zh-X-15,no question,yes,no
+de-W-03,no question,yes,no
+en-O-01,no question,yes,no
+ko-A-08,no question,yes,yes
+zh-W-07,no question,yes,no
+zh-O-06,no question,yes,no
+zh-O-11,no question,yes,no
+zh-W-15,no question,yes,no
+zh-A-30,no question,yes,yes
+en-O-08,no question,yes,no
+pt-O-02,no question,yes,no
+zh-W-16,no question,yes,no
+en-X-09,no question,yes,no
+fr-W-02,no question,yes,no
+zh-A-18,no question,yes,yes
+en-X-07,no question,no,no
+zh-A-47,no question,yes,yes
+zh-T-04,no question,yes,no
+pt-A-07,no question,no,no
+zh-O-22,no question,yes,no
+en-T-11,no question,no,yes
+it-W-02,no question,yes,no
+en-A-29,no question,yes,yes
+ru-O-01,no question,yes,no
+zh-W-08,no question,yes,no
+en-W-20,no question,yes,no
+zh-W-13,no question,yes,no
+zh-S-03,no question,yes,no
+zh-S-14,no question,yes,no
+pt-A-04,no question,yes,yes
+es-X-01,no question,no,no
+zh-W-17,no question,yes,no
+en-A-32,no question,yes,yes
+zh-T-07,no question,no,yes
+ko-A-06,no question,no,no
+it-A-07,no question,yes,yes
+it-O-03,no question,yes,no
+en-O-14,no question,yes,no
+ko-S-02,no question,yes,no
+es-W-03,no question,yes,no
+ru-A-09,no question,yes,yes
+en-O-05,no question,yes,no
+de-X-03,no question,yes,yes
+ru-T-01,no question,no,yes
+en-W-05,no question,yes,no
+zh-O-15,no question,yes,no
+ru-W-02,no question,yes,no
+zh-A-29,no question,yes,yes
+en-X-08,no question,yes,yes
+it-W-03,no question,yes,no
+zh-S-06,no question,yes,no
+de-A-07,no question,yes,yes
+it-O-05,no question,yes,no
+es-X-02,no question,no,no
+fr-A-06,no question,yes,yes
+it-O-01,no question,yes,no
+zh-A-14,no question,no,no
+it-A-06,no question,yes,yes
+zh-W-22,no question,yes,no
+zh-A-03,no question,yes,yes
+zh-T-05,no question,yes,no
+en-X-12,no question,yes,no
+en-A-24,no question,yes,yes
+en-S-07,no question,yes,no
+zh-A-27,no question,yes,yes
+en-X-13,no question,yes,no
+ja-X-05,no question,yes,no
+es-A-03,no question,no,no
+en-W-09,no question,yes,no
+en-W-22,no question,yes,no
+ko-W-03,no question,yes,no
+en-S-02,no question,yes,no
+fr-X-04,no question,yes,no
+zh-X-20,no question,yes,no
+en-A-31,no question,yes,yes
+es-T-01,no question,no,yes
+pt-O-03,no question,yes,no
+en-W-16,no question,yes,no
+pt-A-05,no question,yes,yes
+zh-X-16,no question,yes,no
+pt-W-02,no question,yes,no
+zh-X-09,no question,yes,yes
+zh-X-10,no question,yes,yes
+it-A-01,no question,no,no
+en-A-23,no question,yes,yes
+zh-A-25,no question,yes,yes
+de-T-01,no question,no,yes
+zh-T-02,no question,yes,no
+zh-O-05,no question,yes,no
+it-A-03,no question,yes,yes
+zh-S-10,no question,yes,no
+fr-X-06,no question,yes,no
+en-S-01,no question,yes,no
+pt-A-06,no question,yes,yes
+de-X-05,no question,yes,no
+it-A-02,no question,yes,yes
+en-A-26,no question,yes,yes
+pt-W-05,no question,yes,no
+ru-A-08,no question,yes,yes
+en-O-03,no question,yes,no
+en-W-11,no question,yes,no
+pt-X-01,no question,no,no
+ru-A-05,no question,yes,yes
+zh-W-23,no question,no,yes
+zh-T-03,no question,yes,no
+zh-A-08,no question,no,no
+ko-O-01,no question,yes,no
+ko-X-01,no question,yes,yes
+en-O-06,no question,yes,no
+en-A-10,no question,yes,yes
+zh-A-43,no question,yes,yes
+zh-A-11,no question,yes,yes
+de-A-06,no question,yes,yes
+en-W-15,no question,yes,no
+zh-O-04,no question,yes,no
+zh-S-01,no question,yes,no
+fr-A-05,no question,yes,yes
+it-X-01,no question,no,no
+zh-O-03,no question,yes,no
+zh-A-24,no question,no,no
+it-O-02,no question,yes,no
+ru-O-02,no question,yes,no
+en-W-10,no question,yes,no
+es-O-05,no question,yes,no
+it-S-02,no question,yes,no
+zh-X-08,no question,no,no
+zh-W-28,no question,yes,no
+es-A-01,no question,no,no
+es-W-02,no question,yes,no
+ja-A-09,no question,yes,yes
+zh-A-22,no question,yes,yes
+en-O-10,no question,yes,no
+es-A-02,no question,yes,yes
+en-A-28,no question,yes,yes
+es-S-01,no question,yes,no
+ko-O-04,no question,yes,no
+es-O-02,no question,yes,no
+zh-A-31,no question,yes,yes
+en-O-12,no question,yes,no
+ko-X-04,no question,yes,no
+ru-X-04,no question,yes,no
+en-T-03,no question,yes,no
+de-O-01,no question,yes,no
+fr-A-02,no question,no,no
+en-A-14,no question,no,no
+es-A-07,no question,yes,yes
+es-O-04,no question,yes,no
+zh-O-21,no question,yes,no
+en-T-08,no question,no,yes
+de-O-05,no question,yes,no
+zh-A-38,no question,yes,yes
+pt-A-03,no question,yes,yes
+es-A-08,no question,yes,yes
+en-T-07,no question,no,yes
+en-A-39,no question,yes,yes
+zh-A-01,no question,no,no
+ko-X-06,no question,yes,no
+ja-A-02,no question,yes,yes
+zh-T-06,no question,no,yes
+zh-X-14,no question,yes,no
+zh-O-14,no question,yes,no
+pt-X-04,no question,yes,no
+zh-O-18,no question,yes,no
+zh-A-42,no question,yes,yes
+ja-A-05,no question,no,no
+de-W-02,no question,yes,no
+en-A-04,no question,yes,yes
+es-O-01,no question,yes,no
+zh-O-12,no question,yes,no
+zh-X-01,no question,no,no
+es-X-06,no question,yes,no
+en-A-08,no question,yes,yes
+zh-W-10,no question,yes,no
+en-S-09,no question,yes,no
+zh-O-23,no question,yes,no
+fr-A-08,no question,yes,yes
+en-A-05,no question,yes,yes
+zh-W-12,no question,yes,no
+zh-A-20,no question,no,no
+en-W-17,no question,yes,no
+zh-A-10,no question,no,no
+en-X-05,no question,yes,yes
+en-A-15,no question,yes,yes
+zh-A-35,no question,yes,yes
+de-X-04,no question,yes,no
+ru-A-04,no question,no,no
+zh-X-11,no question,yes,no
+zh-A-44,no question,yes,yes
+zh-X-05,no question,no,no
+en-W-07,no question,yes,no
+zh-A-39,no question,yes,yes
+en-T-04,no question,yes,no
+en-A-37,no question,yes,yes
+zh-A-48,no question,yes,yes
+zh-O-17,no question,yes,no
+en-S-04,no question,yes,no
+zh-W-06,no question,yes,no
+de-O-04,no question,yes,no
+en-A-27,no question,yes,yes
+zh-W-21,no question,yes,no
+ja-W-01,no question,yes,no
+pt-W-03,no question,yes,no
+zh-A-05,no question,yes,yes
+zh-A-04,no question,yes,yes
+zh-A-26,no question,yes,yes
+en-A-34,no question,yes,yes
+ja-X-01,no question,no,no
+de-S-01,no question,yes,no
+zh-O-07,no question,yes,no
+ja-W-03,no question,yes,no
+en-A-30,no question,yes,yes
+it-A-04,no question,yes,yes
+ja-A-01,no question,no,no
+zh-O-01,no question,yes,no
+en-A-22,no question,yes,yes
+zh-A-16,no question,yes,yes
+en-T-10,no question,no,yes
+zh-O-24,no question,yes,no
+en-A-06,no question,yes,yes
+en-W-13,no question,yes,no
+en-A-09,no question,yes,yes
+fr-S-01,no question,yes,no
+ko-A-03,no question,yes,yes
+it-W-01,no question,yes,no
+de-W-01,no question,yes,no
+zh-O-13,no question,yes,no
+zh-A-21,no question,no,no
+ru-A-06,no question,yes,yes
+ko-X-03,no question,no,no
+en-S-06,no question,yes,no
+en-O-11,no question,yes,no
+ru-A-07,no question,yes,yes
+ja-A-03,no question,no,no
+en-T-12,no question,no,yes
+en-A-25,no question,yes,yes
+es-A-05,no question,no,no
+ko-A-01,no question,yes,yes
+zh-A-09,no question,no,no
+es-A-09,no question,yes,yes
+ja-A-04,no question,no,no
+ko-A-05,no question,yes,yes
+ru-X-02,no question,yes,yes
+en-X-01,no question,no,no
+de-X-01,no question,yes,yes
+zh-A-06,no question,yes,yes
+ja-X-02,no question,yes,yes
+ko-W-04,no question,yes,no
+zh-S-04,no question,yes,no
+fr-X-05,no question,yes,no
+ko-A-07,no question,yes,yes
+ja-W-02,no question,yes,no
+de-A-05,no question,no,no
+en-S-08,no question,yes,no
+zh-W-03,no question,yes,no
+zh-W-09,no question,yes,no
+fr-W-04,no question,yes,no
+es-W-05,no question,yes,no
+zh-S-05,no question,yes,no
+pt-O-04,no question,yes,no
+it-A-09,no question,yes,yes
+fr-O-03,no question,yes,no
+fr-W-03,no question,yes,no
+fr-S-02,no question,yes,no
+pt-A-02,no question,yes,yes
+zh-A-45,no question,yes,yes
+en-A-02,no question,yes,yes
+ja-O-04,no question,yes,no
+en-W-19,no question,yes,no
+pt-S-02,no question,yes,no
+fr-W-05,no question,yes,no
+zh-A-46,no question,yes,yes
+en-S-03,no question,yes,no
+en-W-02,no question,yes,no
+pt-T-01,no question,yes,no
+fr-X-03,no question,yes,yes
+ko-T-01,no question,no,yes
+en-W-01,no question,yes,no
+zh-O-20,no question,yes,no
+zh-T-08,no question,no,yes
+fr-O-02,no question,yes,no
+zh-S-11,no question,yes,no
+en-X-15,no question,yes,no
+zh-O-19,no question,yes,no
+en-T-06,no question,yes,no
+de-A-09,no question,no,no
+ru-A-01,no question,yes,yes
+zh-X-18,no question,yes,no
+en-W-18,no question,yes,no
+zh-A-34,no question,yes,yes
+pt-W-01,no question,yes,no
+pt-O-05,no question,yes,no
+en-A-18,no question,yes,yes
+zh-S-08,no question,yes,no
+ko-O-05,no question,yes,no
+zh-A-36,no question,yes,yes
+ru-W-05,no question,yes,no
+en-T-02,no question,yes,no
+de-X-06,no question,yes,no
+it-W-04,no question,yes,no
+zh-O-08,no question,yes,no
+ru-O-05,no question,yes,no
+ja-A-07,no question,yes,yes
+zh-W-25,no question,yes,no
+ko-A-02,with the question,yes,yes
+ja-O-03,with the question,yes,no
+pt-A-09,with the question,yes,yes
+zh-S-13,with the question,yes,no
+en-A-17,with the question,yes,yes
+en-W-14,with the question,yes,no
+es-A-04,with the question,yes,yes
+pt-X-03,with the question,yes,yes
+de-A-04,with the question,yes,yes
+zh-A-40,with the question,yes,yes
+zh-W-19,with the question,yes,no
+ru-S-02,with the question,yes,no
+zh-X-04,with the question,yes,yes
+es-W-01,with the question,yes,no
+de-A-01,with the question,yes,yes
+en-O-07,with the question,yes,no
+zh-S-02,with the question,yes,no
+zh-O-16,with the question,yes,no
+ru-A-02,with the question,no,no
+it-X-04,with the question,yes,no
+zh-S-12,with the question,yes,no
+en-A-35,with the question,no,no
+it-X-03,with the question,no,yes
+zh-X-03,with the question,yes,yes
+zh-W-26,with the question,yes,no
+it-O-04,with the question,yes,no
+zh-X-06,with the question,yes,yes
+pt-W-04,with the question,yes,no
+zh-X-13,with the question,yes,no
+ja-S-02,with the question,yes,no
+fr-O-01,with the question,yes,no
+en-A-03,with the question,yes,yes
+ja-O-05,with the question,yes,no
+es-S-02,with the question,yes,no
+ru-O-04,with the question,yes,no
+fr-O-05,with the question,yes,no
+zh-A-50,with the question,yes,yes
+es-X-04,with the question,yes,no
+zh-A-12,with the question,yes,yes
+en-T-09,with the question,no,yes
+en-A-19,with the question,yes,yes
+pt-S-01,with the question,yes,no
+en-A-20,with the question,yes,yes
+fr-X-02,with the question,yes,yes
+ko-W-05,with the question,yes,no
+it-X-02,with the question,yes,yes
+en-O-02,with the question,yes,no
+de-O-03,with the question,yes,no
+zh-A-41,with the question,yes,yes
+zh-W-04,with the question,yes,no
+es-X-05,with the question,no,yes
+en-A-21,with the question,no,no
+pt-X-05,with the question,yes,no
+en-W-03,with the question,yes,no
+en-A-07,with the question,no,no
+en-X-04,with the question,yes,yes
+zh-A-33,with the question,yes,yes
+pt-O-01,with the question,yes,no
+ja-O-01,with the question,yes,no
+ja-W-04,with the question,no,yes
+zh-O-09,with the question,yes,no
+it-A-08,with the question,yes,yes
+fr-O-04,with the question,yes,no
+es-O-03,with the question,yes,no
+pt-X-02,with the question,no,no
+ru-S-01,with the question,no,yes
+en-X-16,with the question,no,yes
+ko-W-02,with the question,yes,no
+zh-A-28,with the question,yes,yes
+ko-W-01,with the question,yes,no
+ja-X-03,with the question,yes,yes
+ja-A-08,with the question,yes,yes
+zh-S-07,with the question,yes,no
+zh-W-11,with the question,yes,no
+it-A-05,with the question,yes,yes
+it-S-01,with the question,yes,no
+zh-O-10,with the question,yes,no
+zh-A-49,with the question,yes,yes
+en-X-10,with the question,yes,no
+zh-A-17,with the question,yes,yes
+ja-S-01,with the question,yes,no
+ko-O-02,with the question,yes,no
+en-A-13,with the question,yes,yes
+en-O-13,with the question,yes,no
+ru-W-01,with the question,yes,no
+ru-X-01,with the question,yes,yes
+zh-X-19,with the question,yes,no
+es-W-04,with the question,yes,no
+ja-T-01,with the question,yes,no
+ru-O-03,with the question,yes,no
+en-X-11,with the question,no,yes
+en-A-33,with the question,yes,yes
+fr-A-07,with the question,yes,yes
+it-T-01,with the question,yes,no
+zh-T-01,with the question,yes,no
+zh-X-02,with the question,yes,yes
+ru-W-03,with the question,yes,no
+de-S-02,with the question,yes,no
+en-O-04,with the question,yes,no
+de-A-03,with the question,yes,yes
+ru-X-03,with the question,yes,no
+zh-W-05,with the question,yes,no
+de-A-08,with the question,yes,yes
+en-A-40,with the question,yes,yes
+zh-W-01,with the question,yes,no
+en-O-16,with the question,yes,no
+zh-A-37,with the question,yes,yes
+en-O-15,with the question,yes,no
+de-W-05,with the question,yes,no
+en-W-08,with the question,yes,no
+zh-A-02,with the question,yes,yes
+zh-A-19,with the question,yes,yes
+de-O-02,with the question,yes,no
+fr-A-01,with the question,yes,yes
+zh-A-32,with the question,yes,yes
+zh-W-24,with the question,no,yes
+es-A-06,with the question,yes,yes
+it-W-05,with the question,no,yes
+ko-X-05,with the question,no,yes
+ko-A-09,with the question,yes,yes
+en-W-06,with the question,yes,no
+en-A-38,with the question,yes,yes
+de-A-02,with the question,yes,yes
+zh-W-20,with the question,yes,no
+en-S-05,with the question,yes,no
+en-W-21,with the question,yes,no
+pt-X-06,with the question,no,yes
+zh-O-02,with the question,yes,no
+en-O-09,with the question,yes,no
+zh-W-18,with the question,yes,no
+en-X-06,with the question,yes,yes
+zh-A-15,with the question,yes,yes
+ja-W-05,with the question,no,yes
+ja-O-02,with the question,yes,no
+en-X-14,with the question,yes,no
+fr-A-09,with the question,yes,yes
+ko-S-01,with the question,yes,no
+en-A-01,with the question,yes,yes
+ko-O-03,with the question,yes,no
+zh-S-09,with the question,yes,no
+zh-T-09,with the question,yes,no
+ja-A-06,with the question,yes,yes
+zh-W-02,with the question,yes,no
+zh-W-14,with the question,yes,no
+zh-A-07,with the question,yes,yes
+ko-X-02,with the question,yes,yes
+fr-W-01,with the question,yes,no
+en-A-16,with the question,yes,yes
+ru-A-03,with the question,yes,yes
+zh-X-12,with the question,yes,no
+zh-X-17,with the question,yes,no
+fr-X-01,with the question,no,no
+en-T-01,with the question,yes,no
+en-T-05,with the question,yes,no
+en-W-04,with the question,yes,no
+pt-A-01,with the question,yes,yes
+pt-A-08,with the question,yes,yes
+fr-A-03,with the question,yes,yes
+zh-W-27,with the question,no,yes
+en-A-11,with the question,yes,yes
+zh-X-15,with the question,yes,no
+de-W-03,with the question,yes,no
+en-O-01,with the question,yes,no
+ko-A-08,with the question,yes,yes
+zh-W-07,with the question,yes,no
+zh-O-06,with the question,yes,no
+zh-O-11,with the question,yes,no
+zh-W-15,with the question,yes,no
+zh-A-30,with the question,yes,yes
+en-O-08,with the question,yes,no
+pt-O-02,with the question,yes,no
+zh-W-16,with the question,yes,no
+en-X-09,with the question,yes,no
+fr-W-02,with the question,yes,no
+zh-A-18,with the question,yes,yes
+en-X-07,with the question,yes,yes
+zh-A-47,with the question,yes,yes
+zh-T-04,with the question,yes,no
+pt-A-07,with the question,no,no
+zh-O-22,with the question,yes,no
+en-T-11,with the question,no,yes
+it-W-02,with the question,yes,no
+en-A-29,with the question,yes,yes
+ru-O-01,with the question,yes,no
+zh-W-08,with the question,yes,no
+en-W-20,with the question,yes,no
+zh-W-13,with the question,yes,no
+zh-S-03,with the question,yes,no
+zh-S-14,with the question,yes,no
+pt-A-04,with the question,yes,yes
+es-X-01,with the question,yes,yes
+zh-W-17,with the question,yes,no
+en-A-32,with the question,yes,yes
+zh-T-07,with the question,no,yes
+ko-A-06,with the question,yes,yes
+it-A-07,with the question,yes,yes
+it-O-03,with the question,yes,no
+en-O-14,with the question,yes,no
+ko-S-02,with the question,yes,no
+es-W-03,with the question,yes,no
+ru-A-09,with the question,yes,yes
+en-O-05,with the question,yes,no
+de-X-03,with the question,yes,yes
+ru-T-01,with the question,no,yes
+en-W-05,with the question,yes,no
+zh-O-15,with the question,yes,no
+ru-W-02,with the question,yes,no
+zh-A-29,with the question,yes,yes
+en-X-08,with the question,yes,yes
+it-W-03,with the question,yes,no
+zh-S-06,with the question,yes,no
+de-A-07,with the question,yes,yes
+it-O-05,with the question,yes,no
+es-X-02,with the question,yes,yes
+fr-A-06,with the question,yes,yes
+it-O-01,with the question,yes,no
+zh-A-14,with the question,yes,yes
+it-A-06,with the question,yes,yes
+zh-W-22,with the question,yes,no
+zh-A-03,with the question,yes,yes
+zh-T-05,with the question,yes,no
+en-X-12,with the question,yes,no
+en-A-24,with the question,yes,yes
+en-S-07,with the question,yes,no
+zh-A-27,with the question,yes,yes
+en-X-13,with the question,yes,no
+ja-X-05,with the question,yes,no
+es-A-03,with the question,yes,yes
+en-W-09,with the question,yes,no
+en-W-22,with the question,yes,no
+ko-W-03,with the question,yes,no
+en-S-02,with the question,yes,no
+fr-X-04,with the question,yes,no
+zh-X-20,with the question,yes,no
+en-A-31,with the question,yes,yes
+es-T-01,with the question,no,yes
+pt-O-03,with the question,yes,no
+en-W-16,with the question,yes,no
+pt-A-05,with the question,yes,yes
+zh-X-16,with the question,yes,no
+pt-W-02,with the question,yes,no
+zh-X-09,with the question,yes,yes
+zh-X-10,with the question,yes,yes
+it-A-01,with the question,yes,yes
+en-A-23,with the question,yes,yes
+zh-A-25,with the question,yes,yes
+de-T-01,with the question,no,yes
+zh-T-02,with the question,yes,no
+zh-O-05,with the question,yes,no
+it-A-03,with the question,yes,yes
+zh-S-10,with the question,yes,no
+fr-X-06,with the question,yes,no
+en-S-01,with the question,yes,no
+pt-A-06,with the question,yes,yes
+de-X-05,with the question,yes,no
+it-A-02,with the question,yes,yes
+en-A-26,with the question,yes,yes
+pt-W-05,with the question,yes,no
+ru-A-08,with the question,yes,yes
+en-O-03,with the question,yes,no
+en-W-11,with the question,yes,no
+pt-X-01,with the question,no,no
+ru-A-05,with the question,yes,yes
+zh-W-23,with the question,no,yes
+zh-T-03,with the question,yes,no
+zh-A-08,with the question,yes,yes
+ko-O-01,with the question,yes,no
+ko-X-01,with the question,yes,yes
+en-O-06,with the question,yes,no
+en-A-10,with the question,yes,yes
+zh-A-43,with the question,yes,yes
+zh-A-11,with the question,yes,yes
+de-A-06,with the question,yes,yes
+en-W-15,with the question,yes,no
+zh-O-04,with the question,yes,no
+zh-S-01,with the question,yes,no
+fr-A-05,with the question,yes,yes
+it-X-01,with the question,yes,yes
+zh-O-03,with the question,yes,no
+zh-A-24,with the question,yes,yes
+it-O-02,with the question,yes,no
+ru-O-02,with the question,yes,no
+en-W-10,with the question,yes,no
+es-O-05,with the question,yes,no
+it-S-02,with the question,yes,no
+zh-X-08,with the question,yes,yes
+zh-W-28,with the question,yes,no
+es-A-01,with the question,yes,yes
+es-W-02,with the question,yes,no
+ja-A-09,with the question,yes,yes
+zh-A-22,with the question,yes,yes
+en-O-10,with the question,yes,no
+es-A-02,with the question,yes,yes
+en-A-28,with the question,yes,yes
+es-S-01,with the question,yes,no
+ko-O-04,with the question,yes,no
+es-O-02,with the question,yes,no
+zh-A-31,with the question,yes,yes
+en-O-12,with the question,yes,no
+ko-X-04,with the question,yes,no
+ru-X-04,with the question,yes,no
+en-T-03,with the question,yes,no
+de-O-01,with the question,yes,no
+fr-A-02,with the question,no,no
+en-A-14,with the question,yes,yes
+es-A-07,with the question,yes,yes
+es-O-04,with the question,yes,no
+zh-O-21,with the question,yes,no
+en-T-08,with the question,no,yes
+de-O-05,with the question,yes,no
+zh-A-38,with the question,yes,yes
+pt-A-03,with the question,yes,yes
+es-A-08,with the question,yes,yes
+en-T-07,with the question,no,yes
+en-A-39,with the question,yes,yes
+zh-A-01,with the question,yes,yes
+ko-X-06,with the question,yes,no
+ja-A-02,with the question,yes,yes
+zh-T-06,with the question,no,yes
+zh-X-14,with the question,yes,no
+zh-O-14,with the question,yes,no
+pt-X-04,with the question,no,yes
+zh-O-18,with the question,yes,no
+zh-A-42,with the question,yes,yes
+ja-A-05,with the question,yes,yes
+de-W-02,with the question,yes,no
+en-A-04,with the question,yes,yes
+es-O-01,with the question,yes,no
+zh-O-12,with the question,yes,no
+zh-X-01,with the question,yes,yes
+es-X-06,with the question,yes,no
+en-A-08,with the question,yes,yes
+zh-W-10,with the question,yes,no
+en-S-09,with the question,yes,no
+zh-O-23,with the question,yes,no
+fr-A-08,with the question,yes,yes
+en-A-05,with the question,yes,yes
+zh-W-12,with the question,yes,no
+zh-A-20,with the question,yes,yes
+en-W-17,with the question,yes,no
+zh-A-10,with the question,yes,yes
+en-X-05,with the question,yes,yes
+en-A-15,with the question,yes,yes
+zh-A-35,with the question,yes,yes
+de-X-04,with the question,yes,no
+ru-A-04,with the question,yes,yes
+zh-X-11,with the question,no,yes
+zh-A-44,with the question,yes,yes
+zh-X-05,with the question,yes,yes
+en-W-07,with the question,yes,no
+zh-A-39,with the question,yes,yes
+en-T-04,with the question,yes,no
+en-A-37,with the question,yes,yes
+zh-A-48,with the question,yes,yes
+zh-O-17,with the question,yes,no
+en-S-04,with the question,yes,no
+zh-W-06,with the question,yes,no
+de-O-04,with the question,yes,no
+en-A-27,with the question,yes,yes
+zh-W-21,with the question,yes,no
+ja-W-01,with the question,yes,no
+pt-W-03,with the question,yes,no
+zh-A-05,with the question,yes,yes
+zh-A-04,with the question,yes,yes
+zh-A-26,with the question,yes,yes
+en-A-34,with the question,yes,yes
+ja-X-01,with the question,yes,yes
+de-S-01,with the question,yes,no
+zh-O-07,with the question,yes,no
+ja-W-03,with the question,yes,no
+en-A-30,with the question,yes,yes
+it-A-04,with the question,yes,yes
+ja-A-01,with the question,no,no
+zh-O-01,with the question,yes,no
+en-A-22,with the question,yes,yes
+zh-A-16,with the question,yes,yes
+en-T-10,with the question,no,yes
+zh-O-24,with the question,yes,no
+en-A-06,with the question,yes,yes
+en-W-13,with the question,yes,no
+en-A-09,with the question,yes,yes
+fr-S-01,with the question,yes,no
+ko-A-03,with the question,yes,yes
+it-W-01,with the question,yes,no
+de-W-01,with the question,yes,no
+zh-O-13,with the question,yes,no
+zh-A-21,with the question,yes,yes
+ru-A-06,with the question,yes,yes
+ko-X-03,with the question,yes,yes
+en-S-06,with the question,yes,no
+en-O-11,with the question,yes,no
+ru-A-07,with the question,yes,yes
+ja-A-03,with the question,yes,yes
+en-T-12,with the question,no,yes
+en-A-25,with the question,yes,yes
+es-A-05,with the question,yes,yes
+ko-A-01,with the question,yes,yes
+zh-A-09,with the question,yes,yes
+es-A-09,with the question,yes,yes
+ja-A-04,with the question,yes,yes
+ko-A-05,with the question,yes,yes
+ru-X-02,with the question,yes,yes
+en-X-01,with the question,no,no
+de-X-01,with the question,yes,yes
+zh-A-06,with the question,yes,yes
+ja-X-02,with the question,yes,yes
+ko-W-04,with the question,yes,no
+zh-S-04,with the question,yes,no
+fr-X-05,with the question,yes,no
+ko-A-07,with the question,yes,yes
+ja-W-02,with the question,yes,no
+de-A-05,with the question,yes,yes
+en-S-08,with the question,yes,no
+zh-W-03,with the question,yes,no
+zh-W-09,with the question,yes,no
+fr-W-04,with the question,yes,no
+es-W-05,with the question,yes,no
+zh-S-05,with the question,yes,no
+pt-O-04,with the question,yes,no
+it-A-09,with the question,yes,yes
+fr-O-03,with the question,yes,no
+fr-W-03,with the question,yes,no
+fr-S-02,with the question,yes,no
+pt-A-02,with the question,yes,yes
+zh-A-45,with the question,yes,yes
+en-A-02,with the question,yes,yes
+ja-O-04,with the question,yes,no
+en-W-19,with the question,yes,no
+pt-S-02,with the question,yes,no
+fr-W-05,with the question,yes,no
+zh-A-46,with the question,yes,yes
+en-S-03,with the question,yes,no
+en-W-02,with the question,yes,no
+pt-T-01,with the question,yes,no
+fr-X-03,with the question,yes,yes
+ko-T-01,with the question,no,yes
+en-W-01,with the question,yes,no
+zh-O-20,with the question,yes,no
+zh-T-08,with the question,no,yes
+fr-O-02,with the question,yes,no
+zh-S-11,with the question,yes,no
+en-X-15,with the question,yes,no
+zh-O-19,with the question,yes,no
+en-T-06,with the question,yes,no
+de-A-09,with the question,yes,yes
+ru-A-01,with the question,yes,yes
+zh-X-18,with the question,yes,no
+en-W-18,with the question,yes,no
+zh-A-34,with the question,yes,yes
+pt-W-01,with the question,yes,no
+pt-O-05,with the question,yes,no
+en-A-18,with the question,yes,yes
+zh-S-08,with the question,yes,no
+ko-O-05,with the question,yes,no
+zh-A-36,with the question,yes,yes
+ru-W-05,with the question,no,yes
+en-T-02,with the question,yes,no
+de-X-06,with the question,yes,no
+it-W-04,with the question,yes,no
+zh-O-08,with the question,yes,no
+ru-O-05,with the question,yes,no
+ja-A-07,with the question,yes,yes
+zh-W-25,with the question,yes,no

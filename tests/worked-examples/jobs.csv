@@ -1,0 +1,871 @@
+id,kind of page,long,job
+examples-search-engine-1,search-engine,no,"Use the textbox to enter ""Lyda"" and press ""Search"", then find and click the 9th search result."
+examples-phone-book-1,phone-book,no,Find Angelica in the contact book and click on their address.
+examples-navigate-tree-1,navigate-tree,no,"Navigate through the file tree. Find and click on the folder or file named ""Agustina""."
+examples-odd-or-even-1,odd-or-even,no,Mark the numbers below as odd or even and press submit when done.
+examples-find-word-1,find-word,no,"Find the 7th word in the paragraph, type that into the textbox and press ""Submit""."
+examples-choose-date-medium-1,choose-date-medium,no,Select 11/02/2016 as the date and hit submit.
+examples-form-sequence-3-1,form-sequence-3,no,"Choose 5ft 9in from the dropdown, then click the button labeled ""Maybe""."
+examples-contract-1,contract,yes,"First: Scroll to the bottom of the textarea, enter the name ""Keli"" then press ""Cancel""
+Then: Search for western movies directed by Barber from year 1977.
+Then: Use the textbox to enter ""Riley"" and press ""Search"", then find and click the 2nd search result.
+Last: Find the email by Doralia and send it on to Misty. Write the name exactly as it stands here.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-checkboxes-soft-1,click-checkboxes-soft,no,"Select words similar to delicious, fire, house, chubby and click Submit."
+examples-click-tab-2-hard-1,click-tab-2-hard,no,"Switch between the tabs to find and click on the link ""at""."
+examples-grid-coordinate-1,grid-coordinate,no,"Click on the grid coordinate (-2,2)."
+examples-read-table-2-1,read-table-2,no,Enter the value that corresponds with each label into the form and submit when done.
+examples-office-1,office,yes,"First: Enter the username ""emile"" and the password ""zsGCU"" into the text fields and press login.
+Then: In my inbox, there is an email from Shelli and it needs to be deleted.
+Last: Find Elonore in the contact book and click on their email.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-count-shape-1,count-shape,no,How many small items are there? Click the button with the right number.
+examples-errands-1,errands,yes,"First: Navigate through the file tree. Find and click on the folder or file named ""Myron"".
+Then: Expand the sections below, to find and click on the link ""nec,."".
+Then: Find the 2nd word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Choose 5ft 10in from the dropdown, then click the button labeled ""Yes"".
+Then: Enter an item that starts with ""Fi"" and ends with ""nd"". Then press Submit.
+Last: Buy the ticket with the cheapest cost.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-collapsible-2-1,click-collapsible-2,no,"Expand the sections below, to find and click on the link ""sed.""."
+examples-trip-1,trip,yes,"First: Book the cheapest one-way flight from: Williamsburg, VA to: Kasaan, AK on 10/10/2016.
+Then: Send Albertina the email written by Adina. Write the name exactly as it stands here.
+Last: Check the 3rd radio button and enter the number ""34"" into the 2nd textbox. Then press Submit.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-inbox-1,inbox,yes,"First: Find Margarethe's email to delete it.
+Then: Find the 12th word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Select Pitcairn, Tonga from the scroll list and click Submit.
+Then: Click the ""Reply"" button on 7 posts by @massa and then click Submit.
+Last: Guess the number between 0-9 and press Submit. Use the feedback below to find the right number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-research-1,research,yes,"First: Use the textbox to enter ""Kanesha"" and press ""Search"", then find and click the 8th search result.
+Then: Enter the value that corresponds with each label into the form and submit when done.
+Then: Solve for x and type your answer into the textbox. Press Submit when done.
+Last: Buy the ticket with the cheapest cost.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-email-inbox-nl-turk-1,email-inbox-nl-turk,no,get rid of this email from Lynsey
+examples-files-1,files,yes,"First: Switch between the tabs to find and click on the link ""viverra"".
+Then: Select 8HR54, TNzfql, HtH, W5WqI, fXN7 and click Submit.
+Then: Navigate through the file tree. Find and click on the folder or file named ""Ignacio"".
+Last: Order 2 items that are dairy. Then press ""Order!"".
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-monday-1,monday,yes,"First: Enter the username ""lyda"" and the password ""nL0wf"" into the text fields and press login.
+Then: Check the 3rd radio button and enter the number ""4"" into the 2nd textbox. Then press Submit.
+Then: Select 12/22/2016 as the date and hit submit.
+Then: Click the ""Share"" button on all posts by @thaddeus and then click Submit.
+Last: Find Delila in the contact book and click on their address.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-evening-1,evening,yes,"First: Search for comedy movies directed by Oneill from year 1994.
+Then: Click the ""Reply"" button on all posts by @netus and then click Submit.
+Then: Select 12/16/2016 as the date and hit submit.
+Last: Click the cancel button.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-journey-1,journey,yes,"First: Order one of each item: Spinach and goat cheese dip, Cheese wheel. Then press ""Order!"".
+Then: Buy the ticket with the shortest duration.
+Last: Book the cheapest one-way flight from: IRK to: Kapalua, HI - Island of Maui, on 12/21/2016.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-form-sequence-2-1,form-sequence-2,no,"Check the 1st radio button and enter the number ""36"" into the 2nd textbox. Then press Submit."
+examples-click-scroll-list-1,click-scroll-list,no,"Select Nepal, Sri Lanka from the scroll list and click Submit."
+examples-use-autocomplete-1,use-autocomplete,no,"Enter an item that starts with ""Bh"" and ends with ""utan"". Then press Submit."
+examples-click-checkboxes-large-1,click-checkboxes-large,no,"Select gns9, 7XaRHjo, nRgQ0pK, wtKoO, FLHVSEg, sjq, DHj4wa, igdYJ, 0l and click Submit."
+examples-multi-orderings-1,multi-orderings,no,Search for comedy movies directed by Hayden from year 2007.
+examples-order-food-1,order-food,no,"Order one of each item: Ice cream sundae, Caesar Salad. Then press ""Order!""."
+examples-buy-ticket-1,buy-ticket,no,Buy the ticket with the longest duration.
+examples-party-1,party,yes,"First: Find Romonda in the contact book and click on their email.
+Then: Order 3 items that are peanuts. Then press ""Order!"".
+Then: Select words similar to tiny, genuine, start, rabbits, fearful and click Submit.
+Then: Find the 12th word in the paragraph, type that into the textbox and press ""Submit"".
+Last: Enter the username ""chas"" and the password ""9Z"" into the text fields and press login.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-school-1,school,yes,"First: Click on the grid coordinate (-2,-1).
+Then: Mark the numbers below as odd or even and press submit when done.
+Then: Type the total number of blocks into the textbox and press Submit.
+Then: How many circles are there? Click the button with the right number.
+Last: Solve for x and type your answer into the textbox. Press Submit when done.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,Copy the email from Camel and send it to Marleah. Write the name exactly as it stands here.
+examples-social-media-some-1,social-media-some,no,"Click the ""Reply"" button on 3 posts by @ashlea and then click Submit."
+examples-social-media-all-1,social-media-all,no,"Click the ""Share"" button on all posts by @pretium and then click Submit."
+examples-journey-2,journey,yes,"First: Order 4 items that are peanuts. Then press ""Order!"".
+Then: Buy the ticket with the cheapest cost.
+Last: Book the shortest one-way flight from: AZO to: Los Angeles, CA on 11/09/2016.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-read-table-2-2,read-table-2,no,Enter the value that corresponds with each label into the form and submit when done.
+examples-form-sequence-3-2,form-sequence-3,no,"Choose 5ft 10in from the dropdown, then click the button labeled ""No""."
+examples-click-checkboxes-large-2,click-checkboxes-large,no,"Select 3XzW, Gi8szs0, 5pgD, nsPJ2fg, 0dCtXud and click Submit."
+examples-odd-or-even-2,odd-or-even,no,Mark the numbers below as odd or even and press submit when done.
+examples-office-2,office,yes,"First: Enter the username ""marcella"" and the password ""i2h2"" into the text fields and press login.
+Then: Delete the email from Edita, please.
+Last: Find Jordan in the contact book and click on their email.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-inbox-2,inbox,yes,"First: I'd like to email Lizette the email I got from Tracy. Write the name exactly as it stands here.
+Then: Find the 6th word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Select Delphine, Shae from the scroll list and click Submit.
+Then: Click the ""Retweet"" button on 1 post by @donovan and then click Submit.
+Last: Guess the number between 0-9 and press Submit. Use the feedback below to find the right number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-order-food-2,order-food,no,"Order one of each item: Tofu and Vegetable stone pot, Spinach and goat cheese dip. Then press ""Order!""."
+examples-count-shape-2,count-shape,no,How many red items are there? Click the button with the right number.
+examples-monday-2,monday,yes,"First: Enter the username ""ignacio"" and the password ""IQDO"" into the text fields and press login.
+Then: Check the 2nd radio button and enter the number ""24"" into the 3rd textbox. Then press Submit.
+Then: Select 12/11/2016 as the date and hit submit.
+Then: Click the ""Like"" button on all posts by @id and then click Submit.
+Last: Find Carlye in the contact book and click on their phone number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-search-engine-2,search-engine,no,"Use the textbox to enter ""Kasie"" and press ""Search"", then find and click the 2nd search result."
+examples-find-word-2,find-word,no,"Find the 8th word in the paragraph, type that into the textbox and press ""Submit""."
+examples-grid-coordinate-2,grid-coordinate,no,"Click on the grid coordinate (-1,2)."
+examples-navigate-tree-2,navigate-tree,no,"Navigate through the file tree. Find and click on the folder or file named ""Thaddeus""."
+examples-click-tab-2-hard-2,click-tab-2-hard,no,"Switch between the tabs to find and click on the link ""rhoncus.""."
+examples-party-2,party,yes,"First: Find Stephana in the contact book and click on their email.
+Then: Order 3 items that are meat. Then press ""Order!"".
+Then: Select words similar to huge, real, water, preserve and click Submit.
+Then: Find the 3rd word in the paragraph, type that into the textbox and press ""Submit"".
+Last: Enter the username ""tula"" and the password ""yYXn6"" into the text fields and press login.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-errands-2,errands,yes,"First: Navigate through the file tree. Find and click on the folder or file named ""Michel"".
+Then: Expand the sections below, to find and click on the link ""Aliquet."".
+Then: Find the 2nd word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Choose 6ft 1in from the dropdown, then click the button labeled ""Maybe"".
+Then: Enter an item that starts with ""Na"" and ends with ""bia"". Then press Submit.
+Last: Buy the ticket with the shortest duration.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-collapsible-2-2,click-collapsible-2,no,"Expand the sections below, to find and click on the link ""Donec""."
+examples-use-autocomplete-2,use-autocomplete,no,"Enter an item that starts with ""Yeme"". Then press Submit."
+examples-social-media-all-2,social-media-all,no,"Click the ""Like"" button on all posts by @joye and then click Submit."
+examples-email-inbox-nl-turk-2,email-inbox-nl-turk,no,"In my inbox, find the email from Elke and mark it as important please."
+examples-choose-date-medium-2,choose-date-medium,no,Select 12/12/2016 as the date and hit submit.
+examples-buy-ticket-2,buy-ticket,no,Buy the ticket with the longest duration.
+examples-contract-2,contract,yes,"First: Click the cancel button.
+Then: Search for fantasy movies directed by Rose from year 1982.
+Then: Use the textbox to enter ""Emile"" and press ""Search"", then find and click the 7th search result.
+Last: Find Faye's email and forward it to Tonia, please. Write the name exactly as it stands here.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-phone-book-2,phone-book,no,Find Elnora in the contact book and click on their email.
+examples-multi-orderings-2,multi-orderings,no,Search for adventure movies directed by Moss from year 2015.
+examples-social-media-some-2,social-media-some,no,"Click the ""Share"" button on 1 post by @leo and then click Submit."
+examples-files-2,files,yes,"First: Switch between the tabs to find and click on the link ""sodales."".
+Then: Select dbt, lgBNouV, Syvr36, GFWi9, G5Jh and click Submit.
+Then: Navigate through the file tree. Find and click on the folder or file named ""Teodoro"".
+Last: Order one of each item: Grilled Pork Tenderloin, Spicy Thai Peanut Chicken. Then press ""Order!"".
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,Forward most recent email from Harley to Harriette. Write the name exactly as it stands here.
+examples-trip-2,trip,yes,"First: Book the cheapest one-way flight from: Delta Junction, AK to: Salina, KS on 12/12/2016.
+Then: I want to send Janna's email to Netta. Write the name exactly as it stands here.
+Last: Check the 1st radio button and enter the number ""-9"" into the 3rd textbox. Then press Submit.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-research-2,research,yes,"First: Use the textbox to enter ""Karrie"" and press ""Search"", then find and click the 6th search result.
+Then: Enter the value that corresponds with each label into the form and submit when done.
+Then: Solve for x and type your answer into the textbox. Press Submit when done.
+Last: Buy the ticket with the shortest duration.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-checkboxes-soft-2,click-checkboxes-soft,no,"Select words similar to actual, houses, TVs, corrupt, swine and click Submit."
+examples-school-2,school,yes,"First: Click on the grid coordinate (0,-1).
+Then: Mark the numbers below as odd or even and press submit when done.
+Then: Type the total number of blocks into the textbox and press Submit.
+Then: How many red js are there? Click the button with the right number.
+Last: Solve for x and type your answer into the textbox. Press Submit when done.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-form-sequence-2-2,form-sequence-2,no,"Check the 2nd radio button and enter the number ""-4"" into the 2nd textbox. Then press Submit."
+examples-click-scroll-list-2,click-scroll-list,no,"Select Cathee, Marjie from the scroll list and click Submit."
+examples-evening-2,evening,yes,"First: Search for horror movies directed by Griffith from year 1988.
+Then: Click the ""Share"" button on all posts by @cierra and then click Submit.
+Then: Select 11/11/2016 as the date and hit submit.
+Last: Click the cancel button.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,Find the Cordula email and forward it to Tess. Write the name exactly as it stands here.
+examples-find-word-3,find-word,no,"Find the 4th word in the paragraph, type that into the textbox and press ""Submit""."
+examples-office-3,office,yes,"First: Enter the username ""jess"" and the password ""PjVR"" into the text fields and press login.
+Then: Forward email from Guinevere to Alejandrina. Write the name exactly as it stands here.
+Last: Find Lenette in the contact book and click on their email.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-choose-date-medium-3,choose-date-medium,no,Select 11/05/2016 as the date and hit submit.
+examples-click-checkboxes-large-3,click-checkboxes-large,no,"Select vF4UA5, ofX, AK4P, CJcAW, nMEGDOK and click Submit."
+examples-click-checkboxes-soft-3,click-checkboxes-soft,no,"Select words similar to vehicles, fire, quiet and click Submit."
+examples-search-engine-3,search-engine,no,"Use the textbox to enter ""Jess"" and press ""Search"", then find and click the 8th search result."
+examples-buy-ticket-3,buy-ticket,no,Buy the ticket with the cheapest cost.
+examples-navigate-tree-3,navigate-tree,no,"Navigate through the file tree. Find and click on the folder or file named ""Cheree""."
+examples-party-3,party,yes,"First: Find Ricki in the contact book and click on their address.
+Then: Order 2 items that are vegan. Then press ""Order!"".
+Then: Select words similar to corrupt, wrong, carve, water, cheerful and click Submit.
+Then: Find the 11th word in the paragraph, type that into the textbox and press ""Submit"".
+Last: Enter the username ""bernardine"" and the password ""Sq"" into the text fields and press login.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-order-food-3,order-food,no,"Order 3 items that are peanuts. Then press ""Order!""."
+examples-click-tab-2-hard-3,click-tab-2-hard,no,"Switch between the tabs to find and click on the link ""nulla""."
+examples-read-table-2-3,read-table-2,no,Enter the value that corresponds with each label into the form and submit when done.
+examples-files-3,files,yes,"First: Switch between the tabs to find and click on the link ""Pulvinar"".
+Then: Select LH0Y03y, RLNa5Iy, V9zsD, MDy5z, Q0D, OgWYu, nX, RCVPs and click Submit.
+Then: Navigate through the file tree. Find and click on the folder or file named ""Juan"".
+Last: Order 4 items that are vegan. Then press ""Order!"".
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-grid-coordinate-3,grid-coordinate,no,"Click on the grid coordinate (-2,2)."
+examples-form-sequence-2-3,form-sequence-2,no,"Check the 3rd radio button and enter the number ""18"" into the 3rd textbox. Then press Submit."
+examples-trip-3,trip,yes,"First: Book the cheapest one-way flight from: Harrison, AR to: SMF on 10/17/2016.
+Then: Tessy must be forwarded email from Vivie. Write the name exactly as it stands here.
+Last: Check the 3rd radio button and enter the number ""37"" into the 3rd textbox. Then press Submit.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-phone-book-3,phone-book,no,Find Talia in the contact book and click on their phone number.
+examples-research-3,research,yes,"First: Use the textbox to enter ""Teodoro"" and press ""Search"", then find and click the 1st search result.
+Then: Enter the value that corresponds with each label into the form and submit when done.
+Then: Solve for x and type your answer into the textbox. Press Submit when done.
+Last: Buy the ticket with the cheapest cost.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-contract-3,contract,yes,"First: Scroll to the bottom of the textarea, enter the name ""Keli"" then press ""Agree""
+Then: Search for fantasy movies directed by Frost from year 1993.
+Then: Use the textbox to enter ""Kanesha"" and press ""Search"", then find and click the 2nd search result.
+Last: Give Randi Helge's Email. Write the name exactly as it stands here.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-school-3,school,yes,"First: Click on the grid coordinate (1,1).
+Then: Mark the numbers below as odd or even and press submit when done.
+Then: Type the total number of blocks into the textbox and press Submit.
+Then: How many letters are there? Click the button with the right number.
+Last: Solve for x and type your answer into the textbox. Press Submit when done.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-scroll-list-3,click-scroll-list,no,"Select Dominican Republic, Slovakia from the scroll list and click Submit."
+examples-social-media-all-3,social-media-all,no,"Click the ""Retweet"" button on all posts by @dolores and then click Submit."
+examples-monday-3,monday,yes,"First: Enter the username ""nieves"" and the password ""77Z"" into the text fields and press login.
+Then: Check the 2nd radio button and enter the number ""4"" into the 2nd textbox. Then press Submit.
+Then: Select 12/22/2016 as the date and hit submit.
+Then: Click the ""Reply"" button on all posts by @gravida and then click Submit.
+Last: Find Delcina in the contact book and click on their phone number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-count-shape-3,count-shape,no,How many large black items are there? Click the button with the right number.
+examples-evening-3,evening,yes,"First: Search for surreal movies directed by Bullock from year 1992.
+Then: Click the ""Share"" button on all posts by @nathalie and then click Submit.
+Then: Select 11/08/2016 as the date and hit submit.
+Last: Scroll to the bottom of the textarea, enter the name ""Rex"" then press ""Agree""
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-email-inbox-nl-turk-3,email-inbox-nl-turk,no,"In my inbox, find the email from Rivkah and mark it as important please."
+examples-form-sequence-3-3,form-sequence-3,no,"Choose 5ft 9in from the dropdown, then click the button labeled ""Yes""."
+examples-use-autocomplete-3,use-autocomplete,no,"Enter an item that starts with ""Jama"" and ends with ""ca"". Then press Submit."
+examples-multi-orderings-3,multi-orderings,no,Search for adventure movies directed by Wilson from year 1988.
+examples-odd-or-even-3,odd-or-even,no,Mark the numbers below as odd or even and press submit when done.
+examples-click-collapsible-2-3,click-collapsible-2,no,"Expand the sections below, to find and click on the link ""id""."
+examples-inbox-3,inbox,yes,"First: Send Colleen Sosanna's email. Write the name exactly as it stands here.
+Then: Find the 2nd word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Select Angola, Western Sahara from the scroll list and click Submit.
+Then: Click the ""Like"" button on 2 posts by @cheree and then click Submit.
+Last: Guess the number between 0-9 and press Submit. Use the feedback below to find the right number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-errands-3,errands,yes,"First: Navigate through the file tree. Find and click on the folder or file named ""Vanda"".
+Then: Expand the sections below, to find and click on the link ""Augue"".
+Then: Find the 1st word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Choose 5ft 9in from the dropdown, then click the button labeled ""No"".
+Then: Enter an item that starts with ""Kuw"" and ends with ""it"". Then press Submit.
+Last: Buy the ticket with the shortest duration.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-social-media-some-3,social-media-some,no,"Click the ""Retweet"" button on 4 posts by @cristin and then click Submit."
+examples-journey-3,journey,yes,"First: Order 3 items that are dairy. Then press ""Order!"".
+Then: Buy the ticket with the longest duration.
+Last: Book the shortest one-way flight from: Williston, ND to: Boulder, CO - Municipal Airport on 12/03/2016.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-find-word-4,find-word,no,"Find the 12th word in the paragraph, type that into the textbox and press ""Submit""."
+examples-office-4,office,yes,"First: Enter the username ""macie"" and the password ""FxMYd"" into the text fields and press login.
+Then: Select Cara's email and delete.
+Last: Find Angelina in the contact book and click on their phone number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-form-sequence-2-4,form-sequence-2,no,"Check the 1st radio button and enter the number ""44"" into the 3rd textbox. Then press Submit."
+examples-inbox-4,inbox,yes,"First: Pull up the email from Inez and let me send it to Willi. Write the name exactly as it stands here.
+Then: Find the 4th word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Select India, Costa Rica from the scroll list and click Submit.
+Then: Click the ""Reply"" button on 1 post by @joye and then click Submit.
+Last: Guess the number between 0-9 and press Submit. Use the feedback below to find the right number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-research-4,research,yes,"First: Use the textbox to enter ""Ashlea"" and press ""Search"", then find and click the 2nd search result.
+Then: Enter the value that corresponds with each label into the form and submit when done.
+Then: Solve for x and type your answer into the textbox. Press Submit when done.
+Last: Buy the ticket with the cheapest cost.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-order-food-4,order-food,no,"Order one of each item: Chocolate cake, Garlic bread. Then press ""Order!""."
+examples-search-engine-4,search-engine,no,"Use the textbox to enter ""Thaddeus"" and press ""Search"", then find and click the 9th search result."
+examples-click-checkboxes-large-4,click-checkboxes-large,no,"Select FRTUvei, ncH06V, PmDYnud, TlVq, QtdOnj, pc, dRek and click Submit."
+examples-choose-date-medium-4,choose-date-medium,no,Select 12/03/2016 as the date and hit submit.
+examples-click-tab-2-hard-4,click-tab-2-hard,no,"Switch between the tabs to find and click on the link ""Dignissim""."
+examples-social-media-all-4,social-media-all,no,"Click the ""Share"" button on all posts by @beaulah and then click Submit."
+examples-email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,Forward Oralla's email to Blancha. Write the name exactly as it stands here.
+examples-read-table-2-4,read-table-2,no,Enter the value that corresponds with each label into the form and submit when done.
+examples-party-4,party,yes,"First: Find Stephani in the contact book and click on their address.
+Then: Order one of each item: Ice cream sundae, Tofu and Vegetable stone pot. Then press ""Order!"".
+Then: Select words similar to sad, calm, unusual, end, despise and click Submit.
+Then: Find the 4th word in the paragraph, type that into the textbox and press ""Submit"".
+Last: Enter the username ""olin"" and the password ""NpGx9"" into the text fields and press login.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-social-media-some-4,social-media-some,no,"Click the ""Share"" button on 1 post by @nathalie and then click Submit."
+examples-evening-4,evening,yes,"First: Search for urban movies directed by Craig from year 1976.
+Then: Click the ""Like"" button on all posts by @nisi and then click Submit.
+Then: Select 11/08/2016 as the date and hit submit.
+Last: Scroll to the bottom of the textarea, enter the name ""Rex"" then press ""Cancel""
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-multi-orderings-4,multi-orderings,no,Search for drama movies directed by Haley from year 1992.
+examples-monday-4,monday,yes,"First: Enter the username ""leonie"" and the password ""zfj5u"" into the text fields and press login.
+Then: Check the 3rd radio button and enter the number ""-9"" into the 1st textbox. Then press Submit.
+Then: Select 12/07/2016 as the date and hit submit.
+Then: Click the ""Retweet"" button on all posts by @livia and then click Submit.
+Last: Find Ezmeralda in the contact book and click on their address.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-buy-ticket-4,buy-ticket,no,Buy the ticket with the cheapest cost.
+examples-use-autocomplete-4,use-autocomplete,no,"Enter an item that starts with ""Sing"" and ends with ""re"". Then press Submit."
+examples-form-sequence-3-4,form-sequence-3,no,"Choose 5ft 11in from the dropdown, then click the button labeled ""Maybe""."
+examples-contract-4,contract,yes,"First: Scroll to the bottom of the textarea, enter the name ""Briana"" then press ""Agree""
+Then: Search for satire movies directed by Shields from year 2001.
+Then: Use the textbox to enter ""Annis"" and press ""Search"", then find and click the 3rd search result.
+Last: Let Nerita receive the email message by Melinde. Write the name exactly as it stands here.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-grid-coordinate-4,grid-coordinate,no,"Click on the grid coordinate (0,0)."
+examples-email-inbox-nl-turk-4,email-inbox-nl-turk,no,"Reply to Betteann's most recent email ""Quis pellentesque mattis molestie."""
+examples-navigate-tree-4,navigate-tree,no,"Navigate through the file tree. Find and click on the folder or file named ""Ignacio""."
+examples-count-shape-4,count-shape,no,How many shapes are there? Click the button with the right number.
+examples-click-collapsible-2-4,click-collapsible-2,no,"Expand the sections below, to find and click on the link ""semper""."
+examples-click-checkboxes-soft-4,click-checkboxes-soft,no,Select words similar to television and click Submit.
+examples-click-scroll-list-4,click-scroll-list,no,"Select Lurleen, Florance from the scroll list and click Submit."
+examples-journey-4,journey,yes,"First: Order one of each item: Spaghetti and Meatballs, Coconut mango tart. Then press ""Order!"".
+Then: Buy the ticket with the longest duration.
+Last: Book the shortest one-way flight from: BYA to: TYS on 12/16/2016.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-trip-4,trip,yes,"First: Book the shortest one-way flight from: Billings, MT to: PIP on 12/01/2016.
+Then: Locate email from Fidelity and send to Danya. Write the name exactly as it stands here.
+Last: Check the 2nd radio button and enter the number ""48"" into the 3rd textbox. Then press Submit.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-phone-book-4,phone-book,no,Find Loise in the contact book and click on their phone number.
+examples-errands-4,errands,yes,"First: Navigate through the file tree. Find and click on the folder or file named ""Dannie"".
+Then: Expand the sections below, to find and click on the link ""tellus."".
+Then: Find the 1st word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Choose 6 ft from the dropdown, then click the button labeled ""No"".
+Then: Enter an item that starts with ""Isl"". Then press Submit.
+Last: Buy the ticket with the cheapest cost.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-files-4,files,yes,"First: Switch between the tabs to find and click on the link ""leo."".
+Then: Select xoyy, TU, wHrx, GF29, xRPmZMJ and click Submit.
+Then: Navigate through the file tree. Find and click on the folder or file named ""Dolores"".
+Last: Order one of each item: Spaghetti and Meatballs, Tofu and Vegetable stone pot. Then press ""Order!"".
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-odd-or-even-4,odd-or-even,no,Mark the numbers below as odd or even and press submit when done.
+examples-school-4,school,yes,"First: Click on the grid coordinate (0,2).
+Then: Mark the numbers below as odd or even and press submit when done.
+Then: Type the total number of blocks into the textbox and press Submit.
+Then: How many Vs are there? Click the button with the right number.
+Last: Solve for x and type your answer into the textbox. Press Submit when done.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-choose-date-medium-5,choose-date-medium,no,Select 11/08/2016 as the date and hit submit.
+examples-party-5,party,yes,"First: Find Nadya in the contact book and click on their phone number.
+Then: Order one of each item: Cheese wheel, Ice cream sundae. Then press ""Order!"".
+Then: Select words similar to mini, afraid, love and click Submit.
+Then: Find the 2nd word in the paragraph, type that into the textbox and press ""Submit"".
+Last: Enter the username ""keneth"" and the password ""l9q"" into the text fields and press login.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-checkboxes-large-5,click-checkboxes-large,no,"Select y5CQ, nsQubt7, mR, evAufUq, ZgqyZ, MFW, KJZ, 54 and click Submit."
+examples-read-table-2-5,read-table-2,no,Enter the value that corresponds with each label into the form and submit when done.
+examples-navigate-tree-5,navigate-tree,no,"Navigate through the file tree. Find and click on the folder or file named ""Lyda""."
+examples-evening-5,evening,yes,"First: Search for mystery movies directed by Knowles from year 1988.
+Then: Click the ""Like"" button on all posts by @rex and then click Submit.
+Then: Select 11/06/2016 as the date and hit submit.
+Last: Click the cancel button.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-trip-5,trip,yes,"First: Book the cheapest one-way flight from: SLK to: Pueblo, CO on 11/13/2016.
+Then: Forward Ariella a copy of Dorey's e-mail. Write the name exactly as it stands here.
+Last: Check the 2nd radio button and enter the number ""47"" into the 3rd textbox. Then press Submit.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-social-media-all-5,social-media-all,no,"Click the ""Like"" button on all posts by @agustina and then click Submit."
+examples-find-word-5,find-word,no,"Find the 4th word in the paragraph, type that into the textbox and press ""Submit""."
+examples-buy-ticket-5,buy-ticket,no,Buy the ticket with the most expensive cost.
+examples-odd-or-even-5,odd-or-even,no,Mark the numbers below as odd or even and press submit when done.
+examples-grid-coordinate-5,grid-coordinate,no,"Click on the grid coordinate (-2,0)."
+examples-multi-orderings-5,multi-orderings,no,Search for drama movies directed by Bailey from year 2014.
+examples-click-collapsible-2-5,click-collapsible-2,no,"Expand the sections below, to find and click on the link ""metus""."
+examples-phone-book-5,phone-book,no,Find Pavia in the contact book and click on their address.
+examples-school-5,school,yes,"First: Click on the grid coordinate (1,1).
+Then: Mark the numbers below as odd or even and press submit when done.
+Then: Type the total number of blocks into the textbox and press Submit.
+Then: How many large black fs are there? Click the button with the right number.
+Last: Solve for x and type your answer into the textbox. Press Submit when done.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-email-inbox-nl-turk-5,email-inbox-nl-turk,no,"Respond with ""Nulla nisl."" to Jaynell's email from Tuesday."
+examples-search-engine-5,search-engine,no,"Use the textbox to enter ""Enola"" and press ""Search"", then find and click the 8th search result."
+examples-email-inbox-forward-nl-turk-5,email-inbox-forward-nl-turk,no,Select email from Alejandrina and send to Danna. Write the name exactly as it stands here.
+examples-use-autocomplete-5,use-autocomplete,no,"Enter an item that starts with ""Ku"". Then press Submit."
+examples-journey-5,journey,yes,"First: Order 2 items that are dairy. Then press ""Order!"".
+Then: Buy the ticket with the shortest duration.
+Last: Book the cheapest one-way flight from: Lincoln, NE to: Escanaba, MI on 12/27/2016.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-research-5,research,yes,"First: Use the textbox to enter ""Karrie"" and press ""Search"", then find and click the 1st search result.
+Then: Enter the value that corresponds with each label into the form and submit when done.
+Then: Solve for x and type your answer into the textbox. Press Submit when done.
+Last: Buy the ticket with the cheapest cost.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-files-5,files,yes,"First: Switch between the tabs to find and click on the link ""et."".
+Then: Select aVUl44f, 6cBOp, 61hlk5K, QEpeU5, ktva2lT, T3Wj7 and click Submit.
+Then: Navigate through the file tree. Find and click on the folder or file named ""Livia"".
+Last: Order one of each item: Spinach and goat cheese dip, Chicken wings. Then press ""Order!"".
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-inbox-5,inbox,yes,"First: send ""Consequat nunc lectus."" to contact Dena
+Then: Find the 3rd word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Select Macedonia, Cayman Islands from the scroll list and click Submit.
+Then: Click the ""Reply"" button on 3 posts by @phasellus and then click Submit.
+Last: Guess the number between 0-9 and press Submit. Use the feedback below to find the right number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-count-shape-5,count-shape,no,How many large red items are there? Click the button with the right number.
+examples-form-sequence-3-5,form-sequence-3,no,"Choose 5ft 9in from the dropdown, then click the button labeled ""No""."
+examples-order-food-5,order-food,no,"Order one of each item: Caesar Salad, Grilled Pork Tenderloin. Then press ""Order!""."
+examples-office-5,office,yes,"First: Enter the username ""dannie"" and the password ""rjQL"" into the text fields and press login.
+Then: Foward the email by Gwenneth to Dolores please. Write the name exactly as it stands here.
+Last: Find Roselin in the contact book and click on their address.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-tab-2-hard-5,click-tab-2-hard,no,"Switch between the tabs to find and click on the link ""nunc""."
+examples-form-sequence-2-5,form-sequence-2,no,"Check the 2nd radio button and enter the number ""5"" into the 2nd textbox. Then press Submit."
+examples-click-scroll-list-5,click-scroll-list,no,"Select Monaco, India from the scroll list and click Submit."
+examples-contract-5,contract,yes,"First: Scroll to the bottom of the textarea, enter the name ""Briana"" then press ""Agree""
+Then: Search for historical movies directed by Hayes from year 1997.
+Then: Use the textbox to enter ""Olin"" and press ""Search"", then find and click the 3rd search result.
+Last: Find yesterday's emails from Mable and forward them to Lanette. Write the name exactly as it stands here.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-errands-5,errands,yes,"First: Navigate through the file tree. Find and click on the folder or file named ""Nathalie"".
+Then: Expand the sections below, to find and click on the link ""Quam"".
+Then: Find the 10th word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Choose 5ft 9in from the dropdown, then click the button labeled ""Yes"".
+Then: Enter an item that starts with ""Mo"" and ends with ""ova"". Then press Submit.
+Last: Buy the ticket with the shortest duration.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-monday-5,monday,yes,"First: Enter the username ""keneth"" and the password ""l0Bg"" into the text fields and press login.
+Then: Check the 3rd radio button and enter the number ""34"" into the 2nd textbox. Then press Submit.
+Then: Select 11/21/2016 as the date and hit submit.
+Then: Click the ""Reply"" button on all posts by @joye and then click Submit.
+Last: Find Wilhelmina in the contact book and click on their phone number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-checkboxes-soft-5,click-checkboxes-soft,no,Select words similar to delicious and click Submit.
+examples-social-media-some-5,social-media-some,no,"Click the ""Like"" button on 3 posts by @fusce and then click Submit."
+examples-order-food-6,order-food,no,"Order one of each item: Chicken wings, Grilled Pork Tenderloin. Then press ""Order!""."
+examples-click-tab-2-hard-6,click-tab-2-hard,no,"Switch between the tabs to find and click on the link ""venenatis,""."
+examples-read-table-2-6,read-table-2,no,Enter the value that corresponds with each label into the form and submit when done.
+examples-files-6,files,yes,"First: Switch between the tabs to find and click on the link ""eget."".
+Then: Select cYisw, ypsD, 8dlI6tV, xCoan, AJAv, bJ2Xo4j, L2Lb, 8m and click Submit.
+Then: Navigate through the file tree. Find and click on the folder or file named ""Augus"".
+Last: Order one of each item: Coconut mango tart, Cheese wheel. Then press ""Order!"".
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-evening-6,evening,yes,"First: Search for adventure movies directed by Snider from year 1995.
+Then: Click the ""Like"" button on all posts by @karrie and then click Submit.
+Then: Select 12/26/2016 as the date and hit submit.
+Last: Scroll to the bottom of the textarea, enter the name ""Keneth"" then press ""Agree""
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-school-6,school,yes,"First: Click on the grid coordinate (0,1).
+Then: Mark the numbers below as odd or even and press submit when done.
+Then: Type the total number of blocks into the textbox and press Submit.
+Then: How many large blue items are there? Click the button with the right number.
+Last: Solve for x and type your answer into the textbox. Press Submit when done.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-buy-ticket-6,buy-ticket,no,Buy the ticket with the cheapest cost.
+examples-email-inbox-forward-nl-turk-6,email-inbox-forward-nl-turk,no,send Franky's email to Elmira. Write the name exactly as it stands here.
+examples-phone-book-6,phone-book,no,Find Ermengarde in the contact book and click on their email.
+examples-contract-6,contract,yes,"First: Scroll to the bottom of the textarea, enter the name ""Truman"" then press ""Cancel""
+Then: Search for drama movies directed by Ferrell from year 2005.
+Then: Use the textbox to enter ""Dolores"" and press ""Search"", then find and click the 8th search result.
+Last: Forward Georgena email from Clemmy. Write the name exactly as it stands here.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-count-shape-6,count-shape,no,How many 6s are there? Click the button with the right number.
+examples-click-scroll-list-6,click-scroll-list,no,Select Liesa from the scroll list and click Submit.
+examples-navigate-tree-6,navigate-tree,no,"Navigate through the file tree. Find and click on the folder or file named ""Lyda""."
+examples-use-autocomplete-6,use-autocomplete,no,"Enter an item that starts with ""Am"" and ends with ""oa"". Then press Submit."
+examples-trip-6,trip,yes,"First: Book the shortest one-way flight from: Vail, CO - Van service to: LNS on 12/12/2016.
+Then: Find the e-mail from Blithe and send it to Robin. Write the name exactly as it stands here.
+Last: Check the 2nd radio button and enter the number ""23"" into the 3rd textbox. Then press Submit.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-find-word-6,find-word,no,"Find the 9th word in the paragraph, type that into the textbox and press ""Submit""."
+examples-form-sequence-2-6,form-sequence-2,no,"Check the 1st radio button and enter the number ""50"" into the 2nd textbox. Then press Submit."
+examples-research-6,research,yes,"First: Use the textbox to enter ""Myron"" and press ""Search"", then find and click the 6th search result.
+Then: Enter the value that corresponds with each label into the form and submit when done.
+Then: Solve for x and type your answer into the textbox. Press Submit when done.
+Last: Buy the ticket with the longest duration.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-form-sequence-3-6,form-sequence-3,no,"Choose 5ft 9in from the dropdown, then click the button labeled ""No""."
+examples-email-inbox-nl-turk-6,email-inbox-nl-turk,no,You must find Minette's email and mark it important.
+examples-click-checkboxes-large-6,click-checkboxes-large,no,"Select affd8, et, Bc, S0Z, 1E5BY, UMWj and click Submit."
+examples-click-checkboxes-soft-6,click-checkboxes-soft,no,Select words similar to rabbits and click Submit.
+examples-monday-6,monday,yes,"First: Enter the username ""cristin"" and the password ""dV"" into the text fields and press login.
+Then: Check the 2nd radio button and enter the number ""-8"" into the 2nd textbox. Then press Submit.
+Then: Select 12/09/2016 as the date and hit submit.
+Then: Click the ""Reply"" button on all posts by @volutpat and then click Submit.
+Last: Find Dinnie in the contact book and click on their address.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-social-media-some-6,social-media-some,no,"Click the ""Share"" button on 1 post by @lectus and then click Submit."
+examples-multi-orderings-6,multi-orderings,no,Search for satire movies directed by Evans from year 2017.
+examples-inbox-6,inbox,yes,"First: delete the message from Casi in my email
+Then: Find the 2nd word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Select Aland Islands, Brazil from the scroll list and click Submit.
+Then: Click the ""Retweet"" button on 1 post by @volutpat and then click Submit.
+Last: Guess the number between 0-9 and press Submit. Use the feedback below to find the right number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-journey-6,journey,yes,"First: Order one of each item: Cheese wheel, Chocolate cake. Then press ""Order!"".
+Then: Buy the ticket with the cheapest cost.
+Last: Book the cheapest one-way flight from: PTA to: AGN on 10/09/2016.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-grid-coordinate-6,grid-coordinate,no,"Click on the grid coordinate (-1,-2)."
+examples-office-6,office,yes,"First: Enter the username ""agustina"" and the password ""Et3t"" into the text fields and press login.
+Then: Star the email from Janella.
+Last: Find Janenna in the contact book and click on their address.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-search-engine-6,search-engine,no,"Use the textbox to enter ""Sergio"" and press ""Search"", then find and click the 2nd search result."
+examples-errands-6,errands,yes,"First: Navigate through the file tree. Find and click on the folder or file named ""Lyda"".
+Then: Expand the sections below, to find and click on the link ""phasellus."".
+Then: Find the 2nd word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Choose 6ft 1in from the dropdown, then click the button labeled ""Maybe"".
+Then: Enter an item that starts with ""Ser"" and ends with ""rbia"". Then press Submit.
+Last: Buy the ticket with the longest duration.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-odd-or-even-6,odd-or-even,no,Mark the numbers below as odd or even and press submit when done.
+examples-choose-date-medium-6,choose-date-medium,no,Select 11/14/2016 as the date and hit submit.
+examples-party-6,party,yes,"First: Find Traci in the contact book and click on their phone number.
+Then: Order one of each item: Ice cream sundae, Spaghetti and Meatballs. Then press ""Order!"".
+Then: Select words similar to wrong, cheerful, detest and click Submit.
+Then: Find the 6th word in the paragraph, type that into the textbox and press ""Submit"".
+Last: Enter the username ""tora"" and the password ""x5Q0o"" into the text fields and press login.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-social-media-all-6,social-media-all,no,"Click the ""Reply"" button on all posts by @arcu and then click Submit."
+examples-click-collapsible-2-6,click-collapsible-2,no,"Expand the sections below, to find and click on the link ""fermentum""."
+examples-contract-7,contract,yes,"First: Click the cancel button.
+Then: Search for mystery movies directed by Bailey from year 1991.
+Then: Use the textbox to enter ""Vanda"" and press ""Search"", then find and click the 4th search result.
+Last: Make sure the email written by Kittie is forwarded to Misha. Write the name exactly as it stands here.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-inbox-7,inbox,yes,"First: Find email from Chelsea and reply with ""Scelerisque."".
+Then: Find the 3rd word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Select Petronille from the scroll list and click Submit.
+Then: Click the ""Like"" button on 3 posts by @kasie and then click Submit.
+Last: Guess the number between 0-9 and press Submit. Use the feedback below to find the right number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-grid-coordinate-7,grid-coordinate,no,"Click on the grid coordinate (0,1)."
+examples-office-7,office,yes,"First: Enter the username ""teodoro"" and the password ""PhUp"" into the text fields and press login.
+Then: search contact Elicia and text him ""Sollicitudin.""
+Last: Find Wandis in the contact book and click on their phone number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-buy-ticket-7,buy-ticket,no,Buy the ticket with the longest duration.
+examples-count-shape-7,count-shape,no,How many large red 0s are there? Click the button with the right number.
+examples-odd-or-even-7,odd-or-even,no,Mark the numbers below as odd or even and press submit when done.
+examples-use-autocomplete-7,use-autocomplete,no,"Enter an item that starts with ""New"" and ends with ""and"". Then press Submit."
+examples-multi-orderings-7,multi-orderings,no,Search for thriller movies directed by Wolfe from year 2008.
+examples-email-inbox-nl-turk-7,email-inbox-nl-turk,no,Mark emails from Fredia as important.
+examples-navigate-tree-7,navigate-tree,no,"Navigate through the file tree. Find and click on the folder or file named ""Alan""."
+examples-click-checkboxes-soft-7,click-checkboxes-soft,no,"Select words similar to mini, vermillion and click Submit."
+examples-school-7,school,yes,"First: Click on the grid coordinate (-2,1).
+Then: Mark the numbers below as odd or even and press submit when done.
+Then: Type the total number of blocks into the textbox and press Submit.
+Then: How many circles are there? Click the button with the right number.
+Last: Solve for x and type your answer into the textbox. Press Submit when done.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-tab-2-hard-7,click-tab-2-hard,no,"Switch between the tabs to find and click on the link ""augue""."
+examples-phone-book-7,phone-book,no,Find Biddy in the contact book and click on their email.
+examples-click-collapsible-2-7,click-collapsible-2,no,"Expand the sections below, to find and click on the link ""Vitae.""."
+examples-trip-7,trip,yes,"First: Book the shortest one-way flight from: Klamath Falls, OR to: PDB on 12/15/2016.
+Then: Send to Elli the email from Allx. Write the name exactly as it stands here.
+Last: Check the 2nd radio button and enter the number ""36"" into the 1st textbox. Then press Submit.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-errands-7,errands,yes,"First: Navigate through the file tree. Find and click on the folder or file named ""Rex"".
+Then: Expand the sections below, to find and click on the link ""velit"".
+Then: Find the 7th word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Choose 5ft 10in from the dropdown, then click the button labeled ""Maybe"".
+Then: Enter an item that starts with ""Mal"" and ends with ""lta"". Then press Submit.
+Last: Buy the ticket with the shortest duration.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-social-media-all-7,social-media-all,no,"Click the ""Share"" button on all posts by @sed and then click Submit."
+examples-journey-7,journey,yes,"First: Order one of each item: Spaghetti and Meatballs, Tofu and Vegetable stone pot. Then press ""Order!"".
+Then: Buy the ticket with the shortest duration.
+Last: Book the cheapest one-way flight from: Tanana, AK to: PTH on 12/16/2016.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-read-table-2-7,read-table-2,no,Enter the value that corresponds with each label into the form and submit when done.
+examples-email-inbox-forward-nl-turk-7,email-inbox-forward-nl-turk,no,Send Debora the message from Beatrix. Write the name exactly as it stands here.
+examples-find-word-7,find-word,no,"Find the 5th word in the paragraph, type that into the textbox and press ""Submit""."
+examples-evening-7,evening,yes,"First: Search for urban movies directed by Guzman from year 1980.
+Then: Click the ""Share"" button on all posts by @keli and then click Submit.
+Then: Select 12/12/2016 as the date and hit submit.
+Last: Click the cancel button.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-checkboxes-large-7,click-checkboxes-large,no,"Select bRXc, ggqi, iosO, viOeV, oHpHj and click Submit."
+examples-search-engine-7,search-engine,no,"Use the textbox to enter ""Rex"" and press ""Search"", then find and click the 7th search result."
+examples-order-food-7,order-food,no,"Order 2 items that are vegan. Then press ""Order!""."
+examples-form-sequence-2-7,form-sequence-2,no,"Check the 1st radio button and enter the number ""15"" into the 2nd textbox. Then press Submit."
+examples-form-sequence-3-7,form-sequence-3,no,"Choose 5ft 11in from the dropdown, then click the button labeled ""Yes""."
+examples-party-7,party,yes,"First: Find Juliana in the contact book and click on their address.
+Then: Order one of each item: Ice cream sundae, Caesar Salad. Then press ""Order!"".
+Then: Select words similar to big and click Submit.
+Then: Find the 8th word in the paragraph, type that into the textbox and press ""Submit"".
+Last: Enter the username ""renda"" and the password ""etA7"" into the text fields and press login.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-social-media-some-7,social-media-some,no,"Click the ""Reply"" button on 1 post by @condimentum and then click Submit."
+examples-click-scroll-list-7,click-scroll-list,no,"Select Uganda, Egypt from the scroll list and click Submit."
+examples-files-7,files,yes,"First: Switch between the tabs to find and click on the link ""commodo,"".
+Then: Select dEO, XI8jn, rmmGRe, upW, VlyXew2, cUHMr, kOIm, rS4ccsU, tqEV7vv and click Submit.
+Then: Navigate through the file tree. Find and click on the folder or file named ""Chas"".
+Last: Order 4 items that are vegan. Then press ""Order!"".
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-research-7,research,yes,"First: Use the textbox to enter ""Tula"" and press ""Search"", then find and click the 2nd search result.
+Then: Enter the value that corresponds with each label into the form and submit when done.
+Then: Solve for x and type your answer into the textbox. Press Submit when done.
+Last: Buy the ticket with the longest duration.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-choose-date-medium-7,choose-date-medium,no,Select 11/13/2016 as the date and hit submit.
+examples-monday-7,monday,yes,"First: Enter the username ""kenda"" and the password ""w6"" into the text fields and press login.
+Then: Check the 1st radio button and enter the number ""8"" into the 2nd textbox. Then press Submit.
+Then: Select 12/13/2016 as the date and hit submit.
+Then: Click the ""Like"" button on all posts by @etiam and then click Submit.
+Last: Find Leyla in the contact book and click on their address.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-tab-2-hard-8,click-tab-2-hard,no,"Switch between the tabs to find and click on the link ""facilisis""."
+examples-email-inbox-forward-nl-turk-8,email-inbox-forward-nl-turk,no,send Gusella the email from Wilone. Write the name exactly as it stands here.
+examples-monday-8,monday,yes,"First: Enter the username ""bernardine"" and the password ""6Eiyv"" into the text fields and press login.
+Then: Check the 3rd radio button and enter the number ""0"" into the 3rd textbox. Then press Submit.
+Then: Select 11/29/2016 as the date and hit submit.
+Then: Click the ""Share"" button on all posts by @ashlea and then click Submit.
+Last: Find Halli in the contact book and click on their email.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-trip-8,trip,yes,"First: Book the cheapest one-way flight from: KXA to: HSV on 10/18/2016.
+Then: I need you to forward the email to Florinda from Jamie. Write the name exactly as it stands here.
+Last: Check the 1st radio button and enter the number ""18"" into the 2nd textbox. Then press Submit.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-social-media-all-8,social-media-all,no,"Click the ""Share"" button on all posts by @malesuada and then click Submit."
+examples-evening-8,evening,yes,"First: Search for historical movies directed by Dominguez from year 2001.
+Then: Click the ""Reply"" button on all posts by @ultricies and then click Submit.
+Then: Select 11/20/2016 as the date and hit submit.
+Last: Scroll to the bottom of the textarea, enter the name ""Deneen"" then press ""Agree""
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-use-autocomplete-8,use-autocomplete,no,"Enter an item that starts with ""Leso"". Then press Submit."
+examples-read-table-2-8,read-table-2,no,Enter the value that corresponds with each label into the form and submit when done.
+examples-click-checkboxes-large-8,click-checkboxes-large,no,"Select nCMP, wKv, zRh0Qg, rwkJ, 5P7I, 3iL5S, dzY, 95MCi and click Submit."
+examples-click-scroll-list-8,click-scroll-list,no,Select Nari from the scroll list and click Submit.
+examples-search-engine-8,search-engine,no,"Use the textbox to enter ""Enola"" and press ""Search"", then find and click the 7th search result."
+examples-click-checkboxes-soft-8,click-checkboxes-soft,no,"Select words similar to cheerful, end, unusual, retain, tragic and click Submit."
+examples-grid-coordinate-8,grid-coordinate,no,"Click on the grid coordinate (0,-2)."
+examples-multi-orderings-8,multi-orderings,no,Search for political movies directed by Fitzpatrick from year 2008.
+examples-navigate-tree-8,navigate-tree,no,"Navigate through the file tree. Find and click on the folder or file named ""Kasie""."
+examples-form-sequence-2-8,form-sequence-2,no,"Check the 2nd radio button and enter the number ""50"" into the 2nd textbox. Then press Submit."
+examples-inbox-8,inbox,yes,"First: pull up Malissa email and responds with ""Pharetra mauris volutpat, velit.""
+Then: Find the 3rd word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Select Lotty, Phaidra from the scroll list and click Submit.
+Then: Click the ""Retweet"" button on 1 post by @sergio and then click Submit.
+Last: Guess the number between 0-9 and press Submit. Use the feedback below to find the right number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-errands-8,errands,yes,"First: Navigate through the file tree. Find and click on the folder or file named ""Cheree"".
+Then: Expand the sections below, to find and click on the link ""nisl"".
+Then: Find the 7th word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Choose 5ft 10in from the dropdown, then click the button labeled ""No"".
+Then: Enter an item that starts with ""Pu"" and ends with ""ico"". Then press Submit.
+Last: Buy the ticket with the longest duration.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-count-shape-8,count-shape,no,How many yellow items are there? Click the button with the right number.
+examples-contract-8,contract,yes,"First: Click the cancel button.
+Then: Search for urban movies directed by Greene from year 2013.
+Then: Use the textbox to enter ""Kasie"" and press ""Search"", then find and click the 3rd search result.
+Last: Find Klarrisa's email, forward to Aleece. Write the name exactly as it stands here.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-form-sequence-3-8,form-sequence-3,no,"Choose 6 ft from the dropdown, then click the button labeled ""Yes""."
+examples-phone-book-8,phone-book,no,Find Flossy in the contact book and click on their email.
+examples-party-8,party,yes,"First: Find Karna in the contact book and click on their email.
+Then: Order one of each item: Coconut mango tart, Tofu and Vegetable stone pot. Then press ""Order!"".
+Then: Select words similar to hate and click Submit.
+Then: Find the 8th word in the paragraph, type that into the textbox and press ""Submit"".
+Last: Enter the username ""nathalie"" and the password ""hOh"" into the text fields and press login.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-journey-8,journey,yes,"First: Order one of each item: Caesar Salad, Grilled Pork Tenderloin. Then press ""Order!"".
+Then: Buy the ticket with the cheapest cost.
+Last: Book the shortest one-way flight from: BDL to: BPT on 10/17/2016.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-email-inbox-nl-turk-8,email-inbox-nl-turk,no,Please find the email Uta sent me and file it as important
+examples-order-food-8,order-food,no,"Order one of each item: Garlic bread, Tofu and Vegetable stone pot. Then press ""Order!""."
+examples-social-media-some-8,social-media-some,no,"Click the ""Retweet"" button on 2 posts by @egestas and then click Submit."
+examples-office-8,office,yes,"First: Enter the username ""juan"" and the password ""Xc"" into the text fields and press login.
+Then: Pull up the e-mail from Cal and forward it to Ronnica. Write the name exactly as it stands here.
+Last: Find Pooh in the contact book and click on their address.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-odd-or-even-8,odd-or-even,no,Mark the numbers below as odd or even and press submit when done.
+examples-school-8,school,yes,"First: Click on the grid coordinate (2,0).
+Then: Mark the numbers below as odd or even and press submit when done.
+Then: Type the total number of blocks into the textbox and press Submit.
+Then: How many large blue items are there? Click the button with the right number.
+Last: Solve for x and type your answer into the textbox. Press Submit when done.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-research-8,research,yes,"First: Use the textbox to enter ""Donovan"" and press ""Search"", then find and click the 1st search result.
+Then: Enter the value that corresponds with each label into the form and submit when done.
+Then: Solve for x and type your answer into the textbox. Press Submit when done.
+Last: Buy the ticket with the cheapest cost.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-choose-date-medium-8,choose-date-medium,no,Select 12/12/2016 as the date and hit submit.
+examples-files-8,files,yes,"First: Switch between the tabs to find and click on the link ""Ornare."".
+Then: Select 9NnV2, QU0f6Z, Yv, dcI7, uoqI, s8OS, FcRw and click Submit.
+Then: Navigate through the file tree. Find and click on the folder or file named ""Sergio"".
+Last: Order one of each item: Chicken wings, Spaghetti and Meatballs. Then press ""Order!"".
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-buy-ticket-8,buy-ticket,no,Buy the ticket with the most expensive cost.
+examples-click-collapsible-2-8,click-collapsible-2,no,"Expand the sections below, to find and click on the link ""in""."
+examples-find-word-8,find-word,no,"Find the 5th word in the paragraph, type that into the textbox and press ""Submit""."
+examples-inbox-9,inbox,yes,"First: Respond with ""Pharetra,. Feugiat."" to Josselyn's email from Tuesday.
+Then: Find the 8th word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Select Canada, Bouvet Island from the scroll list and click Submit.
+Then: Click the ""Retweet"" button on 5 posts by @tora and then click Submit.
+Last: Guess the number between 0-9 and press Submit. Use the feedback below to find the right number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-phone-book-9,phone-book,no,Find Morna in the contact book and click on their email.
+examples-email-inbox-nl-turk-9,email-inbox-nl-turk,no,"Reply to Lynea's email ""Aliquet egestas."""
+examples-social-media-all-9,social-media-all,no,"Click the ""Retweet"" button on all posts by @diam and then click Submit."
+examples-form-sequence-3-9,form-sequence-3,no,"Choose 5ft 9in from the dropdown, then click the button labeled ""No""."
+examples-count-shape-9,count-shape,no,How many green items are there? Click the button with the right number.
+examples-search-engine-9,search-engine,no,"Use the textbox to enter ""Kanesha"" and press ""Search"", then find and click the 1st search result."
+examples-journey-9,journey,yes,"First: Order one of each item: Spaghetti and Meatballs, Spicy Thai Peanut Chicken. Then press ""Order!"".
+Then: Buy the ticket with the cheapest cost.
+Last: Book the shortest one-way flight from: LPS to: HVR on 12/25/2016.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-trip-9,trip,yes,"First: Book the cheapest one-way flight from: UGB to: JLN on 12/23/2016.
+Then: Find the first email from Shea and forward it to Stepha. Write the name exactly as it stands here.
+Last: Check the 2nd radio button and enter the number ""48"" into the 2nd textbox. Then press Submit.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-buy-ticket-9,buy-ticket,no,Buy the ticket with the shortest duration.
+examples-grid-coordinate-9,grid-coordinate,no,"Click on the grid coordinate (0,0)."
+examples-read-table-2-9,read-table-2,no,Enter the value that corresponds with each label into the form and submit when done.
+examples-choose-date-medium-9,choose-date-medium,no,Select 12/14/2016 as the date and hit submit.
+examples-multi-orderings-9,multi-orderings,no,Search for adventure movies directed by Spence from year 2015.
+examples-contract-9,contract,yes,"First: Click the cancel button.
+Then: Search for mystery movies directed by Moon from year 1999.
+Then: Use the textbox to enter ""Truman"" and press ""Search"", then find and click the 6th search result.
+Last: Forward most recent email from Aveline to Babs. Write the name exactly as it stands here.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-find-word-9,find-word,no,"Find the 1st word in the paragraph, type that into the textbox and press ""Submit""."
+examples-office-9,office,yes,"First: Enter the username ""ashlea"" and the password ""pAN"" into the text fields and press login.
+Then: Find the email from Maritsa and mark it important
+Last: Find Dominica in the contact book and click on their phone number.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-files-9,files,yes,"First: Switch between the tabs to find and click on the link ""sollicitudin"".
+Then: Select 70AC, GrlwYYh, xSwfR, Ex6, lopjdI, nEWA60, RejUP, EzMTmi, eyBUDi, 7N5z, E4PH6Bq, oGFIhA and click Submit.
+Then: Navigate through the file tree. Find and click on the folder or file named ""Keneth"".
+Last: Order 3 items that are dairy. Then press ""Order!"".
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-tab-2-hard-9,click-tab-2-hard,no,"Switch between the tabs to find and click on the link ""Morbi""."
+examples-click-checkboxes-large-9,click-checkboxes-large,no,"Select FXxhqYr, M4tFVby, jMmAcc, hW, WVEpH, diKRXZ, tIxl, AArHYD4, T0ZYnl and click Submit."
+examples-party-9,party,yes,"First: Find Erma in the contact book and click on their email.
+Then: Order 2 items that are dairy. Then press ""Order!"".
+Then: Select words similar to water and click Submit.
+Then: Find the 1st word in the paragraph, type that into the textbox and press ""Submit"".
+Last: Enter the username ""leonie"" and the password ""Jj"" into the text fields and press login.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-order-food-9,order-food,no,"Order one of each item: Chicken wings, Garlic bread. Then press ""Order!""."
+examples-click-collapsible-2-9,click-collapsible-2,no,"Expand the sections below, to find and click on the link ""habitant""."
+examples-navigate-tree-9,navigate-tree,no,"Navigate through the file tree. Find and click on the folder or file named ""Deneen""."
+examples-school-9,school,yes,"First: Click on the grid coordinate (1,1).
+Then: Mark the numbers below as odd or even and press submit when done.
+Then: Type the total number of blocks into the textbox and press Submit.
+Then: How many rectangles are there? Click the button with the right number.
+Last: Solve for x and type your answer into the textbox. Press Submit when done.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-monday-9,monday,yes,"First: Enter the username ""cristin"" and the password ""B1"" into the text fields and press login.
+Then: Check the 3rd radio button and enter the number ""2"" into the 3rd textbox. Then press Submit.
+Then: Select 12/12/2016 as the date and hit submit.
+Then: Click the ""Reply"" button on all posts by @elit and then click Submit.
+Last: Find Tomi in the contact book and click on their email.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-checkboxes-soft-9,click-checkboxes-soft,no,"Select words similar to big, keep, afraid, real, end and click Submit."
+examples-form-sequence-2-9,form-sequence-2,no,"Check the 1st radio button and enter the number ""24"" into the 2nd textbox. Then press Submit."
+examples-errands-9,errands,yes,"First: Navigate through the file tree. Find and click on the folder or file named ""Dolores"".
+Then: Expand the sections below, to find and click on the link ""amet"".
+Then: Find the 6th word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Choose 6 ft from the dropdown, then click the button labeled ""Maybe"".
+Then: Enter an item that starts with ""Jama"". Then press Submit.
+Last: Buy the ticket with the most expensive cost.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-odd-or-even-9,odd-or-even,no,Mark the numbers below as odd or even and press submit when done.
+examples-click-scroll-list-9,click-scroll-list,no,Select Donni from the scroll list and click Submit.
+examples-evening-9,evening,yes,"First: Search for drama movies directed by Holder from year 2009.
+Then: Click the ""Like"" button on all posts by @dolores and then click Submit.
+Then: Select 11/12/2016 as the date and hit submit.
+Last: Scroll to the bottom of the textarea, enter the name ""Truman"" then press ""Agree""
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-social-media-some-9,social-media-some,no,"Click the ""Reply"" button on 1 post by @pretium and then click Submit."
+examples-research-9,research,yes,"First: Use the textbox to enter ""Keli"" and press ""Search"", then find and click the 2nd search result.
+Then: Enter the value that corresponds with each label into the form and submit when done.
+Then: Solve for x and type your answer into the textbox. Press Submit when done.
+Last: Buy the ticket with the shortest duration.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-email-inbox-forward-nl-turk-9,email-inbox-forward-nl-turk,no,Send Lory the email written by Tori. Write the name exactly as it stands here.
+examples-use-autocomplete-9,use-autocomplete,no,"Enter an item that starts with ""Togo"" and ends with ""Togo"". Then press Submit."
+examples-odd-or-even-10,odd-or-even,no,Mark the numbers below as odd or even and press submit when done.
+examples-navigate-tree-10,navigate-tree,no,"Navigate through the file tree. Find and click on the folder or file named ""Annis""."
+examples-party-10,party,yes,"First: Find Martie in the contact book and click on their email.
+Then: Order one of each item: Spaghetti and Meatballs, Coconut mango tart. Then press ""Order!"".
+Then: Select words similar to scarlet, TVs, hide, love and click Submit.
+Then: Find the 6th word in the paragraph, type that into the textbox and press ""Submit"".
+Last: Enter the username ""ignacio"" and the password ""i898"" into the text fields and press login.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-office-10,office,yes,"First: Enter the username ""livia"" and the password ""g9yGF"" into the text fields and press login.
+Then: get rid of this email from Audi
+Last: Find Caroljean in the contact book and click on their address.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-multi-orderings-10,multi-orderings,no,Search for western movies directed by Hogan from year 2012.
+examples-research-10,research,yes,"First: Use the textbox to enter ""Chas"" and press ""Search"", then find and click the 6th search result.
+Then: Enter the value that corresponds with each label into the form and submit when done.
+Then: Solve for x and type your answer into the textbox. Press Submit when done.
+Last: Buy the ticket with the shortest duration.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-collapsible-2-10,click-collapsible-2,no,"Expand the sections below, to find and click on the link ""Libero.""."
+examples-school-10,school,yes,"First: Click on the grid coordinate (-1,-2).
+Then: Mark the numbers below as odd or even and press submit when done.
+Then: Type the total number of blocks into the textbox and press Submit.
+Then: How many red es are there? Click the button with the right number.
+Last: Solve for x and type your answer into the textbox. Press Submit when done.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-contract-10,contract,yes,"First: Scroll to the bottom of the textarea, enter the name ""Jerald"" then press ""Cancel""
+Then: Search for romance movies directed by Todd from year 2015.
+Then: Use the textbox to enter ""Renda"" and press ""Search"", then find and click the 2nd search result.
+Last: Forward Wilhelmina a copy of Joye's e-mail. Write the name exactly as it stands here.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-use-autocomplete-10,use-autocomplete,no,"Enter an item that starts with ""Som"" and ends with ""ia"". Then press Submit."
+examples-form-sequence-3-10,form-sequence-3,no,"Choose 5ft 9in from the dropdown, then click the button labeled ""No""."
+examples-trip-10,trip,yes,"First: Book the cheapest one-way flight from: Oxnard/Ventura, CA to: Lewisburg, WV on 11/08/2016.
+Then: Send Email in primary from Jami to Davina. Write the name exactly as it stands here.
+Last: Check the 3rd radio button and enter the number ""-7"" into the 1st textbox. Then press Submit.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-search-engine-10,search-engine,no,"Use the textbox to enter ""Leonie"" and press ""Search"", then find and click the 7th search result."
+examples-click-checkboxes-soft-10,click-checkboxes-soft,no,"Select words similar to slice, mini, bunny and click Submit."
+examples-phone-book-10,phone-book,no,Find Tim in the contact book and click on their phone number.
+examples-errands-10,errands,yes,"First: Navigate through the file tree. Find and click on the folder or file named ""Teodoro"".
+Then: Expand the sections below, to find and click on the link ""eget"".
+Then: Find the 3rd word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Choose 6ft 1in from the dropdown, then click the button labeled ""No"".
+Then: Enter an item that starts with ""Syri"" and ends with ""blic"". Then press Submit.
+Last: Buy the ticket with the cheapest cost.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-evening-10,evening,yes,"First: Search for crime movies directed by Hines from year 2016.
+Then: Click the ""Reply"" button on all posts by @pellentesque and then click Submit.
+Then: Select 12/11/2016 as the date and hit submit.
+Last: Click the cancel button.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-find-word-10,find-word,no,"Find the 7th word in the paragraph, type that into the textbox and press ""Submit""."
+examples-files-10,files,yes,"First: Switch between the tabs to find and click on the link ""nisl,."".
+Then: Select xJIvAqS, z3HOG, KeZvlVw, uRAs, xARz, Qd8WA, UK and click Submit.
+Then: Navigate through the file tree. Find and click on the folder or file named ""Annis"".
+Last: Order one of each item: Grilled Pork Tenderloin, Chicken wings. Then press ""Order!"".
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-count-shape-10,count-shape,no,How many yellow items are there? Click the button with the right number.
+examples-monday-10,monday,yes,"First: Enter the username ""augus"" and the password ""TSPzU"" into the text fields and press login.
+Then: Check the 2nd radio button and enter the number ""26"" into the 3rd textbox. Then press Submit.
+Then: Select 11/19/2016 as the date and hit submit.
+Then: Click the ""Reply"" button on all posts by @donec and then click Submit.
+Last: Find Denice in the contact book and click on their address.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-click-tab-2-hard-10,click-tab-2-hard,no,"Switch between the tabs to find and click on the link ""Enim""."
+examples-click-checkboxes-large-10,click-checkboxes-large,no,"Select zzcMprA, gjwX7, 0lP9Bl, o1Cxr1k, 1jewo and click Submit."
+examples-order-food-10,order-food,no,"Order one of each item: Spicy Thai Peanut Chicken, Grilled Pork Tenderloin. Then press ""Order!""."
+examples-click-scroll-list-10,click-scroll-list,no,"Select Mufinella, Jami from the scroll list and click Submit."
+examples-form-sequence-2-10,form-sequence-2,no,"Check the 3rd radio button and enter the number ""49"" into the 2nd textbox. Then press Submit."
+examples-email-inbox-nl-turk-10,email-inbox-nl-turk,no,Find Legra's email and mark it was important.
+examples-buy-ticket-10,buy-ticket,no,Buy the ticket with the most expensive cost.
+examples-grid-coordinate-10,grid-coordinate,no,"Click on the grid coordinate (1,2)."
+examples-social-media-all-10,social-media-all,no,"Click the ""Like"" button on all posts by @purus and then click Submit."
+examples-email-inbox-forward-nl-turk-10,email-inbox-forward-nl-turk,no,Send to Nani the email in this app that is written by Meridith. Write the name exactly as it stands here.
+examples-read-table-2-10,read-table-2,no,Enter the value that corresponds with each label into the form and submit when done.
+examples-social-media-some-10,social-media-some,no,"Click the ""Like"" button on 1 post by @enim and then click Submit."
+examples-choose-date-medium-10,choose-date-medium,no,Select 11/09/2016 as the date and hit submit.
+examples-journey-10,journey,yes,"First: Order one of each item: Grilled Pork Tenderloin, Cheese wheel. Then press ""Order!"".
+Then: Buy the ticket with the shortest duration.
+Last: Book the cheapest one-way flight from: Fort Wayne, IN to: Ekuk, AK on 10/20/2016.
+Each part has its own page. The next page opens by itself when a part is finished."
+examples-inbox-10,inbox,yes,"First: Take Gabrielle's email and reply with ""Enim, tristique sit ornare."".
+Then: Find the 1st word in the paragraph, type that into the textbox and press ""Submit"".
+Then: Select Bouvet Island from the scroll list and click Submit.
+Then: Click the ""Retweet"" button on 3 posts by @ipsum and then click Submit.
+Last: Guess the number between 0-9 and press Submit. Use the feedback below to find the right number.
+Each part has its own page. The next page opens by itself when a part is finished."

@@ -1,0 +1,26 @@
+The plan of this test, written before the run and not changed after it. Left out are only sentences about prices and storage, and the names of folders, cloud services and earlier runs.
+------------------------------------------------------------------------
+
+Does "that one again" work if words that only point don't count as naming a square?      Small-card test, written 23 December 2026, 4:15 PM, before any answer to these sentences was seen. The rule is not changed after the data.
+
+THE IDEA   After "three clicks on red" somebody says "that one again". A second question asks the model what it heard, which words say the square, and whether the same is wanted again. If a square is named, the page leaves everything as it is.
+   In the last test (Dec 23, 3:18 PM) that worked for 8 of 18 recordings of this kind, because the model gave "that one" as the words that say the square.
+   NEW   Words that only point ("that one", "it", "the same square", also in Spanish, French, German and Mandarin) are no named square, but only if the model says "yes, again". It gives 17 of 18, but on the sentences that showed the fault, so it proves nothing.
+WHAT RUNS   One question for each recording, the one that passed the last test (wording "copied"), 4-bit Qwen3-Omni, /v1/chat/completions, temperature 0, four at a time. 240 recordings and 3 as a check, about 3 minutes. No pictures.
+BEFORE AND AFTER   The same answers are read twice, by the page's own code: before.mjs is request.mjs of the local commit be3735a3e, after.mjs the one of 12e1d4bc3. Only that reading differs. So each difference comes from the change.
+RECORDINGS   120 new sentences, two made voices each. The idea for the change is older than the sentences. None was played to a model before.
+   English  80 follow-ups that point ("Redo this one, same amount.")   50 wishes for another square ("the other one", "the one to the right")   40 remarks and talk to others ("I've already heard that one.")
+            30 wishes for the same on a square that is pointed at right now ("now that one too"). Only reported: the page counts to the same number then and never chooses the square, so both readings can be right.
+   Spanish, French, German, Mandarin  24 follow-ups, 16 wishes for another square. Only reported, too few for a verdict.
+
+   A second listener (Whisper small) understood 234 of 240 recordings well. The six others (three English, three German) stay in, because before and after read the same answer.
+
+THE RULE, on the English recordings. "Found" is again or ask. PASSES if both hold:
+   clearly better   more follow-ups are found after than before, exact sign test on the 40 sentences (both voices together), p below 0.025
+   no harm          of the 50 wishes for another square at most 2 are taken for "again", and of the 40 remarks at most 2, and in each of the two groups at most 1 more than before
+80 in 100 follow-ups found is a goal, not a condition. The report says plainly if it was missed.
+NEAR MISS, kept as a local commit and not called a pass: no harm holds and p is below 0.1.   Otherwise the commit is taken out again.   INCOMPLETE if any answer is missing.
+Computer voices, the small model, and only the question: not the live page, not real people. One run.
+
+HOW TO RUN IT   URL=http://127.0.0.1:8091 MODEL=<served name> OUT=<own folder> PY=<python 3> UNTIL=<optional> bash run.sh      nothing but Python's standard library
+   0 all asked, 11 used but not complete, 90 not used. Please save OUT. The verdict: node judge.mjs OUT, can be made anywhere afterwards.

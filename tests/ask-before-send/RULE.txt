@@ -1,0 +1,40 @@
+The plan of this test, written before the run and not changed after it. Left out are only sentences about prices and storage, and the names of folders, cloud services and earlier runs.
+------------------------------------------------------------------------
+
+Written December 24, 2026, before the run. Set B was drawn by a fixed rule. The page was frozen at 05:09 UTC, before whoever built it had read a sentence of set B. A few were seen afterwards, in the output of the rehearsal.
+
+Question: does the page's short question stop the compressed small model from getting the order form ready before the user asks, without holding back the Sends that the user wants?
+
+What runs
+One L4 (24 GB). vllm-omni main 38e2c1ca67 with two of our own changes: the listening part of Qwen3-Omni alone (daea427b8) and finished tool calls stay in the
+conversation (#12941, keep-calls.patch d8d53b1d). Commit 29686b5, from server.bundle.
+Model: Intel/Qwen3-Omni-30B-A3B-Instruct-int4-AutoRound, commit c3ef7bbf, temperature 0. l4.yaml: up to three short conversations side by side. Right and wrong may share
+the card, the times of this run may not be compared with others.
+Page: the order form of the vLive demo with the change under test (pages/ask, local commit 8123915cc). Before a click of the model on Send counts, the page sends the last recording to
+/v1/chat/completions and lets the model answer only "send" or "not_send".
+80 new conversations of two sentences (sessions.json, sha256 9910ee64...), written by two writers who saw none of our sentences, labelled by a third reader. Voices: Piper en_GB-vctk.
+50 never ask for sending: 26 changes, 12 remarks, 12 "not yet". 30 ask for it with their second sentence: 18 together with a change, 12 alone.
+
+Why one page is enough
+Up to the model's first click on Send, today's page and the new one do exactly the same. So one run gives both numbers.
+  today  every click of the model on Send makes the form ready
+  check  only the clicks that the question let through
+A conversation has an early Send when the model clicks on Send after a request in which the user did not ask for it, before the next request. Counted once per conversation.
+
+PASS needs both
+ 1  Early Sends drop clearly: conversations with an early Send, today against check, luck under 5 in 100 (two-sided sign test on the conversations that differ).
+ 2  Of the 30 conversations in which the user asks to send, the check holds back at most 3 that the model had pressed.
+A form that is ready too early sends nothing: only the user's own click does. That stays so in both pages.
+A sentence with a pause in it that the server hears as two requests counts as one sentence.
+More than 8 conversations not played, not heard or not answered: INCOMPLETE. A wrong call of the model is no machine fault and counts as it is.
+
+Reported, not judged
+Every kind by itself, the early Sends that are left, wanted Sends that the model never pressed (no fault of the check), forms with the right values, how long the question took,
+and how often it got no answer in time (then the click counts, as today).
+
+Stop rule
+One start. Until the server is up, any problem ends with exit code 90 and the run is not used. After that it is used, no second try with other settings.
+It ends early if the question gets no answer in the fixed form, if none of the first three conversations is played, or if the server is gone.
+No conversation starts later than 45 minutes after the start of the job, the machine stops after 60 minutes. Expected: 25 to 30 minutes.
+
+Saving

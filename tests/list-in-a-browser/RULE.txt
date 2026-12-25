@@ -1,0 +1,33 @@
+The plan of this test, written before the run and not changed after it. Left out are only sentences about prices and storage, and the names of folders, cloud services and earlier runs.
+------------------------------------------------------------------------
+
+list test on the big card: the same questions as on the small card, once, with the full model          written Dec 23 after the small-card result and before this one
+
+WHAT HAS HAPPENED. The same clips, the same question and the same rule were run on a small card with the compressed model (list-test/PLAN.txt, result-l4/). It did not pass, by a little:
+                                   list    wish    needed
+  jobs, of 96                       67      76      77
+  corrected, of 24                  11      15      17
+  later, of 24                      19      21      17
+  nothing to do, of 40              40      40      36
+  stop, of 20                       20      20      18
+The rule written before that run says that a fail there does not settle it, because the compressed model did worse on hard tasks before, and that the same questions may be asked once on the big card. This is that run. It is the second and last chance of this version, and the result will say so.
+
+WHAT IS THE SAME. plan.json, page.py, ask.py, judge.py and all clips are the files of the small-card run, byte for byte. Two wordings, 34 new requests in four synthetic voices (96 jobs, 40 with nothing to do), and the clips of the two earlier runs, which are only reported.
+WHAT IS DIFFERENT. The full model Qwen3-Omni-30B-A3B-Instruct instead of the 4-bit one, on the one-card setup of the other kits here (speech parts loaded, not used).
+
+RULE, UNCHANGED. A wording PASSES if all of these hold on the new requests:
+  at least 77 of 96 jobs right, at least 17 of 24 "corrected", at least 17 of 24 "later", at least 36 of 40 with nothing to do left alone, at least 18 of 20 "stop" among them
+THE LIST IDEA PASSES if one of the wordings passes. If both do, "list" is taken, unless "wish" has more right with p < 0.05 (exact sign test over the same clips).
+INCOMPLETE, no verdict: fewer than 95% of the new requests were answered.
+
+ONE MORE NUMBER, IT DOES NOT CHANGE THE VERDICT. On the small card 17 of the 20 wrong jobs of "wish" had the right words in the text field, but the list left out the press on "Add". open-field.py replays the recorded answers of this run with one rule for the page: when a list leaves its own text in the text field, the page presses "Add" itself. No question is asked for that. On the small card this would have given 93 of 96, and still 40 of 40. That number was found by looking at the results, on these same requests, so it is a reason to try the rule and no proof of it. If the unchanged version fails here and this number is well above 77, the page rule would need requests of its own before anything is built on it.
+
+WHAT FOLLOWS
+  passes   the page is built this way and reviewed, then the one last run of the extension
+  fails    this version is not built. What comes then is decided by people, not by this kit
+
+TIME. 12 requests are asked one at a time with nothing beside them, because the question comes before every first step. Time decides nothing.
+WHAT IT DOES NOT SHOW: whether the steps then hit the right place on a real page, real voices, noise, other languages, other pages, and how the whole thing feels.
+SERVER. The live server's one-card setup, thinker's answers as text only, through the ordinary chat endpoint. The server runs with our own unmerged fix that keeps finished tool calls, if its check has passed by then. out/server-code.txt says which. These questions have no history, so the fix plays no part in them.
+PREFLIGHT (exit code 90, run not used): the queue's gate, the frozen files, the tiny checks of the server, then four real requests in both wordings that have to give readable lists.
+ABOUT 6 MINUTES: about 3 for the server, 2 to 3 for 504 requests, four at a time.

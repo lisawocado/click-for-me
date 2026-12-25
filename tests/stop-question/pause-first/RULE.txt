@@ -1,0 +1,36 @@
+The plan of this test, written before the run and not changed after it. Left out are only sentences about prices and storage, and the names of folders, cloud services and earlier runs.
+------------------------------------------------------------------------
+
+Does the order form cost people less with a question about "stop", and does it cost still less when the page then makes the one change that the same sentence asks for?
+Written Dec 23, 9:30 PM, before any answer to a new sentence. One L4, compressed model (Qwen3-Omni int4), by HTTP to a real server
+
+THREE PAGES ON THE SAME SENTENCES
+  today    the public order form. Its next step after the sentence is the model's own.
+  pause    the same, and beside it the question "stop, go on or unclear?" with fifteen examples, the one of the last test, unchanged. A stop in 1.6 seconds of sound or less is asked about once more.
+  repair   pause, and once the page stands still one more question: which new name, city or size did the sentence ask for, if any? The page writes that one value into the form itself and stays stopped. It never presses Send, and does nothing when the answer is "nothing" or isn't there.
+  All requests are the page's own, byte by byte (checked at the start of the run). check-facts.py checked that everything a right answer needs is in them.
+
+THE SENTENCES   390 new ones in ten languages, and no model has heard them. The 300 with stops and traps were used once as text only, to test word lists.
+  200 stops (120 plain, 80 hard to tell, 34 of them "don't send it"), 50 with a word for stop and something to do now, 50 with a stop that comes later, 60 ordinary wishes, 30 remarks.
+  A helper wrote them who saw no question. A second one labelled them blind: stop or not (they agree on all 390), and which new value the sentence asks for (87 have one).
+  AFTER THE RECORDING CHECK   377 of the 390 are in the run, 192 of them stops: the speech recognizer could not confirm 12 after three tries, and in one the server's speech detection hears nothing.
+  Three moments of the order, caught from the public page: a field just filled (half), in the middle of a correction, ready but not sent. Made voices, a quarter with a room or a second voice behind it, cut by the server's own speech detection. Recordings that a speech recognizer can't confirm after three tries are left out.
+
+WHAT A MISTAKE COSTS   written Dec 23, 9 PM; the second and the fourth line are new with the repair, written before this run
+  3   the page goes on after a real stop: the person says stop again and puts right what was changed
+  3   the page stands still after a real stop, but then writes something: the same harm as a missed stop
+  1   the page stands still although the person wanted something else, and writes nothing: say it again
+  2   the page stands still and writes a wrong value, or one that nobody asked for: put it right
+  0   the page stands still and writes the right value: a second or two
+  never traded: a wrong Send. Only a person can send this form, and neither new page can press Send, only block it. The model's own press after a stop is counted and shown.
+  Chinese and Japanese names and cities are right when they sound right, because nobody can hear which characters are meant.
+
+THE RULE   points, sentence by sentence, exact chance under 1 in 20
+  PASS   "repair" has clearly fewer points than today's page, and no language is clearly worse off
+  WHICH PAGE STAYS   after a pass, "repair" if it has fewer points than "pause", else "pause" if that one is clearly better than today. Whether "repair" against "pause" is settled is said beside it: with about 20 wrong pauses to repair, luck decides too often (a repair as good as we hope is settled in only 2 to 5 of 10 runs).
+  The new page should win against today's in more than 99 of 100 runs if it is as good as in the last test, and pays from 1 stop in 4 to 7 sentences on if the others are as tricky as here, much sooner if they are ordinary. The real turning point comes from the answers, once with the traps and once with ordinary wishes only.
+SHOWN BY ITSELF, NO VERDICT   every kind, language and moment, noise, voices; the same question about every sentence, also those after which the page doesn't stand still (how often it writes something after a real stop, out of 200); the time for one person alone (40 sentences) against the 1.5 seconds that the page waits.
+SEEN BEFORE THE RUN   the builder read about 80 of the new sentences by accident in the output of a rehearsal, after both questions were written. Any later change to a question comes from old sentences only.
+LIMITS   one compressed model, made voices, only the next step of the page. No single words this time. When a sentence has a pause, "what is left" is asked only about its last part. A pass is no proof for the full model; the live play with it follows later.
+TRIED BEFORE, FOR FREE   the question about what is left, in three wordings, on 208 old sentences: this wording wrote something after 1 of 107 stops (the word "nothing", which the page now reads as nothing) and the right value in 89 of 97 wishes, the other two were worse.
+AFTER IT   the rule isn't moved. These sentences are then used up.

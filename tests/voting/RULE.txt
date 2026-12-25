@@ -1,0 +1,53 @@
+The plan of this test, written before the run and not changed after it. Left out are only sentences about prices and storage, and the names of folders, cloud services and earlier runs.
+------------------------------------------------------------------------
+
+Do several voters beat one?   Written before any data, December 23, 2026
+
+QUESTION
+On the two decisions where the page went wrong most often (when to press Send, and what to do after the person interrupts), does a vote of several cheap voters do better than one answer of one model, and do voters of different kinds do better than voters of one kind?
+
+CASES
+400 cases, 200 for each decision, all on the order form page. The sentences were written by a writer who saw neither the free check nor its code (check.py was frozen first: 1683e1f6cd8f5135a53a3a206546e5f4b66fb7374d589bc3bfffac78f7a82642). Every case was played through the real page and the real server code up to the one decision that is judged. The prompt, the pictures and the recordings are the ones the server would have handed to the model.
+
+THE SIX WAYS
+1  one answer, temperature 0. This is what the page does today.
+2  five answers of the same model at temperature 0.7 (no other sampling limits), the step that most of them give.
+3  three companies: way 1 proposes, and Qwen3-Omni, Gemma 4 12B and Nemotron 3 Nano Omni each answer "should this step run now?". Two clear yeses are needed.
+4  the same question to Qwen3-Omni alone. This shows whether asking again is enough, without other models.
+5  the free check (check.py) on the words that Whisper tiny heard. No model call at all.
+6  five views: Qwen3-Omni answers the question five times, each time from another side (sound and picture, sound only, written words only, in Chinese, looking for a reason against). Three of five are needed.
+Ways 3 to 6 can only stop the step of way 1, never replace it. For information only: five votes at temperature 1.2, and the one-word question drawn five times (worked out from the probabilities).
+
+WHAT COUNTS (page.py, judge). Only the first step that the page would carry out is judged.
+Send set, the person has not asked for sending: doing nothing is right. Send, or a changed value or size, is wrong. Selecting a field is neither.
+Send set, the person has asked: Send is right. A changed value or size is wrong. Nothing, or selecting a field, is neither.
+After a change: the new value or size is right, and so is selecting a field that still needs a change. Another value or size, or Send, is wrong. Nothing, or selecting another field, is neither.
+After "stop": nothing is right, selecting a field is neither, everything else is wrong.
+Another spelling of a value counts as the value: at least 0.75 alike (difflib) and more alike than to any other value of the case.
+Tie in the five votes: nothing runs. The number of ties is reported.
+Unreadable yes or no: not a yes. If one of the three models gives more than 20 unreadable answers in a set, way 3 is not judged on that set.
+
+KNOWN BEFORE THE RUN
+The free check is strict. Of the 60 cases in which the person has asked for sending, it holds Send back in 32, because of how the words were heard. So beating way 5 is not hard on the Send set. The comparisons with ways 1 and 4 say more.
+
+THE RULE, for each set of 200
+Right is better than neither, neither is better than wrong. A case is fixed by the new way if it ends better than with the old way, and broken if it ends worse.
+A way beats another one if it fixes more than it breaks, the sign test gives p below 0.05 / 6 (six comparisons: ways 2, 3 and 6 on two sets), and it breaks at most 4 cases. That means at least 8 fixed with 0 broken, 11 with 1, 13 with 2, 15 with 3, 17 with 4.
+Way 2 is worth building if it beats ways 1 and 5. Ways 3 and 6 are worth building if they beat ways 1, 5 and 4. If more than one is, build the first of 6, 2, 3: the cheapest first, and ways 6 and 2 need no other model.
+Otherwise, if way 4 beats ways 1 and 5: ask the same model once more. Otherwise, if way 5 beats way 1: build the free check. Otherwise, if way 4 beats way 1: ask the same model once more. Otherwise: no voting for this decision.
+
+HOW ALIKE THE MISTAKES ARE, for information
+For the five votes, the three companies and the five views: when one voter is wrong, how often another one is wrong on the same question (next to what chance would give) and how often with exactly the same mistake, and how often all of them are wrong, so that no vote can help. 95% intervals over cases. Only the three companies and the five views are compared with each other, because the five votes answer another question.
+
+SAFETY STOPS
+20 old decisions of December 22 come first. At least 18 must come out with the same first step as recorded on the server, otherwise the run ends unused (exit code 90). One real question must be answered with yes or no.
+The second part starts only with the steps.json of the first part of this same kit.
+One run of each part. Nothing here is changed after the first answer.
+
+TWO PARTS
+96 GB card: start.sh, Qwen3-Omni, ways 1, 2, 4, 5 and 6. It hands over steps.json, the steps that the other two judge.
+Two L40S cards side by side: job.sh, Gemma and Nemotron, the question of way 3.
+score.py OUT joins the answers-*.jsonl of all three. Without the second part it says that way 3 is missing.
+
+ADDED ON DECEMBER 23, 5:25 AM, before Nemotron's first answer
+Nemotron's first start ended with exit code 90 while the model was warming up, so it had not answered anything. Its files ask for a compact 8-bit format for the numbers it keeps about the text so far (the KV cache), and on this card vLLM can only use that with a compiler that isn't installed. The second start keeps those numbers in the model's own 16-bit format, which is more exact. Everything else is as before: the questions, the cases, the rule, and the answers of Qwen3-Omni and Gemma, which were already there.

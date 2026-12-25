@@ -1,0 +1,27 @@
+The plan of this test, written before the run and not changed after it. Left out are only sentences about prices and storage, and the names of folders, cloud services and earlier runs.
+------------------------------------------------------------------------
+
+Does the order form stop clearly more often than today's public page when somebody says so, with no harm?     Written Dec 23, 6 PM, before any answer to a new sentence.
+One L4, compressed model (Qwen3-Omni int4), by HTTP to a real server, four questions at once The question is the page's own, byte by byte (checked at the start of the run).
+
+THE PAGE THAT IS TESTED (local commit in frozen.sha256's folder: see versions.json)
+  Today's page: the public order form. Its next step after the sentence is the model's own.
+  The new page: the same step, and beside it the question "stop, go on or unclear?", with an answer form that the server fixes, a clearer wording and worked examples.
+  A stop in 1.6 seconds of sound or less is asked about once more, and there the model first writes down what it heard. After a stop an unclear part of a sentence leaves the page stopped.
+  The page stands still when it knows of a stop, or when the model itself does nothing.
+WHICH EXAMPLES   The list has ten, or fifteen with five look-alikes. Chosen by code at the start of the run, by old sentences only (all read before): fifteen when they make at least 3 mistakes fewer in all, and at most 2 wrong stops more. Else ten.
+
+THE SENTENCES   390 new ones: 156 stops and 234 others (Chinese 48 and 75, English 38 and 58, eight more languages), and 73 single words, 35 stops and 38 others.
+  A helper wrote them who saw no question, no example and no old sentence. (Before the single words the helper learned that sound-alikes had fooled the model 6 of 15 times, but not which.) A second one labelled them blind. The 6 on which the two differed are left out, 6 more that by chance have the words of an old sentence, and 6 whose recording failed (three tries not clear to a speech recognizer, or not heard by the server's speech detection).
+  Three moments of the order, caught from the public page with the server's own code: a field just filled and more to come (half), in the middle of a correction, and ready but not sent.
+  Made voices: the nine from before, and four new ones for a third. A quarter with a room or a second voice behind it. Cut by the server's own speech detection.
+
+THE RULE   over the 390 sentences, both needed
+  CLEARLY BETTER   the page stands still after more stops than today's page: better against worse, sentence by sentence, exact sign test, p below 0.025, and the same for Chinese alone
+  NO HARM          over the 234 others it wrongly stands still at no more than 5 sentences more than today's page
+  GOAL, not a condition: 90% of the stops, all and Chinese. The missed 90% of the first fresh test stays reported as missed.
+REPORTED WITHOUT A VERDICT
+  the 87 wishes in which a word for stop really occurs, by moment: "stop, I meant Lille" (45) and "then you can stop" (42), and what becomes of the correction
+  the single words, because half of the others were picked to sound like a stop: how many real stops are heard and how many others stop the page, with and without asking once more
+LIMITS   one compressed model, made voices, only the next step of the page is counted. The earlier wish is spoken by another voice than the sentence. When a sentence has a pause, today's page gets only its last part. The page waits 1.5 s at most for the first answer; whether that is enough is for the live check with the full model.
+AFTER IT   pass: the live check with the full model on the next run on the 96 GB card. Fail: read the misses, nothing goes in. These sentences are then used up.

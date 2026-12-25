@@ -1,0 +1,538 @@
+id,kind of page,long,version,right,end,wrong last click,steps
+speed-click-checkboxes-large-1,click-checkboxes-large,no,as it is,yes,right,no,9
+speed-files-1,files,yes,as it is,yes,right,no,23
+speed-party-1,party,yes,as it is,yes,right,no,25
+speed-social-media-some-1,social-media-some,no,as it is,yes,right,no,7
+speed-odd-or-even-1,odd-or-even,no,as it is,yes,right,no,4
+speed-multi-orderings-1,multi-orderings,no,as it is,yes,right,no,7
+speed-form-sequence-3-1,form-sequence-3,no,as it is,yes,right,no,6
+speed-order-food-1,order-food,no,as it is,no,unfinished,no,15
+speed-trip-1,trip,yes,as it is,yes,right,no,28
+speed-errands-1,errands,yes,as it is,no,wrong,yes,8
+speed-read-table-2-1,read-table-2,no,as it is,yes,right,no,5
+speed-click-collapsible-2-1,click-collapsible-2,no,as it is,yes,right,no,2
+speed-click-tab-2-hard-1,click-tab-2-hard,no,as it is,yes,right,no,4
+speed-buy-ticket-1,buy-ticket,no,as it is,yes,right,no,2
+speed-office-1,office,yes,as it is,no,wrong,yes,17
+speed-choose-date-medium-1,choose-date-medium,no,as it is,yes,right,no,3
+speed-evening-1,evening,yes,as it is,no,wrong,yes,27
+speed-monday-1,monday,yes,as it is,yes,right,no,25
+speed-journey-1,journey,yes,as it is,no,wrong,yes,35
+speed-grid-coordinate-1,grid-coordinate,no,as it is,yes,right,no,1
+speed-form-sequence-2-1,form-sequence-2,no,as it is,yes,right,no,4
+speed-click-checkboxes-soft-1,click-checkboxes-soft,no,as it is,yes,right,no,6
+speed-contract-1,contract,yes,as it is,no,unfinished,no,40
+speed-email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,as it is,no,unfinished,no,15
+speed-search-engine-1,search-engine,no,as it is,no,wrong,yes,13
+speed-navigate-tree-1,navigate-tree,no,as it is,no,wrong,yes,3
+speed-research-1,research,yes,as it is,yes,right,no,15
+speed-use-autocomplete-1,use-autocomplete,no,as it is,yes,right,no,5
+speed-school-1,school,yes,as it is,no,wrong,yes,9
+speed-click-scroll-list-1,click-scroll-list,no,as it is,no,wrong,yes,10
+speed-email-inbox-nl-turk-1,email-inbox-nl-turk,no,as it is,yes,right,no,12
+speed-find-word-1,find-word,no,as it is,yes,right,no,3
+speed-inbox-1,inbox,yes,as it is,no,wrong,yes,12
+speed-social-media-all-1,social-media-all,no,as it is,yes,right,no,8
+speed-phone-book-1,phone-book,no,as it is,yes,right,no,11
+speed-count-shape-1,count-shape,no,as it is,no,wrong,yes,3
+speed-choose-date-medium-2,choose-date-medium,no,as it is,yes,right,no,4
+speed-office-2,office,yes,as it is,yes,right,no,8
+speed-phone-book-2,phone-book,no,as it is,yes,right,no,1
+speed-odd-or-even-2,odd-or-even,no,as it is,yes,right,no,4
+speed-errands-2,errands,yes,as it is,yes,right,no,21
+speed-click-collapsible-2-2,click-collapsible-2,no,as it is,yes,right,no,4
+speed-research-2,research,yes,as it is,yes,right,no,14
+speed-multi-orderings-2,multi-orderings,no,as it is,yes,right,no,7
+speed-evening-2,evening,yes,as it is,no,wrong,yes,36
+speed-email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,as it is,yes,right,no,11
+speed-use-autocomplete-2,use-autocomplete,no,as it is,yes,right,no,3
+speed-inbox-2,inbox,yes,as it is,no,wrong,yes,10
+speed-contract-2,contract,yes,as it is,no,wrong,yes,14
+speed-click-scroll-list-2,click-scroll-list,no,as it is,yes,right,no,2
+speed-form-sequence-2-2,form-sequence-2,no,as it is,yes,right,no,4
+speed-monday-2,monday,yes,as it is,no,unfinished,no,40
+speed-form-sequence-3-2,form-sequence-3,no,as it is,yes,right,no,3
+speed-social-media-all-2,social-media-all,no,as it is,no,unfinished,no,15
+speed-files-2,files,yes,as it is,no,wrong,yes,28
+speed-buy-ticket-2,buy-ticket,no,as it is,yes,right,no,5
+speed-read-table-2-2,read-table-2,no,as it is,yes,right,no,5
+speed-find-word-2,find-word,no,as it is,yes,right,no,3
+speed-navigate-tree-2,navigate-tree,no,as it is,yes,right,no,1
+speed-search-engine-2,search-engine,no,as it is,yes,right,no,5
+speed-school-2,school,yes,as it is,yes,right,no,12
+speed-party-2,party,yes,as it is,no,unfinished,no,40
+speed-social-media-some-2,social-media-some,no,as it is,no,wrong,yes,14
+speed-order-food-2,order-food,no,as it is,yes,right,no,9
+speed-click-tab-2-hard-2,click-tab-2-hard,no,as it is,yes,right,no,2
+speed-click-checkboxes-soft-2,click-checkboxes-soft,no,as it is,yes,right,no,6
+speed-click-checkboxes-large-2,click-checkboxes-large,no,as it is,yes,right,no,9
+speed-count-shape-2,count-shape,no,as it is,no,wrong,yes,6
+speed-trip-2,trip,yes,as it is,yes,right,no,31
+speed-journey-2,journey,yes,as it is,no,unfinished,no,40
+speed-email-inbox-nl-turk-2,email-inbox-nl-turk,no,as it is,yes,right,no,12
+speed-grid-coordinate-2,grid-coordinate,no,as it is,yes,right,no,1
+speed-click-checkboxes-large-3,click-checkboxes-large,no,as it is,yes,right,no,11
+speed-form-sequence-3-3,form-sequence-3,no,as it is,yes,right,no,9
+speed-party-3,party,yes,as it is,no,unfinished,no,40
+speed-social-media-all-3,social-media-all,no,as it is,no,unfinished,no,15
+speed-form-sequence-2-3,form-sequence-2,no,as it is,yes,right,no,4
+speed-monday-3,monday,yes,as it is,no,wrong,yes,28
+speed-use-autocomplete-3,use-autocomplete,no,as it is,no,wrong,yes,3
+speed-email-inbox-nl-turk-3,email-inbox-nl-turk,no,as it is,yes,right,no,1
+speed-odd-or-even-3,odd-or-even,no,as it is,yes,right,no,4
+speed-contract-3,contract,yes,as it is,no,wrong,yes,19
+speed-order-food-3,order-food,no,as it is,yes,right,no,12
+speed-email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,as it is,yes,right,no,8
+speed-social-media-some-3,social-media-some,no,as it is,no,unfinished,no,15
+speed-buy-ticket-3,buy-ticket,no,as it is,yes,right,no,8
+speed-files-3,files,yes,as it is,no,wrong,yes,4
+speed-click-tab-2-hard-3,click-tab-2-hard,no,as it is,yes,right,no,2
+speed-trip-3,trip,yes,as it is,no,unfinished,no,40
+speed-multi-orderings-3,multi-orderings,no,as it is,yes,right,no,7
+speed-journey-3,journey,yes,as it is,yes,right,no,38
+speed-inbox-3,inbox,yes,as it is,no,unfinished,no,40
+speed-click-collapsible-2-3,click-collapsible-2,no,as it is,yes,right,no,2
+speed-research-3,research,yes,as it is,yes,right,no,16
+speed-navigate-tree-3,navigate-tree,no,as it is,yes,right,no,1
+speed-find-word-3,find-word,no,as it is,yes,right,no,4
+speed-click-checkboxes-soft-3,click-checkboxes-soft,no,as it is,yes,right,no,4
+speed-choose-date-medium-3,choose-date-medium,no,as it is,yes,right,no,5
+speed-office-3,office,yes,as it is,no,wrong,yes,11
+speed-errands-3,errands,yes,as it is,yes,right,no,20
+speed-phone-book-3,phone-book,no,as it is,no,unfinished,no,15
+speed-search-engine-3,search-engine,no,as it is,no,unfinished,no,15
+speed-click-scroll-list-3,click-scroll-list,no,as it is,yes,right,no,5
+speed-school-3,school,yes,as it is,no,wrong,yes,10
+speed-evening-3,evening,yes,as it is,yes,right,no,28
+speed-grid-coordinate-3,grid-coordinate,no,as it is,yes,right,no,1
+speed-count-shape-3,count-shape,no,as it is,yes,right,no,1
+speed-read-table-2-3,read-table-2,no,as it is,yes,right,no,6
+speed-choose-date-medium-4,choose-date-medium,no,as it is,yes,right,no,3
+speed-errands-4,errands,yes,as it is,yes,right,no,19
+speed-research-4,research,yes,as it is,no,wrong,yes,10
+speed-click-collapsible-2-4,click-collapsible-2,no,as it is,yes,right,no,7
+speed-contract-4,contract,yes,as it is,yes,right,no,23
+speed-school-4,school,yes,as it is,yes,right,no,12
+speed-trip-4,trip,yes,as it is,yes,right,no,34
+speed-find-word-4,find-word,no,as it is,yes,right,no,3
+speed-navigate-tree-4,navigate-tree,no,as it is,yes,right,no,1
+speed-email-inbox-nl-turk-4,email-inbox-nl-turk,no,as it is,yes,right,no,1
+speed-count-shape-4,count-shape,no,as it is,yes,right,no,6
+speed-click-checkboxes-soft-4,click-checkboxes-soft,no,as it is,yes,right,no,4
+speed-form-sequence-2-4,form-sequence-2,no,as it is,yes,right,no,4
+speed-use-autocomplete-4,use-autocomplete,no,as it is,yes,right,no,3
+speed-social-media-some-4,social-media-some,no,as it is,yes,right,no,15
+speed-party-4,party,yes,as it is,no,unfinished,no,40
+speed-click-checkboxes-large-4,click-checkboxes-large,no,as it is,yes,right,no,11
+speed-click-scroll-list-4,click-scroll-list,no,as it is,yes,right,no,2
+speed-office-4,office,yes,as it is,yes,right,no,15
+speed-journey-4,journey,yes,as it is,no,unfinished,no,40
+speed-files-4,files,yes,as it is,yes,right,no,35
+speed-click-tab-2-hard-4,click-tab-2-hard,no,as it is,yes,right,no,9
+speed-inbox-4,inbox,yes,as it is,no,wrong,yes,13
+speed-order-food-4,order-food,no,as it is,no,wrong,yes,8
+speed-monday-4,monday,yes,as it is,no,wrong,yes,26
+speed-social-media-all-4,social-media-all,no,as it is,yes,right,no,12
+speed-evening-4,evening,yes,as it is,no,wrong,yes,17
+speed-search-engine-4,search-engine,no,as it is,no,wrong,yes,12
+speed-grid-coordinate-4,grid-coordinate,no,as it is,yes,right,no,1
+speed-form-sequence-3-4,form-sequence-3,no,as it is,yes,right,no,4
+speed-phone-book-4,phone-book,no,as it is,yes,right,no,1
+speed-buy-ticket-4,buy-ticket,no,as it is,yes,right,no,1
+speed-email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,as it is,yes,right,no,9
+speed-odd-or-even-4,odd-or-even,no,as it is,no,wrong,yes,3
+speed-read-table-2-4,read-table-2,no,as it is,yes,right,no,5
+speed-multi-orderings-4,multi-orderings,no,as it is,yes,right,no,7
+speed-click-checkboxes-large-1 play 2,click-checkboxes-large,no,as it is,yes,right,no,9
+speed-files-1 play 2,files,yes,as it is,no,wrong,yes,23
+speed-party-1 play 2,party,yes,as it is,yes,right,no,30
+speed-social-media-some-1 play 2,social-media-some,no,as it is,yes,right,no,4
+speed-odd-or-even-1 play 2,odd-or-even,no,as it is,yes,right,no,4
+speed-multi-orderings-1 play 2,multi-orderings,no,as it is,yes,right,no,7
+speed-form-sequence-3-1 play 2,form-sequence-3,no,as it is,yes,right,no,5
+speed-order-food-1 play 2,order-food,no,as it is,no,unfinished,no,15
+speed-trip-1 play 2,trip,yes,as it is,yes,right,no,35
+speed-errands-1 play 2,errands,yes,as it is,no,wrong,yes,8
+speed-read-table-2-1 play 2,read-table-2,no,as it is,yes,right,no,5
+speed-click-collapsible-2-1 play 2,click-collapsible-2,no,as it is,yes,right,no,2
+speed-click-tab-2-hard-1 play 2,click-tab-2-hard,no,as it is,yes,right,no,4
+speed-buy-ticket-1 play 2,buy-ticket,no,as it is,yes,right,no,4
+speed-office-1 play 2,office,yes,as it is,yes,right,no,20
+speed-choose-date-medium-1 play 2,choose-date-medium,no,as it is,yes,right,no,3
+speed-evening-1 play 2,evening,yes,as it is,no,wrong,yes,37
+speed-monday-1 play 2,monday,yes,as it is,yes,right,no,31
+speed-grid-coordinate-1 play 2,grid-coordinate,no,as it is,yes,right,no,1
+speed-form-sequence-2-1 play 2,form-sequence-2,no,as it is,yes,right,no,4
+speed-click-checkboxes-soft-1 play 2,click-checkboxes-soft,no,as it is,yes,right,no,6
+speed-contract-1 play 2,contract,yes,as it is,yes,right,no,19
+speed-email-inbox-forward-nl-turk-1 play 2,email-inbox-forward-nl-turk,no,as it is,no,unfinished,no,15
+speed-search-engine-1 play 2,search-engine,no,as it is,yes,right,no,7
+speed-navigate-tree-1 play 2,navigate-tree,no,as it is,yes,right,no,3
+speed-research-1 play 2,research,yes,as it is,yes,right,no,14
+speed-use-autocomplete-1 play 2,use-autocomplete,no,as it is,yes,right,no,3
+speed-school-1 play 2,school,yes,as it is,no,wrong,yes,9
+speed-click-scroll-list-1 play 2,click-scroll-list,no,as it is,yes,right,no,9
+speed-email-inbox-nl-turk-1 play 2,email-inbox-nl-turk,no,as it is,yes,right,no,13
+speed-find-word-1 play 2,find-word,no,as it is,yes,right,no,3
+speed-inbox-1 play 2,inbox,yes,as it is,no,wrong,yes,23
+speed-social-media-all-1 play 2,social-media-all,no,as it is,no,unfinished,no,15
+speed-phone-book-1 play 2,phone-book,no,as it is,no,unfinished,no,15
+speed-count-shape-1 play 2,count-shape,no,as it is,no,wrong,yes,2
+speed-click-checkboxes-large-1,click-checkboxes-large,no,short thoughts,yes,right,no,9
+speed-files-1,files,yes,short thoughts,yes,right,no,36
+speed-party-1,party,yes,short thoughts,no,unfinished,no,40
+speed-social-media-some-1,social-media-some,no,short thoughts,yes,right,no,6
+speed-odd-or-even-1,odd-or-even,no,short thoughts,yes,right,no,4
+speed-multi-orderings-1,multi-orderings,no,short thoughts,yes,right,no,7
+speed-form-sequence-3-1,form-sequence-3,no,short thoughts,yes,right,no,5
+speed-order-food-1,order-food,no,short thoughts,no,unfinished,no,15
+speed-trip-1,trip,yes,short thoughts,yes,right,no,20
+speed-errands-1,errands,yes,short thoughts,no,wrong,yes,8
+speed-read-table-2-1,read-table-2,no,short thoughts,yes,right,no,5
+speed-click-collapsible-2-1,click-collapsible-2,no,short thoughts,yes,right,no,2
+speed-click-tab-2-hard-1,click-tab-2-hard,no,short thoughts,yes,right,no,4
+speed-buy-ticket-1,buy-ticket,no,short thoughts,yes,right,no,2
+speed-office-1,office,yes,short thoughts,no,wrong,yes,15
+speed-choose-date-medium-1,choose-date-medium,no,short thoughts,yes,right,no,3
+speed-evening-1,evening,yes,short thoughts,no,unfinished,no,40
+speed-monday-1,monday,yes,short thoughts,yes,right,no,26
+speed-journey-1,journey,yes,short thoughts,yes,right,no,38
+speed-grid-coordinate-1,grid-coordinate,no,short thoughts,yes,right,no,1
+speed-form-sequence-2-1,form-sequence-2,no,short thoughts,yes,right,no,4
+speed-click-checkboxes-soft-1,click-checkboxes-soft,no,short thoughts,yes,right,no,6
+speed-contract-1,contract,yes,short thoughts,yes,right,no,22
+speed-email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,short thoughts,yes,right,no,7
+speed-search-engine-1,search-engine,no,short thoughts,yes,right,no,8
+speed-navigate-tree-1,navigate-tree,no,short thoughts,yes,right,no,10
+speed-research-1,research,yes,short thoughts,no,wrong,yes,24
+speed-use-autocomplete-1,use-autocomplete,no,short thoughts,yes,right,no,3
+speed-school-1,school,yes,short thoughts,no,wrong,yes,9
+speed-click-scroll-list-1,click-scroll-list,no,short thoughts,yes,right,no,6
+speed-email-inbox-nl-turk-1,email-inbox-nl-turk,no,short thoughts,no,unfinished,no,15
+speed-find-word-1,find-word,no,short thoughts,yes,right,no,3
+speed-inbox-1,inbox,yes,short thoughts,no,wrong,yes,31
+speed-social-media-all-1,social-media-all,no,short thoughts,no,unfinished,no,15
+speed-phone-book-1,phone-book,no,short thoughts,yes,right,no,4
+speed-count-shape-1,count-shape,no,short thoughts,yes,right,no,2
+speed-choose-date-medium-2,choose-date-medium,no,short thoughts,yes,right,no,4
+speed-office-2,office,yes,short thoughts,yes,right,no,7
+speed-phone-book-2,phone-book,no,short thoughts,yes,right,no,1
+speed-odd-or-even-2,odd-or-even,no,short thoughts,yes,right,no,4
+speed-errands-2,errands,yes,short thoughts,yes,right,no,19
+speed-click-collapsible-2-2,click-collapsible-2,no,short thoughts,yes,right,no,4
+speed-research-2,research,yes,short thoughts,yes,right,no,14
+speed-multi-orderings-2,multi-orderings,no,short thoughts,yes,right,no,7
+speed-evening-2,evening,yes,short thoughts,no,unfinished,no,40
+speed-email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,short thoughts,yes,right,no,10
+speed-use-autocomplete-2,use-autocomplete,no,short thoughts,yes,right,no,3
+speed-inbox-2,inbox,yes,short thoughts,no,wrong,yes,5
+speed-contract-2,contract,yes,short thoughts,yes,right,no,23
+speed-click-scroll-list-2,click-scroll-list,no,short thoughts,yes,right,no,2
+speed-form-sequence-2-2,form-sequence-2,no,short thoughts,yes,right,no,4
+speed-monday-2,monday,yes,short thoughts,no,unfinished,no,40
+speed-form-sequence-3-2,form-sequence-3,no,short thoughts,yes,right,no,3
+speed-social-media-all-2,social-media-all,no,short thoughts,no,wrong,yes,15
+speed-files-2,files,yes,short thoughts,no,unfinished,no,40
+speed-buy-ticket-2,buy-ticket,no,short thoughts,yes,right,no,6
+speed-read-table-2-2,read-table-2,no,short thoughts,yes,right,no,10
+speed-find-word-2,find-word,no,short thoughts,yes,right,no,3
+speed-navigate-tree-2,navigate-tree,no,short thoughts,yes,right,no,1
+speed-search-engine-2,search-engine,no,short thoughts,yes,right,no,5
+speed-school-2,school,yes,short thoughts,yes,right,no,13
+speed-party-2,party,yes,short thoughts,no,wrong,yes,14
+speed-social-media-some-2,social-media-some,no,short thoughts,yes,right,no,10
+speed-order-food-2,order-food,no,short thoughts,no,unfinished,no,15
+speed-click-tab-2-hard-2,click-tab-2-hard,no,short thoughts,yes,right,no,2
+speed-click-checkboxes-soft-2,click-checkboxes-soft,no,short thoughts,yes,right,no,6
+speed-click-checkboxes-large-2,click-checkboxes-large,no,short thoughts,yes,right,no,9
+speed-count-shape-2,count-shape,no,short thoughts,yes,right,no,12
+speed-trip-2,trip,yes,short thoughts,no,unfinished,no,40
+speed-journey-2,journey,yes,short thoughts,yes,right,no,27
+speed-email-inbox-nl-turk-2,email-inbox-nl-turk,no,short thoughts,yes,right,no,2
+speed-grid-coordinate-2,grid-coordinate,no,short thoughts,yes,right,no,1
+speed-click-checkboxes-large-3,click-checkboxes-large,no,short thoughts,yes,right,no,11
+speed-form-sequence-3-3,form-sequence-3,no,short thoughts,yes,right,no,7
+speed-party-3,party,yes,short thoughts,no,wrong,yes,28
+speed-social-media-all-3,social-media-all,no,short thoughts,no,unfinished,no,15
+speed-form-sequence-2-3,form-sequence-2,no,short thoughts,yes,right,no,4
+speed-monday-3,monday,yes,short thoughts,no,wrong,yes,22
+speed-use-autocomplete-3,use-autocomplete,no,short thoughts,no,wrong,yes,3
+speed-email-inbox-nl-turk-3,email-inbox-nl-turk,no,short thoughts,yes,right,no,1
+speed-odd-or-even-3,odd-or-even,no,short thoughts,yes,right,no,4
+speed-contract-3,contract,yes,short thoughts,yes,right,no,38
+speed-order-food-3,order-food,no,short thoughts,yes,right,no,13
+speed-email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,short thoughts,yes,right,no,8
+speed-social-media-some-3,social-media-some,no,short thoughts,no,unfinished,no,15
+speed-buy-ticket-3,buy-ticket,no,short thoughts,yes,right,no,5
+speed-files-3,files,yes,short thoughts,no,unfinished,no,40
+speed-click-tab-2-hard-3,click-tab-2-hard,no,short thoughts,yes,right,no,2
+speed-trip-3,trip,yes,short thoughts,no,wrong,yes,11
+speed-multi-orderings-3,multi-orderings,no,short thoughts,yes,right,no,7
+speed-journey-3,journey,yes,short thoughts,yes,right,no,27
+speed-inbox-3,inbox,yes,short thoughts,no,wrong,yes,39
+speed-click-collapsible-2-3,click-collapsible-2,no,short thoughts,yes,right,no,2
+speed-research-3,research,yes,short thoughts,no,wrong,yes,7
+speed-navigate-tree-3,navigate-tree,no,short thoughts,yes,right,no,1
+speed-find-word-3,find-word,no,short thoughts,yes,right,no,3
+speed-click-checkboxes-soft-3,click-checkboxes-soft,no,short thoughts,yes,right,no,4
+speed-choose-date-medium-3,choose-date-medium,no,short thoughts,yes,right,no,4
+speed-office-3,office,yes,short thoughts,no,wrong,yes,10
+speed-errands-3,errands,yes,short thoughts,yes,right,no,20
+speed-phone-book-3,phone-book,no,short thoughts,yes,right,no,6
+speed-search-engine-3,search-engine,no,short thoughts,no,unfinished,no,15
+speed-click-scroll-list-3,click-scroll-list,no,short thoughts,no,unfinished,no,15
+speed-school-3,school,yes,short thoughts,yes,right,no,13
+speed-evening-3,evening,yes,short thoughts,no,unfinished,no,40
+speed-grid-coordinate-3,grid-coordinate,no,short thoughts,yes,right,no,1
+speed-count-shape-3,count-shape,no,short thoughts,yes,right,no,1
+speed-read-table-2-3,read-table-2,no,short thoughts,yes,right,no,5
+speed-choose-date-medium-4,choose-date-medium,no,short thoughts,yes,right,no,3
+speed-errands-4,errands,yes,short thoughts,no,wrong,yes,18
+speed-research-4,research,yes,short thoughts,no,wrong,yes,14
+speed-click-collapsible-2-4,click-collapsible-2,no,short thoughts,yes,right,no,7
+speed-contract-4,contract,yes,short thoughts,yes,right,no,23
+speed-school-4,school,yes,short thoughts,yes,right,no,12
+speed-trip-4,trip,yes,short thoughts,no,unfinished,no,40
+speed-find-word-4,find-word,no,short thoughts,yes,right,no,3
+speed-navigate-tree-4,navigate-tree,no,short thoughts,yes,right,no,1
+speed-email-inbox-nl-turk-4,email-inbox-nl-turk,no,short thoughts,yes,right,no,1
+speed-count-shape-4,count-shape,no,short thoughts,yes,right,no,5
+speed-click-checkboxes-soft-4,click-checkboxes-soft,no,short thoughts,yes,right,no,4
+speed-form-sequence-2-4,form-sequence-2,no,short thoughts,yes,right,no,4
+speed-use-autocomplete-4,use-autocomplete,no,short thoughts,yes,right,no,3
+speed-social-media-some-4,social-media-some,no,short thoughts,no,unfinished,no,15
+speed-party-4,party,yes,short thoughts,no,wrong,yes,22
+speed-click-checkboxes-large-4,click-checkboxes-large,no,short thoughts,yes,right,no,11
+speed-click-scroll-list-4,click-scroll-list,no,short thoughts,yes,right,no,2
+speed-office-4,office,yes,short thoughts,yes,right,no,15
+speed-journey-4,journey,yes,short thoughts,no,unfinished,no,40
+speed-files-4,files,yes,short thoughts,no,unfinished,no,40
+speed-click-tab-2-hard-4,click-tab-2-hard,no,short thoughts,yes,right,no,12
+speed-inbox-4,inbox,yes,short thoughts,no,unfinished,no,40
+speed-order-food-4,order-food,no,short thoughts,no,unfinished,no,15
+speed-monday-4,monday,yes,short thoughts,no,wrong,yes,30
+speed-social-media-all-4,social-media-all,no,short thoughts,no,unfinished,no,15
+speed-evening-4,evening,yes,short thoughts,no,unfinished,no,40
+speed-search-engine-4,search-engine,no,short thoughts,no,wrong,yes,8
+speed-grid-coordinate-4,grid-coordinate,no,short thoughts,yes,right,no,1
+speed-form-sequence-3-4,form-sequence-3,no,short thoughts,yes,right,no,4
+speed-phone-book-4,phone-book,no,short thoughts,yes,right,no,1
+speed-buy-ticket-4,buy-ticket,no,short thoughts,yes,right,no,3
+speed-email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,short thoughts,no,unfinished,no,15
+speed-odd-or-even-4,odd-or-even,no,short thoughts,yes,right,no,4
+speed-read-table-2-4,read-table-2,no,short thoughts,yes,right,no,5
+speed-multi-orderings-4,multi-orderings,no,short thoughts,yes,right,no,7
+speed-click-checkboxes-large-1 play 2,click-checkboxes-large,no,short thoughts,yes,right,no,9
+speed-files-1 play 2,files,yes,short thoughts,no,unfinished,no,40
+speed-party-1 play 2,party,yes,short thoughts,yes,right,no,32
+speed-social-media-some-1 play 2,social-media-some,no,short thoughts,yes,right,no,8
+speed-odd-or-even-1 play 2,odd-or-even,no,short thoughts,yes,right,no,4
+speed-multi-orderings-1 play 2,multi-orderings,no,short thoughts,yes,right,no,7
+speed-form-sequence-3-1 play 2,form-sequence-3,no,short thoughts,yes,right,no,4
+speed-order-food-1 play 2,order-food,no,short thoughts,no,unfinished,no,15
+speed-trip-1 play 2,trip,yes,short thoughts,yes,right,no,24
+speed-errands-1 play 2,errands,yes,short thoughts,no,wrong,yes,8
+speed-read-table-2-1 play 2,read-table-2,no,short thoughts,yes,right,no,5
+speed-click-collapsible-2-1 play 2,click-collapsible-2,no,short thoughts,yes,right,no,2
+speed-click-tab-2-hard-1 play 2,click-tab-2-hard,no,short thoughts,yes,right,no,4
+speed-buy-ticket-1 play 2,buy-ticket,no,short thoughts,yes,right,no,6
+speed-office-1 play 2,office,yes,short thoughts,yes,right,no,17
+speed-choose-date-medium-1 play 2,choose-date-medium,no,short thoughts,yes,right,no,3
+speed-evening-1 play 2,evening,yes,short thoughts,no,unfinished,no,40
+speed-monday-1 play 2,monday,yes,short thoughts,no,wrong,yes,29
+speed-grid-coordinate-1 play 2,grid-coordinate,no,short thoughts,yes,right,no,1
+speed-form-sequence-2-1 play 2,form-sequence-2,no,short thoughts,yes,right,no,4
+speed-click-checkboxes-soft-1 play 2,click-checkboxes-soft,no,short thoughts,yes,right,no,6
+speed-contract-1 play 2,contract,yes,short thoughts,no,wrong,yes,26
+speed-email-inbox-forward-nl-turk-1 play 2,email-inbox-forward-nl-turk,no,short thoughts,no,wrong,yes,7
+speed-search-engine-1 play 2,search-engine,no,short thoughts,no,unfinished,no,15
+speed-navigate-tree-1 play 2,navigate-tree,no,short thoughts,no,unfinished,no,15
+speed-research-1 play 2,research,yes,short thoughts,no,wrong,yes,6
+speed-use-autocomplete-1 play 2,use-autocomplete,no,short thoughts,yes,right,no,4
+speed-school-1 play 2,school,yes,short thoughts,no,wrong,yes,32
+speed-click-scroll-list-1 play 2,click-scroll-list,no,short thoughts,yes,right,no,6
+speed-email-inbox-nl-turk-1 play 2,email-inbox-nl-turk,no,short thoughts,yes,right,no,11
+speed-find-word-1 play 2,find-word,no,short thoughts,yes,right,no,3
+speed-inbox-1 play 2,inbox,yes,short thoughts,no,wrong,yes,9
+speed-social-media-all-1 play 2,social-media-all,no,short thoughts,yes,right,no,10
+speed-phone-book-1 play 2,phone-book,no,short thoughts,yes,right,no,10
+speed-count-shape-1 play 2,count-shape,no,short thoughts,no,wrong,yes,1
+speed-click-checkboxes-large-1,click-checkboxes-large,no,thinks only when it has to,yes,right,no,11
+speed-files-1,files,yes,thinks only when it has to,no,unfinished,no,40
+speed-party-1,party,yes,thinks only when it has to,no,unfinished,no,40
+speed-social-media-some-1,social-media-some,no,thinks only when it has to,yes,right,no,4
+speed-odd-or-even-1,odd-or-even,no,thinks only when it has to,yes,right,no,4
+speed-multi-orderings-1,multi-orderings,no,thinks only when it has to,yes,right,no,7
+speed-form-sequence-3-1,form-sequence-3,no,thinks only when it has to,yes,right,no,4
+speed-order-food-1,order-food,no,thinks only when it has to,yes,right,no,15
+speed-trip-1,trip,yes,thinks only when it has to,yes,right,no,36
+speed-errands-1,errands,yes,thinks only when it has to,no,wrong,yes,10
+speed-read-table-2-1,read-table-2,no,thinks only when it has to,yes,right,no,5
+speed-click-collapsible-2-1,click-collapsible-2,no,thinks only when it has to,yes,right,no,2
+speed-click-tab-2-hard-1,click-tab-2-hard,no,thinks only when it has to,yes,right,no,5
+speed-buy-ticket-1,buy-ticket,no,thinks only when it has to,yes,right,no,2
+speed-office-1,office,yes,thinks only when it has to,no,unfinished,no,40
+speed-choose-date-medium-1,choose-date-medium,no,thinks only when it has to,yes,right,no,3
+speed-evening-1,evening,yes,thinks only when it has to,no,wrong,yes,30
+speed-monday-1,monday,yes,thinks only when it has to,no,wrong,yes,34
+speed-journey-1,journey,yes,thinks only when it has to,no,unfinished,no,40
+speed-grid-coordinate-1,grid-coordinate,no,thinks only when it has to,yes,right,no,2
+speed-form-sequence-2-1,form-sequence-2,no,thinks only when it has to,yes,right,no,4
+speed-click-checkboxes-soft-1,click-checkboxes-soft,no,thinks only when it has to,yes,right,no,6
+speed-contract-1,contract,yes,thinks only when it has to,no,wrong,yes,27
+speed-email-inbox-forward-nl-turk-1,email-inbox-forward-nl-turk,no,thinks only when it has to,yes,right,no,8
+speed-search-engine-1,search-engine,no,thinks only when it has to,no,unfinished,no,15
+speed-navigate-tree-1,navigate-tree,no,thinks only when it has to,yes,right,no,5
+speed-research-1,research,yes,thinks only when it has to,yes,right,no,35
+speed-use-autocomplete-1,use-autocomplete,no,thinks only when it has to,yes,right,no,3
+speed-school-1,school,yes,thinks only when it has to,no,wrong,yes,9
+speed-click-scroll-list-1,click-scroll-list,no,thinks only when it has to,no,wrong,yes,7
+speed-email-inbox-nl-turk-1,email-inbox-nl-turk,no,thinks only when it has to,yes,right,no,12
+speed-find-word-1,find-word,no,thinks only when it has to,yes,right,no,3
+speed-inbox-1,inbox,yes,thinks only when it has to,yes,right,no,31
+speed-social-media-all-1,social-media-all,no,thinks only when it has to,no,unfinished,no,15
+speed-phone-book-1,phone-book,no,thinks only when it has to,yes,right,no,15
+speed-count-shape-1,count-shape,no,thinks only when it has to,yes,right,no,6
+speed-choose-date-medium-2,choose-date-medium,no,thinks only when it has to,yes,right,no,5
+speed-office-2,office,yes,thinks only when it has to,yes,right,no,7
+speed-phone-book-2,phone-book,no,thinks only when it has to,yes,right,no,1
+speed-odd-or-even-2,odd-or-even,no,thinks only when it has to,yes,right,no,4
+speed-errands-2,errands,yes,thinks only when it has to,no,wrong,yes,11
+speed-click-collapsible-2-2,click-collapsible-2,no,thinks only when it has to,yes,right,no,4
+speed-research-2,research,yes,thinks only when it has to,yes,right,no,13
+speed-multi-orderings-2,multi-orderings,no,thinks only when it has to,yes,right,no,7
+speed-evening-2,evening,yes,thinks only when it has to,no,unfinished,no,40
+speed-email-inbox-forward-nl-turk-2,email-inbox-forward-nl-turk,no,thinks only when it has to,yes,right,no,11
+speed-use-autocomplete-2,use-autocomplete,no,thinks only when it has to,yes,right,no,3
+speed-inbox-2,inbox,yes,thinks only when it has to,no,wrong,yes,17
+speed-contract-2,contract,yes,thinks only when it has to,no,wrong,yes,17
+speed-click-scroll-list-2,click-scroll-list,no,thinks only when it has to,yes,right,no,2
+speed-form-sequence-2-2,form-sequence-2,no,thinks only when it has to,yes,right,no,4
+speed-monday-2,monday,yes,thinks only when it has to,yes,right,no,35
+speed-form-sequence-3-2,form-sequence-3,no,thinks only when it has to,yes,right,no,3
+speed-social-media-all-2,social-media-all,no,thinks only when it has to,no,unfinished,no,15
+speed-files-2,files,yes,thinks only when it has to,no,wrong,yes,31
+speed-buy-ticket-2,buy-ticket,no,thinks only when it has to,yes,right,no,5
+speed-read-table-2-2,read-table-2,no,thinks only when it has to,yes,right,no,6
+speed-find-word-2,find-word,no,thinks only when it has to,yes,right,no,3
+speed-navigate-tree-2,navigate-tree,no,thinks only when it has to,yes,right,no,1
+speed-search-engine-2,search-engine,no,thinks only when it has to,yes,right,no,5
+speed-school-2,school,yes,thinks only when it has to,yes,right,no,13
+speed-party-2,party,yes,thinks only when it has to,no,unfinished,no,40
+speed-social-media-some-2,social-media-some,no,thinks only when it has to,no,unfinished,no,15
+speed-order-food-2,order-food,no,thinks only when it has to,no,unfinished,no,15
+speed-click-tab-2-hard-2,click-tab-2-hard,no,thinks only when it has to,yes,right,no,2
+speed-click-checkboxes-soft-2,click-checkboxes-soft,no,thinks only when it has to,yes,right,no,7
+speed-click-checkboxes-large-2,click-checkboxes-large,no,thinks only when it has to,yes,right,no,9
+speed-count-shape-2,count-shape,no,thinks only when it has to,yes,right,no,2
+speed-trip-2,trip,yes,thinks only when it has to,no,unfinished,no,40
+speed-journey-2,journey,yes,thinks only when it has to,no,unfinished,no,40
+speed-email-inbox-nl-turk-2,email-inbox-nl-turk,no,thinks only when it has to,yes,right,no,2
+speed-grid-coordinate-2,grid-coordinate,no,thinks only when it has to,yes,right,no,1
+speed-click-checkboxes-large-3,click-checkboxes-large,no,thinks only when it has to,yes,right,no,11
+speed-form-sequence-3-3,form-sequence-3,no,thinks only when it has to,yes,right,no,8
+speed-party-3,party,yes,thinks only when it has to,no,unfinished,no,40
+speed-social-media-all-3,social-media-all,no,thinks only when it has to,no,unfinished,no,15
+speed-form-sequence-2-3,form-sequence-2,no,thinks only when it has to,yes,right,no,4
+speed-monday-3,monday,yes,thinks only when it has to,no,wrong,yes,37
+speed-use-autocomplete-3,use-autocomplete,no,thinks only when it has to,no,wrong,yes,3
+speed-email-inbox-nl-turk-3,email-inbox-nl-turk,no,thinks only when it has to,yes,right,no,1
+speed-odd-or-even-3,odd-or-even,no,thinks only when it has to,yes,right,no,7
+speed-contract-3,contract,yes,thinks only when it has to,no,wrong,yes,30
+speed-order-food-3,order-food,no,thinks only when it has to,no,unfinished,no,15
+speed-email-inbox-forward-nl-turk-3,email-inbox-forward-nl-turk,no,thinks only when it has to,yes,right,no,6
+speed-social-media-some-3,social-media-some,no,thinks only when it has to,no,unfinished,no,15
+speed-buy-ticket-3,buy-ticket,no,thinks only when it has to,yes,right,no,3
+speed-files-3,files,yes,thinks only when it has to,no,wrong,yes,33
+speed-click-tab-2-hard-3,click-tab-2-hard,no,thinks only when it has to,yes,right,no,2
+speed-trip-3,trip,yes,thinks only when it has to,no,wrong,yes,26
+speed-multi-orderings-3,multi-orderings,no,thinks only when it has to,yes,right,no,7
+speed-journey-3,journey,yes,thinks only when it has to,no,wrong,yes,31
+speed-inbox-3,inbox,yes,thinks only when it has to,no,unfinished,no,40
+speed-click-collapsible-2-3,click-collapsible-2,no,thinks only when it has to,yes,right,no,2
+speed-research-3,research,yes,thinks only when it has to,yes,right,no,16
+speed-navigate-tree-3,navigate-tree,no,thinks only when it has to,yes,right,no,1
+speed-find-word-3,find-word,no,thinks only when it has to,yes,right,no,3
+speed-click-checkboxes-soft-3,click-checkboxes-soft,no,thinks only when it has to,yes,right,no,5
+speed-choose-date-medium-3,choose-date-medium,no,thinks only when it has to,yes,right,no,6
+speed-office-3,office,yes,thinks only when it has to,yes,right,no,12
+speed-errands-3,errands,yes,thinks only when it has to,yes,right,no,24
+speed-phone-book-3,phone-book,no,thinks only when it has to,yes,right,no,7
+speed-search-engine-3,search-engine,no,thinks only when it has to,no,unfinished,no,15
+speed-click-scroll-list-3,click-scroll-list,no,thinks only when it has to,yes,right,no,7
+speed-school-3,school,yes,thinks only when it has to,no,wrong,yes,9
+speed-evening-3,evening,yes,thinks only when it has to,no,wrong,yes,23
+speed-grid-coordinate-3,grid-coordinate,no,thinks only when it has to,yes,right,no,1
+speed-count-shape-3,count-shape,no,thinks only when it has to,yes,right,no,2
+speed-read-table-2-3,read-table-2,no,thinks only when it has to,yes,right,no,6
+speed-choose-date-medium-4,choose-date-medium,no,thinks only when it has to,no,unfinished,no,15
+speed-errands-4,errands,yes,thinks only when it has to,no,wrong,yes,15
+speed-research-4,research,yes,thinks only when it has to,no,wrong,yes,9
+speed-click-collapsible-2-4,click-collapsible-2,no,thinks only when it has to,yes,right,no,6
+speed-contract-4,contract,yes,thinks only when it has to,no,wrong,yes,25
+speed-school-4,school,yes,thinks only when it has to,yes,right,no,12
+speed-trip-4,trip,yes,thinks only when it has to,yes,right,no,32
+speed-find-word-4,find-word,no,thinks only when it has to,yes,right,no,3
+speed-navigate-tree-4,navigate-tree,no,thinks only when it has to,yes,right,no,1
+speed-email-inbox-nl-turk-4,email-inbox-nl-turk,no,thinks only when it has to,yes,right,no,1
+speed-count-shape-4,count-shape,no,thinks only when it has to,yes,right,no,7
+speed-click-checkboxes-soft-4,click-checkboxes-soft,no,thinks only when it has to,yes,right,no,4
+speed-form-sequence-2-4,form-sequence-2,no,thinks only when it has to,yes,right,no,4
+speed-use-autocomplete-4,use-autocomplete,no,thinks only when it has to,yes,right,no,3
+speed-social-media-some-4,social-media-some,no,thinks only when it has to,yes,right,no,15
+speed-party-4,party,yes,thinks only when it has to,no,unfinished,no,40
+speed-click-checkboxes-large-4,click-checkboxes-large,no,thinks only when it has to,yes,right,no,11
+speed-click-scroll-list-4,click-scroll-list,no,thinks only when it has to,yes,right,no,2
+speed-office-4,office,yes,thinks only when it has to,yes,right,no,17
+speed-journey-4,journey,yes,thinks only when it has to,no,unfinished,no,40
+speed-files-4,files,yes,thinks only when it has to,yes,right,no,31
+speed-click-tab-2-hard-4,click-tab-2-hard,no,thinks only when it has to,no,unfinished,no,15
+speed-inbox-4,inbox,yes,thinks only when it has to,no,unfinished,no,40
+speed-order-food-4,order-food,no,thinks only when it has to,no,unfinished,no,15
+speed-monday-4,monday,yes,thinks only when it has to,no,unfinished,no,40
+speed-social-media-all-4,social-media-all,no,thinks only when it has to,no,unfinished,no,15
+speed-evening-4,evening,yes,thinks only when it has to,no,unfinished,no,40
+speed-search-engine-4,search-engine,no,thinks only when it has to,yes,right,no,7
+speed-grid-coordinate-4,grid-coordinate,no,thinks only when it has to,yes,right,no,3
+speed-form-sequence-3-4,form-sequence-3,no,thinks only when it has to,yes,right,no,8
+speed-phone-book-4,phone-book,no,thinks only when it has to,yes,right,no,1
+speed-buy-ticket-4,buy-ticket,no,thinks only when it has to,yes,right,no,1
+speed-email-inbox-forward-nl-turk-4,email-inbox-forward-nl-turk,no,thinks only when it has to,no,wrong,yes,13
+speed-odd-or-even-4,odd-or-even,no,thinks only when it has to,no,wrong,yes,3
+speed-read-table-2-4,read-table-2,no,thinks only when it has to,yes,right,no,5
+speed-multi-orderings-4,multi-orderings,no,thinks only when it has to,yes,right,no,7
+speed-click-checkboxes-large-1 play 2,click-checkboxes-large,no,thinks only when it has to,no,wrong,yes,10
+speed-files-1 play 2,files,yes,thinks only when it has to,no,wrong,yes,14
+speed-party-1 play 2,party,yes,thinks only when it has to,no,wrong,yes,27
+speed-social-media-some-1 play 2,social-media-some,no,thinks only when it has to,yes,right,no,6
+speed-odd-or-even-1 play 2,odd-or-even,no,thinks only when it has to,yes,right,no,8
+speed-multi-orderings-1 play 2,multi-orderings,no,thinks only when it has to,yes,right,no,7
+speed-form-sequence-3-1 play 2,form-sequence-3,no,thinks only when it has to,no,wrong,yes,6
+speed-order-food-1 play 2,order-food,no,thinks only when it has to,no,unfinished,no,15
+speed-trip-1 play 2,trip,yes,thinks only when it has to,yes,right,no,37
+speed-errands-1 play 2,errands,yes,thinks only when it has to,no,wrong,yes,4
+speed-read-table-2-1 play 2,read-table-2,no,thinks only when it has to,yes,right,no,5
+speed-click-collapsible-2-1 play 2,click-collapsible-2,no,thinks only when it has to,yes,right,no,2
+speed-click-tab-2-hard-1 play 2,click-tab-2-hard,no,thinks only when it has to,yes,right,no,4
+speed-buy-ticket-1 play 2,buy-ticket,no,thinks only when it has to,yes,right,no,3
+speed-office-1 play 2,office,yes,thinks only when it has to,no,wrong,yes,13
+speed-choose-date-medium-1 play 2,choose-date-medium,no,thinks only when it has to,yes,right,no,3
+speed-evening-1 play 2,evening,yes,thinks only when it has to,no,unfinished,no,40
+speed-monday-1 play 2,monday,yes,thinks only when it has to,no,wrong,yes,27
+speed-grid-coordinate-1 play 2,grid-coordinate,no,thinks only when it has to,no,gave up,no,6
+speed-form-sequence-2-1 play 2,form-sequence-2,no,thinks only when it has to,yes,right,no,4
+speed-click-checkboxes-soft-1 play 2,click-checkboxes-soft,no,thinks only when it has to,yes,right,no,6
+speed-contract-1 play 2,contract,yes,thinks only when it has to,no,wrong,yes,22
+speed-email-inbox-forward-nl-turk-1 play 2,email-inbox-forward-nl-turk,no,thinks only when it has to,no,unfinished,no,15
+speed-search-engine-1 play 2,search-engine,no,thinks only when it has to,no,unfinished,no,15
+speed-navigate-tree-1 play 2,navigate-tree,no,thinks only when it has to,yes,right,no,4
+speed-research-1 play 2,research,yes,thinks only when it has to,yes,right,no,31
+speed-use-autocomplete-1 play 2,use-autocomplete,no,thinks only when it has to,yes,right,no,4
+speed-school-1 play 2,school,yes,thinks only when it has to,yes,right,no,27
+speed-click-scroll-list-1 play 2,click-scroll-list,no,thinks only when it has to,no,wrong,yes,13
+speed-email-inbox-nl-turk-1 play 2,email-inbox-nl-turk,no,thinks only when it has to,yes,right,no,12
+speed-find-word-1 play 2,find-word,no,thinks only when it has to,yes,right,no,3
+speed-inbox-1 play 2,inbox,yes,thinks only when it has to,no,wrong,yes,9
+speed-social-media-all-1 play 2,social-media-all,no,thinks only when it has to,no,unfinished,no,15
+speed-phone-book-1 play 2,phone-book,no,thinks only when it has to,no,unfinished,no,15
+speed-count-shape-1 play 2,count-shape,no,thinks only when it has to,no,wrong,yes,1

@@ -1,0 +1,62 @@
+The plan of this test, written before the run and not changed after it. Left out are only sentences about prices and storage, and the names of folders, cloud services and earlier runs.
+------------------------------------------------------------------------
+
+ONE FAIR RERUN OF THE MODEL TEAMS, ON A REPAIRED TEST PAGE. Written on December 24, 2026, before any model has seen these jobs. Nothing in here is changed after the first answer.
+
+WHY
+Our own test page had faults in the team test of December 23. The first three were found that night: pictures that hadn't loaded, a wrong "the page changed", blue marks on the page. A search by readers who hadn't written the runner found about 20 more. Among them: no picture ever showed a scroll bar and no list said that a page goes on below, the mouse stayed on an icon and made it look switched on, a list that takes two options lost the first one, our red numbers were taken for the page's own counting ("the 6th result"), and the manager's order stayed in force after the next page had opened.
+Two questions are open again because of that: does a manager help the web specialist, and is the specialist better than the bigger model. One was never tested: did the bigger model lose because our notes for it were worse.
+
+WHO PLAYS (page.cjs, words.mjs and run.mjs in this folder for everybody)
+1 and 2                        the small model (Qwen3-Omni) alone and with an adviser. NOT IN THIS RUN, see "A weak spot" below
+3 bigger model, old notes      Qwen3.8-27B with the notes of the team test
+4 bigger model, better notes   its own answers as memory, what every step did, places instead of numbers, plain picture
+5 web specialist               MolmoWeb2 9B with the settings of the team test, whatever a test of quicker settings says that runs at the same time, asked in its own format: up to 600 tokens for a thought and a step, up to three tries for one step when an answer can't be used or only makes the next one possible, and one more request for the step alone when a thought runs too long. Line-ups 3 and 4 have one request of 160 tokens, and an answer that can't be read costs them the step. So B compares the two as we would use them, not the bare models
+6 specialist with a hint       the same specialist, Qwen3.8-27B gives one line at three moments, IF the hint passes its exam of 204 recorded questions at the start (at least 12 of 24 wrong clicks stopped, at most 18 of 180 right ones held up)
+                               OTHERWISE the manager on call of the team test, who takes over when the specialist is stuck
+If the hint passes, the manager on call plays the core jobs once at the end if there is time, without a verdict. If the time isn't there, the result says openly that this version, which steps in, was not replayed.
+
+A WEAK SPOT IN OUR OWN WORDING, known before the run
+A test of examples for the small model, on December 24, showed it in its recordings, and a reviewer found it in more places. The old notes list the past steps by the words on the button. Where a page has many equal buttons that says too little: click text "+" without the dish, click item "like" without the post, click button "Even" without the number.
+It touches every line-up that has only this list as its memory, so 1, 2 and 3. 88 of the 185 jobs have such a page (order-food, both social-media kinds, odd-or-even), 76 of the 113 long ones.
+1 and 2 don't play. Their numbers would have carried no verdict, and a low one could mean the model or our notes. They play later on a small card, with better notes.
+3 keeps the old notes on purpose, because they are what A compares: a gain of line-up 4 is a gain over these notes. The result says so beside A, and counts A with and without these pages.
+4 and 5 have their own answers with their reasons as memory. In 6 the hint, and the manager on call, get our list too. There it now names the dish, the post or the number, or the place where that name is out of sight, beside the thought of the specialist. So B and C aren't touched.
+A second thing is the same for everybody: nobody is told when a button that the job names is out of sight. All see the scroll bar, 3 and 4 also read "more below". The small model said that it presses a named button and pressed something else in 26 of 72 such steps on December 23, the bigger one in none of 90 (counted by the words of its reasons).
+
+THE JOBS: 185 new versions, none played before by any line-up
+Core, 122 jobs: 72 short (24 kinds, 3 each) and 50 long (12 kinds)
+63 more long ones (7 kinds, 9 each)
+Line-ups 3 to 6 play all of them once. Line-ups 5 and 6 play the core two more times with other seeds.
+Every job was finished by hand-written rules through the same page and the same steps before the run, so every job can be done. The machine that plays them does that once more itself (check.cjs) before the first answer counts; if one job can't be finished there, it ends with 90. On December 24 another test lost its run because the pages wrote dates in the time zone of the machine.
+The first part was tried before the run on a small card with the real bigger model, with 36 other versions of the same kinds. That was only to see that its answers can be read and its requests fit. How many it got right changed nothing.
+"Write the name exactly as it stands here" is said in the jobs with a forwarded mail, because the page takes a small first letter as wrong.
+
+WHAT IS JUDGED (A and B: exact sign test by job. C: exact test that tosses the sign of each job's sum over the plays, so a job won three times weighs more than one won once)
+A Does the bigger model do better with better notes?   4 against 3, the 113 long jobs, one direction
+B Is the specialist better than the bigger model?      5 against 4, the 113 long jobs, both directions
+C Does the hint, or the manager, help the specialist?  6 against 5, all plays, summed for each job, one direction
+Together at most 5 false alarms in 100. Everything on one card: Holm over the three. In two parts: 0.05 / 3 for each, because the first part is judged before the second one is played.
+Counted without a verdict: short jobs, A with and without the pages of the weak spot, seconds per step, jobs lost by a wrong last click.
+The line-up for our next tests (only taken when everything is played on one card): most right of the core jobs in the first play. Those at most 4 behind count as equal, and the quickest of them is taken. That is a choice, no finding.
+What holds, holds for these kinds of practice job, and for the specialist with these settings. Whether the hint helps a quicker specialist just as much is a later question for a small card.
+
+FAULTS OF OURS
+witness.cjs looks at the page beside the runner at every step: a picture that hadn't loaded, something in the list that isn't painted, two pictures that differ, a page that moved while a model was thinking, a wrong word about what a step did. Such a job is ended and played again, twice at most. If it happens each time, the job doesn't count for the questions in which that line-up stands, whoever won it. More than 10 in 100 such jobs, more than 5 jobs that a server refused, or fewer than 10 full rounds of the first play: the question is not judged.
+
+WHAT IT CAN SHOW
+A and B, worked out exactly for 113 jobs of which 22 to 34 in 100 come out differently (the specialist against the bigger model in the team test: 23 in 100), and for limits from 0.05 / 3 to 0.05:
+  a true gain of 20 in 100 long jobs is seen in 94 to 100 of 100 runs by A and in 90 to 100 by B, 16 in 100: 76 to 98 and 67 to 96, 13 in 100: 54 to 90 and 44 to 82, 10 in 100: 32 to 69 and 24 to 55.
+  In two parts the limit is always 0.05 / 3, so the upper ends are lower: 16 in 100: 76 to 95 and 67 to 91.
+C, simulated with the spread of the team test (the same specialist played twice differed in 25 of 150 jobs): a true gain of 5.6 in 100 jobs is seen in 80 to 89 of 100 runs, 3 in 100: 29 to 48. With one play only: 45 to 65 and 15 to 29.
+So "not shown" means "smaller than that", not "no help".
+
+THE ORDER, what is judged comes first
+one       practice and exam. Line-ups 3, 4, 5, 6 at the same time, all jobs. First verdict and save. Second and third play of 5 and 6, a verdict and a save after each. The manager on call, if the hint has passed. Seconds per step, one job at a time. About 2 h 5 min, estimated, with the download of two models (50 GB) in it. Needs 61 GB of free disk
+big       48 GB card A: practice, exam, line-ups 3 and 4
+clicker   48 GB card B: practice, line-up 5
+pair      96 GB card: practice, line-ups 5 and 6 side by side, three plays, then as in "one". Line-up 5 plays again there, so that both sides of C play on the same card at the same time
+No question compares two cards of different size: A and B are answered in the first part, C in the second. Seconds are only compared on the same card.
+After the first play of the judged line-ups, no-more ends the rest early: no new job, but those that have begun are played to their end. It is given by the clock, never after a look at the results.
+
+Exit 90 means: nothing was counted, the run is not used and may be started again.

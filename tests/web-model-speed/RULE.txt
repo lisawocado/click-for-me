@@ -1,0 +1,61 @@
+The plan of this test, written before the run and not changed after it. Left out are only sentences about prices and storage, and the names of folders, cloud services and earlier runs.
+------------------------------------------------------------------------
+
+Written 2026-12-23, 4:25 PM, before any of these jobs was played with any model. Changed 5:40 PM, still before any play: the newest page, the jobs that are left out, and the clicks in a list. The numbers of the rule are the same.
+
+The second start, written between 6:14 and 6:30 PM. The first one, on December 23 at 5:50 PM, gave no result and is not counted. A minute into the counted jobs our own check ended it: the machine ran on local time, and speed-trip-1 asked for December 2 where our list says December 3. Four jobs had been played to the end, all
+without thoughts (one finished, three out of steps). Four more had been begun. Changed since then: every page runs in UTC and American English whatever the machine; the machine finishes all jobs by our hand-written rules before anything counts; a job that asks something else than the list is
+left out and no longer ends the run. The jobs, their order, the random numbers and the rule are the same.
+
+The third way was exchanged after these 8 jobs were seen. Without any thought the specialist ran in circles: in two jobs it asked for a web address again and again (37 times), because our code keeps the refused request in the history and it copied itself; in others it
+pressed the same button 12 to 15 times. That is an observation on 8 jobs, not a verdict. In its place comes a way that thinks only when it has to. No model has played it before this run, but it was written with these 8 jobs in view. So the result is given with and without them, and the rule counts all jobs.
+8 jobs seen: odd-or-even, click-checkboxes-large, social-media-some, form-sequence-3, party, files, multi-orderings, order-food, each version 1.
+
+Question: the web specialist (MolmoWeb2 9B) needs 2.65 seconds for a step, and 80 percent of that is a thought that it writes before every click. Can it think less, or only when it has to, without losing jobs or pressing the wrong button more often?
+
+What runs
+One L40S (48 GB, 8 CPU, 64 GB memory), vLLM 0.35.0, one server: allenai/molmoweb2_9B 3ac133fb, bfloat16, with the prompt, the actions and the settings of its makers (temperature 0.7, top_p 0.8), 32 requests at a time at most.
+Three ways, all alone without a manager, on the same jobs in the same order, at the same time, so that a problem of the machine hits all of them alike:
+  as it is         household-clicker: a thought and a click. A thought that runs on past 600 tokens is cut
+  short thoughts   household-short: the answer is cut after 100 tokens (it writes about 170 of thoughts and 35 of click), its whole sentences stay, and the server is asked to go on with the click at once
+  when it has to   household-needed: the answer starts with the click, without a thought. It gets the full thought of "as it is" only
+                   1. at the first step and when the next page has opened,
+                   2. after a step that did nothing or failed,
+                   3. when the answer without a thought can't be carried out (another web address, an unknown key, no readable call),
+                   4. when that answer repeats a step that it already took on this page (a click within 6 pixels, the same text, the same key; a scroll only when the last two steps were the same scroll),
+                   5. when it would press a button that finishes or sends something (the word list of household-hint), or says that the job is finished.
+                   In 3 to 5 the answer without a thought is thrown away. So this way also has a repair that the two others don't have: a refused request that came without a thought doesn't stay in its history. A gain can come from that too, not only from the thinking.
+                   On the saved steps of the first start the rule asks for a thought at every place where a circle began. On the steps of the big run it would think in about 4 of 10 steps, about 1.4 to 1.7 seconds per step (an estimate).
+12, 11 and 9 jobs at a time, so that all three end at about the same time (worked out from the seconds per step of the first start). That changes the seconds, not the answers.
+The page is the shared one with all faults fixed that we know of: among others it now shows scroll bars, says when a text did not go in, and a click in a list that takes several options adds or removes one. So nothing
+here can be compared with the big run of December 23 (131 of 180). The specialist's code is team.mjs 26a61988, the same file for all three ways.
+Jobs: speed.json, 144 new jobs: 36 kinds of MiniWoB++ jobs (24 short, 12 of several pages), four versions of each, every one finished by our hand-written rules before. None is in any earlier list. Then all 144 a second time with other
+random numbers for the model: 288 plays of each way in 8 blocks of 36, one version of every kind in each block. The kinds are the same as before, so nothing here says how it does on other pages.
+
+The rule, for each of the two faster ways, against the specialist as it is, over all blocks that all three have played to the end
+  1. It loses at most 5 of 100 jobs net (jobs only the slow one finishes minus jobs only the fast one finishes; 14 of 288), and
+  2. it ends at most 3 of 100 jobs more with a wrong last click (the page takes a click as the final answer and it was wrong; 8 of 288).
+"Good enough" needs both. Of the ways that are good enough, the one that writes the fewest tokens per job goes into the joint kit for the 96 GB card. If neither is, the specialist stays as it is.
+Fewer than 4 full blocks (one play of every job): no verdict.
+Jobs that are left out: a second reader (runner/witness.cjs) looks at the page by itself at every step and notes when we showed or told a model something that was not so, such as a picture that had not loaded or "nothing changed" when something
+did. A play with such a note in one of the three ways is left out for all three, whoever finished it, and nothing is played again. When more than a tenth of the plays go that way, there is no verdict, because our page was not good enough.
+How sure that is with all 288 plays, worked out beforehand from the recordings of the same specialist played twice: a way that truly loses nothing passes the first part 98 times in 100, one that loses 2 of 100 jobs 90 times, 5 of 100 53 times, 8 of 100
+16 times, 10 of 100 5 times. For the second part: 92 times when it is no worse, 67 at 2 more in 100, 19 at 5, 3 at 8.
+So "good enough" means "no big loss", not "just as good". The report says the counts, both ways, whatever the verdict is.
+Also reported, without a rule: short and long jobs, wrong last clicks on a button that finishes something (Submit, Order, Buy, Send), jobs that ended for other reasons, tokens per step and per job, how often the third way thought and why, and the seconds per step with one user at a time.
+
+Seconds per step
+After the counted jobs each way plays three other new jobs alone on the card, one after the other, two minutes at most each. Each has its own versions, so nobody finds a question already in the memory of the server.
+These seconds are for this card. The big card was measured on December 23.
+
+Before the counted jobs (a stop here ends with 90, the run is then not used)
+Machine, packages, saving off the machine, the server is ours. While the model loads, our hand-written rules must finish every one of the jobs on this very machine. Then four pictures with coloured buttons: each way must hit the named one at least twice in four, and its thoughts must keep to their length. That also shows that the server
+goes on with a started answer. Then twelve practice jobs of other kinds with each way: every job must be played to an end, three quarters of the answers must hold a usable action, and the specialist as it is must finish at least three.
+
+Stop rule
+No third start. No counted job is played later than 73 minutes after the start of the job, the machine stops after 90 minutes. When the server has a short problem, the jobs that are missing are played once more; finished
+jobs never are.
+
+Saving
+The job ends, and with it the machine, only when the size and the checksum of the last copy were read back from there.
+The screen says every minute how many jobs each way has played and finished.

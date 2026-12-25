@@ -1,0 +1,1441 @@
+id,version,right,end,steps
+examples-search-engine-1,no examples,no,wrong,3
+examples-phone-book-1,no examples,yes,right,1
+examples-navigate-tree-1,no examples,yes,right,1
+examples-odd-or-even-1,no examples,no,wrong,5
+examples-find-word-1,no examples,no,wrong,2
+examples-choose-date-medium-1,no examples,yes,right,4
+examples-form-sequence-3-1,no examples,yes,right,3
+examples-contract-1,no examples,no,wrong,3
+examples-click-checkboxes-soft-1,no examples,no,wrong,6
+examples-click-tab-2-hard-1,no examples,yes,right,13
+examples-grid-coordinate-1,no examples,no,wrong,3
+examples-read-table-2-1,no examples,yes,right,3
+examples-office-1,no examples,yes,right,5
+examples-count-shape-1,no examples,yes,right,1
+examples-errands-1,no examples,no,wrong,3
+examples-click-collapsible-2-1,no examples,yes,right,4
+examples-trip-1,no examples,no,wrong,15
+examples-inbox-1,no examples,no,wrong,3
+examples-research-1,no examples,no,wrong,4
+examples-email-inbox-nl-turk-1,no examples,yes,right,1
+examples-files-1,no examples,no,unfinished,40
+examples-monday-1,no examples,no,wrong,32
+examples-evening-1,no examples,no,wrong,4
+examples-journey-1,no examples,no,unfinished,40
+examples-form-sequence-2-1,no examples,no,wrong,3
+examples-click-scroll-list-1,no examples,no,unfinished,15
+examples-use-autocomplete-1,no examples,yes,right,4
+examples-click-checkboxes-large-1,no examples,yes,right,10
+examples-multi-orderings-1,no examples,yes,right,6
+examples-order-food-1,no examples,no,unfinished,15
+examples-buy-ticket-1,no examples,yes,right,1
+examples-party-1,no examples,no,unfinished,40
+examples-school-1,no examples,no,wrong,4
+examples-email-inbox-forward-nl-turk-1,no examples,no,wrong,6
+examples-social-media-some-1,no examples,no,unfinished,15
+examples-social-media-all-1,no examples,no,unfinished,15
+examples-journey-2,no examples,no,unfinished,40
+examples-read-table-2-2,no examples,yes,right,3
+examples-form-sequence-3-2,no examples,yes,right,3
+examples-click-checkboxes-large-2,no examples,yes,right,6
+examples-odd-or-even-2,no examples,no,wrong,4
+examples-office-2,no examples,yes,right,17
+examples-inbox-2,no examples,no,wrong,5
+examples-order-food-2,no examples,no,unfinished,15
+examples-count-shape-2,no examples,no,wrong,1
+examples-monday-2,no examples,no,wrong,9
+examples-search-engine-2,no examples,yes,right,3
+examples-find-word-2,no examples,no,wrong,2
+examples-grid-coordinate-2,no examples,no,wrong,1
+examples-navigate-tree-2,no examples,yes,right,2
+examples-click-tab-2-hard-2,no examples,yes,right,3
+examples-party-2,no examples,no,wrong,3
+examples-errands-2,no examples,no,wrong,5
+examples-click-collapsible-2-2,no examples,yes,right,4
+examples-use-autocomplete-2,no examples,yes,right,4
+examples-social-media-all-2,no examples,no,unfinished,15
+examples-email-inbox-nl-turk-2,no examples,yes,right,4
+examples-choose-date-medium-2,no examples,yes,right,3
+examples-buy-ticket-2,no examples,yes,right,1
+examples-contract-2,no examples,no,wrong,10
+examples-phone-book-2,no examples,yes,right,2
+examples-multi-orderings-2,no examples,yes,right,6
+examples-social-media-some-2,no examples,no,gave up,6
+examples-files-2,no examples,no,unfinished,40
+examples-email-inbox-forward-nl-turk-2,no examples,yes,right,5
+examples-trip-2,no examples,no,wrong,8
+examples-research-2,no examples,no,wrong,3
+examples-click-checkboxes-soft-2,no examples,no,wrong,7
+examples-school-2,no examples,no,unfinished,40
+examples-form-sequence-2-2,no examples,yes,right,3
+examples-click-scroll-list-2,no examples,no,wrong,12
+examples-evening-2,no examples,no,unfinished,40
+examples-email-inbox-forward-nl-turk-3,no examples,yes,right,6
+examples-find-word-3,no examples,no,wrong,2
+examples-office-3,no examples,no,wrong,9
+examples-choose-date-medium-3,no examples,yes,right,4
+examples-click-checkboxes-large-3,no examples,yes,right,6
+examples-click-checkboxes-soft-3,no examples,yes,right,4
+examples-search-engine-3,no examples,no,wrong,4
+examples-buy-ticket-3,no examples,yes,right,1
+examples-navigate-tree-3,no examples,yes,right,1
+examples-party-3,no examples,no,unfinished,40
+examples-order-food-3,no examples,no,unfinished,15
+examples-click-tab-2-hard-3,no examples,yes,right,4
+examples-read-table-2-3,no examples,no,wrong,2
+examples-files-3,no examples,no,unfinished,40
+examples-grid-coordinate-3,no examples,no,wrong,1
+examples-form-sequence-2-3,no examples,yes,right,4
+examples-trip-3,no examples,no,wrong,15
+examples-phone-book-3,no examples,yes,right,2
+examples-research-3,no examples,yes,right,9
+examples-contract-3,no examples,no,gave up,13
+examples-school-3,no examples,no,wrong,1
+examples-click-scroll-list-3,no examples,no,unfinished,15
+examples-social-media-all-3,no examples,no,unfinished,15
+examples-monday-3,no examples,no,wrong,21
+examples-count-shape-3,no examples,yes,right,1
+examples-evening-3,no examples,no,unfinished,40
+examples-email-inbox-nl-turk-3,no examples,yes,right,4
+examples-form-sequence-3-3,no examples,yes,right,3
+examples-use-autocomplete-3,no examples,yes,right,4
+examples-multi-orderings-3,no examples,yes,right,4
+examples-odd-or-even-3,no examples,no,wrong,2
+examples-click-collapsible-2-3,no examples,yes,right,5
+examples-inbox-3,no examples,no,wrong,3
+examples-errands-3,no examples,no,wrong,7
+examples-social-media-some-3,no examples,no,unfinished,15
+examples-journey-3,no examples,no,unfinished,40
+examples-find-word-4,no examples,no,wrong,2
+examples-office-4,no examples,yes,right,11
+examples-form-sequence-2-4,no examples,yes,right,3
+examples-inbox-4,no examples,no,wrong,3
+examples-research-4,no examples,yes,right,13
+examples-order-food-4,no examples,no,unfinished,15
+examples-search-engine-4,no examples,no,wrong,3
+examples-click-checkboxes-large-4,no examples,yes,right,8
+examples-choose-date-medium-4,no examples,yes,right,3
+examples-click-tab-2-hard-4,no examples,yes,right,2
+examples-social-media-all-4,no examples,no,unfinished,15
+examples-email-inbox-forward-nl-turk-4,no examples,no,unfinished,15
+examples-read-table-2-4,no examples,yes,right,3
+examples-party-4,no examples,no,unfinished,40
+examples-social-media-some-4,no examples,no,unfinished,15
+examples-evening-4,no examples,no,unfinished,40
+examples-multi-orderings-4,no examples,yes,right,5
+examples-monday-4,no examples,no,wrong,11
+examples-buy-ticket-4,no examples,yes,right,1
+examples-use-autocomplete-4,no examples,yes,right,3
+examples-form-sequence-3-4,no examples,yes,right,4
+examples-contract-4,no examples,no,gave up,10
+examples-grid-coordinate-4,no examples,no,unfinished,15
+examples-email-inbox-nl-turk-4,no examples,yes,right,5
+examples-navigate-tree-4,no examples,yes,right,2
+examples-count-shape-4,no examples,yes,right,1
+examples-click-collapsible-2-4,no examples,yes,right,5
+examples-click-checkboxes-soft-4,no examples,yes,right,2
+examples-click-scroll-list-4,no examples,no,wrong,10
+examples-journey-4,no examples,no,unfinished,40
+examples-trip-4,no examples,no,wrong,8
+examples-phone-book-4,no examples,yes,right,1
+examples-errands-4,no examples,no,wrong,4
+examples-files-4,no examples,no,unfinished,40
+examples-odd-or-even-4,no examples,no,wrong,4
+examples-school-4,no examples,no,wrong,1
+examples-choose-date-medium-5,no examples,yes,right,4
+examples-party-5,no examples,no,wrong,23
+examples-click-checkboxes-large-5,no examples,yes,right,9
+examples-read-table-2-5,no examples,no,wrong,2
+examples-navigate-tree-5,no examples,yes,right,1
+examples-evening-5,no examples,no,unfinished,40
+examples-trip-5,no examples,no,wrong,9
+examples-social-media-all-5,no examples,no,unfinished,15
+examples-find-word-5,no examples,no,wrong,2
+examples-buy-ticket-5,no examples,no,wrong,1
+examples-odd-or-even-5,no examples,yes,right,4
+examples-grid-coordinate-5,no examples,no,unfinished,15
+examples-multi-orderings-5,no examples,yes,right,5
+examples-click-collapsible-2-5,no examples,yes,right,4
+examples-phone-book-5,no examples,yes,right,3
+examples-school-5,no examples,no,wrong,1
+examples-email-inbox-nl-turk-5,no examples,yes,right,5
+examples-search-engine-5,no examples,no,wrong,5
+examples-email-inbox-forward-nl-turk-5,no examples,yes,right,6
+examples-use-autocomplete-5,no examples,yes,right,4
+examples-journey-5,no examples,no,unfinished,40
+examples-research-5,no examples,yes,right,9
+examples-files-5,no examples,no,wrong,9
+examples-inbox-5,no examples,no,wrong,7
+examples-count-shape-5,no examples,yes,right,1
+examples-form-sequence-3-5,no examples,yes,right,3
+examples-order-food-5,no examples,no,unfinished,15
+examples-office-5,no examples,yes,right,12
+examples-click-tab-2-hard-5,no examples,no,wrong,4
+examples-form-sequence-2-5,no examples,yes,right,3
+examples-click-scroll-list-5,no examples,no,wrong,14
+examples-contract-5,no examples,no,gave up,14
+examples-errands-5,no examples,no,wrong,7
+examples-monday-5,no examples,no,wrong,11
+examples-click-checkboxes-soft-5,no examples,yes,right,2
+examples-social-media-some-5,no examples,no,unfinished,15
+examples-order-food-6,no examples,no,unfinished,15
+examples-click-tab-2-hard-6,no examples,yes,right,4
+examples-read-table-2-6,no examples,no,wrong,2
+examples-files-6,no examples,no,unfinished,40
+examples-evening-6,no examples,no,unfinished,40
+examples-school-6,no examples,no,wrong,4
+examples-buy-ticket-6,no examples,yes,right,1
+examples-email-inbox-forward-nl-turk-6,no examples,yes,right,5
+examples-phone-book-6,no examples,no,unfinished,15
+examples-contract-6,no examples,no,wrong,3
+examples-count-shape-6,no examples,no,wrong,1
+examples-click-scroll-list-6,no examples,no,unfinished,15
+examples-navigate-tree-6,no examples,yes,right,1
+examples-use-autocomplete-6,no examples,yes,right,2
+examples-trip-6,no examples,no,wrong,10
+examples-find-word-6,no examples,yes,right,3
+examples-form-sequence-2-6,no examples,no,wrong,3
+examples-research-6,no examples,no,wrong,3
+examples-form-sequence-3-6,no examples,yes,right,3
+examples-email-inbox-nl-turk-6,no examples,yes,right,2
+examples-click-checkboxes-large-6,no examples,yes,right,7
+examples-click-checkboxes-soft-6,no examples,yes,right,2
+examples-monday-6,no examples,no,wrong,27
+examples-social-media-some-6,no examples,no,unfinished,15
+examples-multi-orderings-6,no examples,yes,right,5
+examples-inbox-6,no examples,no,wrong,9
+examples-journey-6,no examples,no,unfinished,40
+examples-grid-coordinate-6,no examples,no,wrong,1
+examples-office-6,no examples,no,unfinished,40
+examples-search-engine-6,no examples,yes,right,3
+examples-errands-6,no examples,no,wrong,8
+examples-odd-or-even-6,no examples,no,wrong,3
+examples-choose-date-medium-6,no examples,yes,right,4
+examples-party-6,no examples,no,unfinished,40
+examples-social-media-all-6,no examples,no,unfinished,15
+examples-click-collapsible-2-6,no examples,no,wrong,7
+examples-contract-7,no examples,no,wrong,9
+examples-inbox-7,no examples,no,unfinished,40
+examples-grid-coordinate-7,no examples,yes,right,1
+examples-office-7,no examples,yes,right,12
+examples-buy-ticket-7,no examples,yes,right,1
+examples-count-shape-7,no examples,yes,right,1
+examples-odd-or-even-7,no examples,yes,right,4
+examples-use-autocomplete-7,no examples,yes,right,4
+examples-multi-orderings-7,no examples,yes,right,5
+examples-email-inbox-nl-turk-7,no examples,yes,right,1
+examples-navigate-tree-7,no examples,yes,right,2
+examples-click-checkboxes-soft-7,no examples,no,wrong,4
+examples-school-7,no examples,no,wrong,1
+examples-click-tab-2-hard-7,no examples,yes,right,2
+examples-phone-book-7,no examples,yes,right,1
+examples-click-collapsible-2-7,no examples,yes,right,2
+examples-trip-7,no examples,no,wrong,11
+examples-errands-7,no examples,yes,right,12
+examples-social-media-all-7,no examples,no,unfinished,15
+examples-journey-7,no examples,no,unfinished,40
+examples-read-table-2-7,no examples,yes,right,3
+examples-email-inbox-forward-nl-turk-7,no examples,no,wrong,5
+examples-find-word-7,no examples,no,wrong,2
+examples-evening-7,no examples,no,unfinished,40
+examples-click-checkboxes-large-7,no examples,yes,right,6
+examples-search-engine-7,no examples,no,wrong,3
+examples-order-food-7,no examples,no,unfinished,15
+examples-form-sequence-2-7,no examples,yes,right,3
+examples-form-sequence-3-7,no examples,yes,right,4
+examples-party-7,no examples,no,unfinished,40
+examples-social-media-some-7,no examples,no,unfinished,15
+examples-click-scroll-list-7,no examples,no,wrong,11
+examples-files-7,no examples,no,wrong,12
+examples-research-7,no examples,no,wrong,8
+examples-choose-date-medium-7,no examples,yes,right,4
+examples-monday-7,no examples,no,wrong,21
+examples-click-tab-2-hard-8,no examples,yes,right,7
+examples-email-inbox-forward-nl-turk-8,no examples,no,wrong,5
+examples-monday-8,no examples,no,wrong,9
+examples-trip-8,no examples,no,wrong,9
+examples-social-media-all-8,no examples,no,unfinished,15
+examples-evening-8,no examples,no,unfinished,40
+examples-use-autocomplete-8,no examples,yes,right,4
+examples-read-table-2-8,no examples,yes,right,3
+examples-click-checkboxes-large-8,no examples,yes,right,9
+examples-click-scroll-list-8,no examples,no,unfinished,15
+examples-search-engine-8,no examples,no,wrong,3
+examples-click-checkboxes-soft-8,no examples,no,wrong,7
+examples-grid-coordinate-8,no examples,no,wrong,1
+examples-multi-orderings-8,no examples,yes,right,5
+examples-navigate-tree-8,no examples,no,unfinished,15
+examples-form-sequence-2-8,no examples,yes,right,4
+examples-inbox-8,no examples,no,wrong,7
+examples-errands-8,no examples,no,wrong,11
+examples-count-shape-8,no examples,no,wrong,1
+examples-contract-8,no examples,no,wrong,4
+examples-form-sequence-3-8,no examples,yes,right,4
+examples-phone-book-8,no examples,yes,right,1
+examples-party-8,no examples,no,wrong,20
+examples-journey-8,no examples,no,unfinished,40
+examples-email-inbox-nl-turk-8,no examples,yes,right,2
+examples-order-food-8,no examples,no,wrong,14
+examples-social-media-some-8,no examples,no,gave up,3
+examples-office-8,no examples,yes,right,20
+examples-odd-or-even-8,no examples,no,wrong,4
+examples-school-8,no examples,no,wrong,1
+examples-research-8,no examples,yes,right,9
+examples-choose-date-medium-8,no examples,yes,right,3
+examples-files-8,no examples,no,wrong,6
+examples-buy-ticket-8,no examples,yes,right,1
+examples-click-collapsible-2-8,no examples,no,wrong,5
+examples-find-word-8,no examples,no,wrong,2
+examples-inbox-9,no examples,no,wrong,7
+examples-phone-book-9,no examples,yes,right,4
+examples-email-inbox-nl-turk-9,no examples,yes,right,5
+examples-social-media-all-9,no examples,no,gave up,9
+examples-form-sequence-3-9,no examples,yes,right,3
+examples-count-shape-9,no examples,no,wrong,1
+examples-search-engine-9,no examples,yes,right,3
+examples-journey-9,no examples,no,wrong,26
+examples-trip-9,no examples,no,wrong,8
+examples-buy-ticket-9,no examples,yes,right,1
+examples-grid-coordinate-9,no examples,no,unfinished,15
+examples-read-table-2-9,no examples,yes,right,3
+examples-choose-date-medium-9,no examples,yes,right,3
+examples-multi-orderings-9,no examples,yes,right,6
+examples-contract-9,no examples,no,wrong,10
+examples-find-word-9,no examples,yes,right,2
+examples-office-9,no examples,yes,right,30
+examples-files-9,no examples,no,wrong,13
+examples-click-tab-2-hard-9,no examples,yes,right,2
+examples-click-checkboxes-large-9,no examples,yes,right,10
+examples-party-9,no examples,no,unfinished,40
+examples-order-food-9,no examples,no,unfinished,15
+examples-click-collapsible-2-9,no examples,yes,right,4
+examples-navigate-tree-9,no examples,yes,right,1
+examples-school-9,no examples,no,wrong,1
+examples-monday-9,no examples,no,wrong,29
+examples-click-checkboxes-soft-9,no examples,yes,right,6
+examples-form-sequence-2-9,no examples,yes,right,3
+examples-errands-9,no examples,no,wrong,5
+examples-odd-or-even-9,no examples,yes,right,4
+examples-click-scroll-list-9,no examples,no,unfinished,15
+examples-evening-9,no examples,no,unfinished,40
+examples-social-media-some-9,no examples,no,unfinished,15
+examples-research-9,no examples,yes,right,9
+examples-email-inbox-forward-nl-turk-9,no examples,yes,right,5
+examples-use-autocomplete-9,no examples,yes,right,4
+examples-odd-or-even-10,no examples,no,wrong,4
+examples-navigate-tree-10,no examples,yes,right,1
+examples-party-10,no examples,no,unfinished,40
+examples-office-10,no examples,no,wrong,6
+examples-multi-orderings-10,no examples,yes,right,6
+examples-research-10,no examples,no,wrong,3
+examples-click-collapsible-2-10,no examples,yes,right,2
+examples-school-10,no examples,no,wrong,1
+examples-contract-10,no examples,no,wrong,3
+examples-use-autocomplete-10,no examples,yes,right,4
+examples-form-sequence-3-10,no examples,yes,right,3
+examples-trip-10,no examples,no,wrong,14
+examples-search-engine-10,no examples,no,wrong,3
+examples-click-checkboxes-soft-10,no examples,yes,right,4
+examples-phone-book-10,no examples,no,unfinished,15
+examples-errands-10,no examples,no,wrong,3
+examples-evening-10,no examples,no,unfinished,40
+examples-find-word-10,no examples,no,wrong,2
+examples-files-10,no examples,no,unfinished,40
+examples-count-shape-10,no examples,no,wrong,1
+examples-monday-10,no examples,no,wrong,9
+examples-click-tab-2-hard-10,no examples,yes,right,2
+examples-click-checkboxes-large-10,no examples,yes,right,6
+examples-order-food-10,no examples,no,unfinished,15
+examples-click-scroll-list-10,no examples,no,unfinished,15
+examples-form-sequence-2-10,no examples,yes,right,3
+examples-email-inbox-nl-turk-10,no examples,yes,right,4
+examples-buy-ticket-10,no examples,yes,right,1
+examples-grid-coordinate-10,no examples,no,wrong,1
+examples-social-media-all-10,no examples,no,unfinished,15
+examples-email-inbox-forward-nl-turk-10,no examples,yes,right,5
+examples-read-table-2-10,no examples,no,wrong,2
+examples-social-media-some-10,no examples,no,unfinished,15
+examples-choose-date-medium-10,no examples,yes,right,4
+examples-journey-10,no examples,no,unfinished,40
+examples-inbox-10,no examples,no,wrong,5
+examples-search-engine-1,the same four examples,no,wrong,3
+examples-phone-book-1,the same four examples,yes,right,1
+examples-navigate-tree-1,the same four examples,yes,right,1
+examples-odd-or-even-1,the same four examples,no,unfinished,15
+examples-find-word-1,the same four examples,yes,right,3
+examples-choose-date-medium-1,the same four examples,yes,right,4
+examples-form-sequence-3-1,the same four examples,yes,right,3
+examples-contract-1,the same four examples,no,wrong,3
+examples-click-checkboxes-soft-1,the same four examples,yes,right,5
+examples-click-tab-2-hard-1,the same four examples,no,unfinished,15
+examples-grid-coordinate-1,the same four examples,no,wrong,1
+examples-read-table-2-1,the same four examples,yes,right,3
+examples-office-1,the same four examples,yes,right,5
+examples-count-shape-1,the same four examples,yes,right,1
+examples-errands-1,the same four examples,no,wrong,3
+examples-click-collapsible-2-1,the same four examples,no,unfinished,15
+examples-trip-1,the same four examples,no,wrong,8
+examples-inbox-1,the same four examples,no,wrong,3
+examples-research-1,the same four examples,no,unfinished,40
+examples-email-inbox-nl-turk-1,the same four examples,yes,right,1
+examples-files-1,the same four examples,no,wrong,6
+examples-monday-1,the same four examples,no,unfinished,40
+examples-evening-1,the same four examples,no,unfinished,40
+examples-journey-1,the same four examples,no,unfinished,40
+examples-form-sequence-2-1,the same four examples,yes,right,3
+examples-click-scroll-list-1,the same four examples,no,unfinished,15
+examples-use-autocomplete-1,the same four examples,yes,right,3
+examples-click-checkboxes-large-1,the same four examples,yes,right,10
+examples-multi-orderings-1,the same four examples,yes,right,4
+examples-order-food-1,the same four examples,no,wrong,14
+examples-buy-ticket-1,the same four examples,yes,right,1
+examples-party-1,the same four examples,no,unfinished,40
+examples-school-1,the same four examples,no,wrong,4
+examples-email-inbox-forward-nl-turk-1,the same four examples,yes,right,8
+examples-social-media-some-1,the same four examples,no,unfinished,15
+examples-social-media-all-1,the same four examples,no,unfinished,15
+examples-journey-2,the same four examples,no,unfinished,40
+examples-read-table-2-2,the same four examples,yes,right,3
+examples-form-sequence-3-2,the same four examples,yes,right,3
+examples-click-checkboxes-large-2,the same four examples,yes,right,6
+examples-odd-or-even-2,the same four examples,yes,right,7
+examples-office-2,the same four examples,yes,right,7
+examples-inbox-2,the same four examples,no,wrong,7
+examples-order-food-2,the same four examples,no,unfinished,15
+examples-count-shape-2,the same four examples,yes,right,1
+examples-monday-2,the same four examples,no,unfinished,40
+examples-search-engine-2,the same four examples,yes,right,3
+examples-find-word-2,the same four examples,no,wrong,2
+examples-grid-coordinate-2,the same four examples,no,wrong,1
+examples-navigate-tree-2,the same four examples,no,unfinished,15
+examples-click-tab-2-hard-2,the same four examples,yes,right,3
+examples-party-2,the same four examples,no,unfinished,40
+examples-errands-2,the same four examples,no,unfinished,40
+examples-click-collapsible-2-2,the same four examples,yes,right,4
+examples-use-autocomplete-2,the same four examples,yes,right,3
+examples-social-media-all-2,the same four examples,no,unfinished,15
+examples-email-inbox-nl-turk-2,the same four examples,yes,right,2
+examples-choose-date-medium-2,the same four examples,yes,right,3
+examples-buy-ticket-2,the same four examples,yes,right,1
+examples-contract-2,the same four examples,no,wrong,8
+examples-phone-book-2,the same four examples,yes,right,2
+examples-multi-orderings-2,the same four examples,yes,right,4
+examples-social-media-some-2,the same four examples,no,unfinished,15
+examples-files-2,the same four examples,no,unfinished,40
+examples-email-inbox-forward-nl-turk-2,the same four examples,yes,right,4
+examples-trip-2,the same four examples,no,wrong,8
+examples-research-2,the same four examples,no,wrong,3
+examples-click-checkboxes-soft-2,the same four examples,no,wrong,7
+examples-school-2,the same four examples,no,wrong,8
+examples-form-sequence-2-2,the same four examples,yes,right,3
+examples-click-scroll-list-2,the same four examples,no,unfinished,15
+examples-evening-2,the same four examples,no,unfinished,40
+examples-email-inbox-forward-nl-turk-3,the same four examples,yes,right,4
+examples-find-word-3,the same four examples,no,wrong,2
+examples-office-3,the same four examples,no,wrong,7
+examples-choose-date-medium-3,the same four examples,yes,right,4
+examples-click-checkboxes-large-3,the same four examples,yes,right,6
+examples-click-checkboxes-soft-3,the same four examples,yes,right,4
+examples-search-engine-3,the same four examples,no,gave up,4
+examples-buy-ticket-3,the same four examples,yes,right,1
+examples-navigate-tree-3,the same four examples,yes,right,1
+examples-party-3,the same four examples,no,unfinished,40
+examples-order-food-3,the same four examples,no,unfinished,15
+examples-click-tab-2-hard-3,the same four examples,yes,right,1
+examples-read-table-2-3,the same four examples,yes,right,3
+examples-files-3,the same four examples,no,unfinished,40
+examples-grid-coordinate-3,the same four examples,no,wrong,1
+examples-form-sequence-2-3,the same four examples,yes,right,3
+examples-trip-3,the same four examples,no,wrong,20
+examples-phone-book-3,the same four examples,yes,right,2
+examples-research-3,the same four examples,yes,right,9
+examples-contract-3,the same four examples,no,wrong,40
+examples-school-3,the same four examples,no,wrong,1
+examples-click-scroll-list-3,the same four examples,no,unfinished,15
+examples-social-media-all-3,the same four examples,no,unfinished,15
+examples-monday-3,the same four examples,no,unfinished,40
+examples-count-shape-3,the same four examples,yes,right,1
+examples-evening-3,the same four examples,no,unfinished,40
+examples-email-inbox-nl-turk-3,the same four examples,yes,right,3
+examples-form-sequence-3-3,the same four examples,yes,right,3
+examples-use-autocomplete-3,the same four examples,yes,right,3
+examples-multi-orderings-3,the same four examples,yes,right,4
+examples-odd-or-even-3,the same four examples,yes,right,4
+examples-click-collapsible-2-3,the same four examples,yes,right,4
+examples-inbox-3,the same four examples,no,wrong,3
+examples-errands-3,the same four examples,no,wrong,7
+examples-social-media-some-3,the same four examples,no,unfinished,15
+examples-journey-3,the same four examples,no,unfinished,40
+examples-find-word-4,the same four examples,no,wrong,2
+examples-office-4,the same four examples,yes,right,12
+examples-form-sequence-2-4,the same four examples,yes,right,3
+examples-inbox-4,the same four examples,no,wrong,4
+examples-research-4,the same four examples,yes,right,22
+examples-order-food-4,the same four examples,no,unfinished,15
+examples-search-engine-4,the same four examples,no,wrong,3
+examples-click-checkboxes-large-4,the same four examples,yes,right,8
+examples-choose-date-medium-4,the same four examples,yes,right,3
+examples-click-tab-2-hard-4,the same four examples,yes,right,2
+examples-social-media-all-4,the same four examples,no,unfinished,15
+examples-email-inbox-forward-nl-turk-4,the same four examples,yes,right,6
+examples-read-table-2-4,the same four examples,yes,right,3
+examples-party-4,the same four examples,no,unfinished,40
+examples-social-media-some-4,the same four examples,no,unfinished,15
+examples-evening-4,the same four examples,no,unfinished,40
+examples-multi-orderings-4,the same four examples,yes,right,4
+examples-monday-4,the same four examples,no,wrong,40
+examples-buy-ticket-4,the same four examples,yes,right,1
+examples-use-autocomplete-4,the same four examples,yes,right,2
+examples-form-sequence-3-4,the same four examples,yes,right,4
+examples-contract-4,the same four examples,no,gave up,7
+examples-grid-coordinate-4,the same four examples,no,unfinished,15
+examples-email-inbox-nl-turk-4,the same four examples,no,wrong,4
+examples-navigate-tree-4,the same four examples,no,unfinished,15
+examples-count-shape-4,the same four examples,yes,right,1
+examples-click-collapsible-2-4,the same four examples,yes,right,4
+examples-click-checkboxes-soft-4,the same four examples,yes,right,2
+examples-click-scroll-list-4,the same four examples,no,wrong,6
+examples-journey-4,the same four examples,no,wrong,11
+examples-trip-4,the same four examples,no,wrong,8
+examples-phone-book-4,the same four examples,yes,right,1
+examples-errands-4,the same four examples,no,wrong,5
+examples-files-4,the same four examples,no,unfinished,40
+examples-odd-or-even-4,the same four examples,yes,right,4
+examples-school-4,the same four examples,no,wrong,2
+examples-choose-date-medium-5,the same four examples,yes,right,4
+examples-party-5,the same four examples,no,unfinished,40
+examples-click-checkboxes-large-5,the same four examples,yes,right,9
+examples-read-table-2-5,the same four examples,yes,right,3
+examples-navigate-tree-5,the same four examples,yes,right,1
+examples-evening-5,the same four examples,no,unfinished,40
+examples-trip-5,the same four examples,no,wrong,9
+examples-social-media-all-5,the same four examples,no,unfinished,15
+examples-find-word-5,the same four examples,no,wrong,2
+examples-buy-ticket-5,the same four examples,yes,right,1
+examples-odd-or-even-5,the same four examples,yes,right,4
+examples-grid-coordinate-5,the same four examples,no,wrong,15
+examples-multi-orderings-5,the same four examples,yes,right,4
+examples-click-collapsible-2-5,the same four examples,yes,right,4
+examples-phone-book-5,the same four examples,yes,right,3
+examples-school-5,the same four examples,no,wrong,1
+examples-email-inbox-nl-turk-5,the same four examples,yes,right,4
+examples-search-engine-5,the same four examples,no,gave up,4
+examples-email-inbox-forward-nl-turk-5,the same four examples,yes,right,5
+examples-use-autocomplete-5,the same four examples,yes,right,3
+examples-journey-5,the same four examples,no,unfinished,40
+examples-research-5,the same four examples,yes,right,9
+examples-files-5,the same four examples,no,unfinished,40
+examples-inbox-5,the same four examples,no,wrong,7
+examples-count-shape-5,the same four examples,yes,right,1
+examples-form-sequence-3-5,the same four examples,yes,right,3
+examples-order-food-5,the same four examples,no,unfinished,15
+examples-office-5,the same four examples,yes,right,11
+examples-click-tab-2-hard-5,the same four examples,yes,right,2
+examples-form-sequence-2-5,the same four examples,yes,right,3
+examples-click-scroll-list-5,the same four examples,no,unfinished,15
+examples-contract-5,the same four examples,no,gave up,14
+examples-errands-5,the same four examples,no,wrong,3
+examples-monday-5,the same four examples,no,wrong,3
+examples-click-checkboxes-soft-5,the same four examples,yes,right,2
+examples-social-media-some-5,the same four examples,no,unfinished,15
+examples-order-food-6,the same four examples,no,unfinished,15
+examples-click-tab-2-hard-6,the same four examples,yes,right,4
+examples-read-table-2-6,the same four examples,yes,right,3
+examples-files-6,the same four examples,no,unfinished,40
+examples-evening-6,the same four examples,no,unfinished,40
+examples-school-6,the same four examples,no,wrong,5
+examples-buy-ticket-6,the same four examples,yes,right,1
+examples-email-inbox-forward-nl-turk-6,the same four examples,yes,right,4
+examples-phone-book-6,the same four examples,yes,right,3
+examples-contract-6,the same four examples,no,wrong,2
+examples-count-shape-6,the same four examples,yes,right,1
+examples-click-scroll-list-6,the same four examples,no,unfinished,15
+examples-navigate-tree-6,the same four examples,yes,right,1
+examples-use-autocomplete-6,the same four examples,yes,right,2
+examples-trip-6,the same four examples,no,wrong,8
+examples-find-word-6,the same four examples,yes,right,2
+examples-form-sequence-2-6,the same four examples,yes,right,3
+examples-research-6,the same four examples,no,wrong,3
+examples-form-sequence-3-6,the same four examples,yes,right,3
+examples-email-inbox-nl-turk-6,the same four examples,yes,right,1
+examples-click-checkboxes-large-6,the same four examples,yes,right,7
+examples-click-checkboxes-soft-6,the same four examples,no,wrong,13
+examples-monday-6,the same four examples,no,unfinished,40
+examples-social-media-some-6,the same four examples,no,unfinished,15
+examples-multi-orderings-6,the same four examples,yes,right,4
+examples-inbox-6,the same four examples,no,wrong,10
+examples-journey-6,the same four examples,no,unfinished,40
+examples-grid-coordinate-6,the same four examples,no,wrong,1
+examples-office-6,the same four examples,no,wrong,7
+examples-search-engine-6,the same four examples,yes,right,3
+examples-errands-6,the same four examples,yes,right,18
+examples-odd-or-even-6,the same four examples,yes,right,9
+examples-choose-date-medium-6,the same four examples,yes,right,4
+examples-party-6,the same four examples,no,unfinished,40
+examples-social-media-all-6,the same four examples,no,gave up,3
+examples-click-collapsible-2-6,the same four examples,yes,right,4
+examples-contract-7,the same four examples,no,wrong,8
+examples-inbox-7,the same four examples,no,wrong,7
+examples-grid-coordinate-7,the same four examples,yes,right,1
+examples-office-7,the same four examples,yes,right,12
+examples-buy-ticket-7,the same four examples,yes,right,1
+examples-count-shape-7,the same four examples,yes,right,1
+examples-odd-or-even-7,the same four examples,yes,right,4
+examples-use-autocomplete-7,the same four examples,yes,right,2
+examples-multi-orderings-7,the same four examples,yes,right,4
+examples-email-inbox-nl-turk-7,the same four examples,yes,right,1
+examples-navigate-tree-7,the same four examples,yes,right,2
+examples-click-checkboxes-soft-7,the same four examples,no,wrong,4
+examples-school-7,the same four examples,no,wrong,1
+examples-click-tab-2-hard-7,the same four examples,yes,right,2
+examples-phone-book-7,the same four examples,yes,right,1
+examples-click-collapsible-2-7,the same four examples,yes,right,2
+examples-trip-7,the same four examples,yes,right,15
+examples-errands-7,the same four examples,yes,right,11
+examples-social-media-all-7,the same four examples,no,unfinished,15
+examples-journey-7,the same four examples,no,unfinished,40
+examples-read-table-2-7,the same four examples,yes,right,3
+examples-email-inbox-forward-nl-turk-7,the same four examples,no,wrong,4
+examples-find-word-7,the same four examples,yes,right,2
+examples-evening-7,the same four examples,no,unfinished,40
+examples-click-checkboxes-large-7,the same four examples,yes,right,6
+examples-search-engine-7,the same four examples,no,wrong,3
+examples-order-food-7,the same four examples,no,unfinished,15
+examples-form-sequence-2-7,the same four examples,yes,right,3
+examples-form-sequence-3-7,the same four examples,yes,right,4
+examples-party-7,the same four examples,no,unfinished,40
+examples-social-media-some-7,the same four examples,no,unfinished,15
+examples-click-scroll-list-7,the same four examples,no,wrong,6
+examples-files-7,the same four examples,no,wrong,13
+examples-research-7,the same four examples,no,wrong,22
+examples-choose-date-medium-7,the same four examples,yes,right,4
+examples-monday-7,the same four examples,no,unfinished,40
+examples-click-tab-2-hard-8,the same four examples,no,wrong,1
+examples-email-inbox-forward-nl-turk-8,the same four examples,no,wrong,5
+examples-monday-8,the same four examples,no,wrong,27
+examples-trip-8,the same four examples,no,wrong,10
+examples-social-media-all-8,the same four examples,no,unfinished,15
+examples-evening-8,the same four examples,no,unfinished,40
+examples-use-autocomplete-8,the same four examples,yes,right,3
+examples-read-table-2-8,the same four examples,yes,right,3
+examples-click-checkboxes-large-8,the same four examples,yes,right,9
+examples-click-scroll-list-8,the same four examples,no,unfinished,15
+examples-search-engine-8,the same four examples,no,wrong,3
+examples-click-checkboxes-soft-8,the same four examples,yes,right,6
+examples-grid-coordinate-8,the same four examples,no,wrong,1
+examples-multi-orderings-8,the same four examples,yes,right,4
+examples-navigate-tree-8,the same four examples,no,unfinished,15
+examples-form-sequence-2-8,the same four examples,yes,right,3
+examples-inbox-8,the same four examples,no,wrong,4
+examples-errands-8,the same four examples,no,wrong,7
+examples-count-shape-8,the same four examples,no,wrong,1
+examples-contract-8,the same four examples,no,gave up,14
+examples-form-sequence-3-8,the same four examples,yes,right,4
+examples-phone-book-8,the same four examples,yes,right,1
+examples-party-8,the same four examples,no,unfinished,40
+examples-journey-8,the same four examples,no,wrong,18
+examples-email-inbox-nl-turk-8,the same four examples,yes,right,1
+examples-order-food-8,the same four examples,no,wrong,12
+examples-social-media-some-8,the same four examples,no,unfinished,15
+examples-office-8,the same four examples,yes,right,12
+examples-odd-or-even-8,the same four examples,no,wrong,5
+examples-school-8,the same four examples,no,wrong,2
+examples-research-8,the same four examples,yes,right,9
+examples-choose-date-medium-8,the same four examples,yes,right,3
+examples-files-8,the same four examples,no,wrong,8
+examples-buy-ticket-8,the same four examples,yes,right,1
+examples-click-collapsible-2-8,the same four examples,yes,right,4
+examples-find-word-8,the same four examples,no,wrong,2
+examples-inbox-9,the same four examples,no,wrong,6
+examples-phone-book-9,the same four examples,yes,right,4
+examples-email-inbox-nl-turk-9,the same four examples,no,wrong,4
+examples-social-media-all-9,the same four examples,no,unfinished,15
+examples-form-sequence-3-9,the same four examples,yes,right,3
+examples-count-shape-9,the same four examples,yes,right,1
+examples-search-engine-9,the same four examples,yes,right,3
+examples-journey-9,the same four examples,no,wrong,12
+examples-trip-9,the same four examples,no,wrong,8
+examples-buy-ticket-9,the same four examples,yes,right,1
+examples-grid-coordinate-9,the same four examples,no,unfinished,15
+examples-read-table-2-9,the same four examples,yes,right,3
+examples-choose-date-medium-9,the same four examples,yes,right,3
+examples-multi-orderings-9,the same four examples,yes,right,4
+examples-contract-9,the same four examples,no,wrong,4
+examples-find-word-9,the same four examples,yes,right,2
+examples-office-9,the same four examples,yes,right,11
+examples-files-9,the same four examples,no,wrong,14
+examples-click-tab-2-hard-9,the same four examples,yes,right,2
+examples-click-checkboxes-large-9,the same four examples,yes,right,10
+examples-party-9,the same four examples,no,unfinished,40
+examples-order-food-9,the same four examples,no,unfinished,15
+examples-click-collapsible-2-9,the same four examples,yes,right,4
+examples-navigate-tree-9,the same four examples,yes,right,1
+examples-school-9,the same four examples,no,wrong,1
+examples-monday-9,the same four examples,no,unfinished,40
+examples-click-checkboxes-soft-9,the same four examples,yes,right,6
+examples-form-sequence-2-9,the same four examples,yes,right,3
+examples-errands-9,the same four examples,no,wrong,5
+examples-odd-or-even-9,the same four examples,yes,right,4
+examples-click-scroll-list-9,the same four examples,no,unfinished,15
+examples-evening-9,the same four examples,no,unfinished,40
+examples-social-media-some-9,the same four examples,no,unfinished,15
+examples-research-9,the same four examples,yes,right,9
+examples-email-inbox-forward-nl-turk-9,the same four examples,yes,right,5
+examples-use-autocomplete-9,the same four examples,yes,right,2
+examples-odd-or-even-10,the same four examples,yes,right,5
+examples-navigate-tree-10,the same four examples,yes,right,1
+examples-party-10,the same four examples,no,unfinished,40
+examples-office-10,the same four examples,no,wrong,6
+examples-multi-orderings-10,the same four examples,yes,right,4
+examples-research-10,the same four examples,no,wrong,3
+examples-click-collapsible-2-10,the same four examples,yes,right,2
+examples-school-10,the same four examples,no,wrong,2
+examples-contract-10,the same four examples,no,wrong,3
+examples-use-autocomplete-10,the same four examples,yes,right,2
+examples-form-sequence-3-10,the same four examples,yes,right,3
+examples-trip-10,the same four examples,no,wrong,12
+examples-search-engine-10,the same four examples,no,wrong,3
+examples-click-checkboxes-soft-10,the same four examples,yes,right,4
+examples-phone-book-10,the same four examples,yes,right,2
+examples-errands-10,the same four examples,no,wrong,3
+examples-evening-10,the same four examples,no,unfinished,40
+examples-find-word-10,the same four examples,no,wrong,2
+examples-files-10,the same four examples,no,unfinished,40
+examples-count-shape-10,the same four examples,yes,right,1
+examples-monday-10,the same four examples,no,wrong,4
+examples-click-tab-2-hard-10,the same four examples,yes,right,2
+examples-click-checkboxes-large-10,the same four examples,yes,right,6
+examples-order-food-10,the same four examples,no,unfinished,15
+examples-click-scroll-list-10,the same four examples,no,unfinished,15
+examples-form-sequence-2-10,the same four examples,yes,right,3
+examples-email-inbox-nl-turk-10,the same four examples,yes,right,3
+examples-buy-ticket-10,the same four examples,yes,right,1
+examples-grid-coordinate-10,the same four examples,no,wrong,1
+examples-social-media-all-10,the same four examples,no,unfinished,15
+examples-email-inbox-forward-nl-turk-10,the same four examples,yes,right,4
+examples-read-table-2-10,the same four examples,yes,right,3
+examples-social-media-some-10,the same four examples,no,unfinished,15
+examples-choose-date-medium-10,the same four examples,yes,right,4
+examples-journey-10,the same four examples,no,unfinished,40
+examples-inbox-10,the same four examples,no,wrong,13
+examples-search-engine-1,examples picked to fit,no,wrong,3
+examples-phone-book-1,examples picked to fit,yes,right,1
+examples-navigate-tree-1,examples picked to fit,yes,right,1
+examples-odd-or-even-1,examples picked to fit,yes,right,4
+examples-find-word-1,examples picked to fit,no,wrong,2
+examples-choose-date-medium-1,examples picked to fit,yes,right,4
+examples-form-sequence-3-1,examples picked to fit,yes,right,3
+examples-contract-1,examples picked to fit,no,wrong,3
+examples-click-checkboxes-soft-1,examples picked to fit,yes,right,5
+examples-click-tab-2-hard-1,examples picked to fit,no,unfinished,15
+examples-grid-coordinate-1,examples picked to fit,yes,right,1
+examples-read-table-2-1,examples picked to fit,yes,right,3
+examples-office-1,examples picked to fit,yes,right,5
+examples-count-shape-1,examples picked to fit,yes,right,1
+examples-errands-1,examples picked to fit,no,wrong,3
+examples-click-collapsible-2-1,examples picked to fit,no,unfinished,15
+examples-trip-1,examples picked to fit,no,wrong,9
+examples-inbox-1,examples picked to fit,no,wrong,4
+examples-research-1,examples picked to fit,no,unfinished,40
+examples-email-inbox-nl-turk-1,examples picked to fit,yes,right,1
+examples-files-1,examples picked to fit,no,unfinished,40
+examples-monday-1,examples picked to fit,no,unfinished,40
+examples-evening-1,examples picked to fit,no,unfinished,40
+examples-journey-1,examples picked to fit,no,unfinished,40
+examples-form-sequence-2-1,examples picked to fit,yes,right,3
+examples-click-scroll-list-1,examples picked to fit,no,wrong,7
+examples-use-autocomplete-1,examples picked to fit,yes,right,3
+examples-click-checkboxes-large-1,examples picked to fit,yes,right,10
+examples-multi-orderings-1,examples picked to fit,yes,right,4
+examples-order-food-1,examples picked to fit,no,unfinished,15
+examples-buy-ticket-1,examples picked to fit,yes,right,1
+examples-party-1,examples picked to fit,no,unfinished,40
+examples-school-1,examples picked to fit,no,wrong,8
+examples-email-inbox-forward-nl-turk-1,examples picked to fit,yes,right,7
+examples-social-media-some-1,examples picked to fit,no,unfinished,15
+examples-social-media-all-1,examples picked to fit,no,unfinished,15
+examples-journey-2,examples picked to fit,no,unfinished,40
+examples-read-table-2-2,examples picked to fit,yes,right,3
+examples-form-sequence-3-2,examples picked to fit,yes,right,3
+examples-click-checkboxes-large-2,examples picked to fit,yes,right,6
+examples-odd-or-even-2,examples picked to fit,yes,right,4
+examples-office-2,examples picked to fit,yes,right,7
+examples-inbox-2,examples picked to fit,no,wrong,33
+examples-order-food-2,examples picked to fit,no,gave up,5
+examples-count-shape-2,examples picked to fit,no,wrong,1
+examples-monday-2,examples picked to fit,no,wrong,8
+examples-search-engine-2,examples picked to fit,yes,right,3
+examples-find-word-2,examples picked to fit,no,wrong,2
+examples-grid-coordinate-2,examples picked to fit,no,wrong,1
+examples-navigate-tree-2,examples picked to fit,no,unfinished,15
+examples-click-tab-2-hard-2,examples picked to fit,yes,right,4
+examples-party-2,examples picked to fit,no,unfinished,40
+examples-errands-2,examples picked to fit,no,unfinished,40
+examples-click-collapsible-2-2,examples picked to fit,yes,right,4
+examples-use-autocomplete-2,examples picked to fit,yes,right,3
+examples-social-media-all-2,examples picked to fit,no,gave up,2
+examples-email-inbox-nl-turk-2,examples picked to fit,yes,right,2
+examples-choose-date-medium-2,examples picked to fit,yes,right,3
+examples-buy-ticket-2,examples picked to fit,yes,right,1
+examples-contract-2,examples picked to fit,no,wrong,8
+examples-phone-book-2,examples picked to fit,yes,right,2
+examples-multi-orderings-2,examples picked to fit,yes,right,4
+examples-social-media-some-2,examples picked to fit,no,unfinished,15
+examples-files-2,examples picked to fit,no,unfinished,40
+examples-email-inbox-forward-nl-turk-2,examples picked to fit,yes,right,4
+examples-trip-2,examples picked to fit,no,wrong,8
+examples-research-2,examples picked to fit,no,wrong,3
+examples-click-checkboxes-soft-2,examples picked to fit,no,wrong,3
+examples-school-2,examples picked to fit,no,unfinished,40
+examples-form-sequence-2-2,examples picked to fit,yes,right,3
+examples-click-scroll-list-2,examples picked to fit,no,unfinished,15
+examples-evening-2,examples picked to fit,no,gave up,34
+examples-email-inbox-forward-nl-turk-3,examples picked to fit,yes,right,4
+examples-find-word-3,examples picked to fit,no,wrong,2
+examples-office-3,examples picked to fit,no,wrong,7
+examples-choose-date-medium-3,examples picked to fit,yes,right,4
+examples-click-checkboxes-large-3,examples picked to fit,yes,right,6
+examples-click-checkboxes-soft-3,examples picked to fit,yes,right,4
+examples-search-engine-3,examples picked to fit,no,unfinished,15
+examples-buy-ticket-3,examples picked to fit,yes,right,1
+examples-navigate-tree-3,examples picked to fit,yes,right,1
+examples-party-3,examples picked to fit,no,wrong,3
+examples-order-food-3,examples picked to fit,no,unfinished,15
+examples-click-tab-2-hard-3,examples picked to fit,yes,right,1
+examples-read-table-2-3,examples picked to fit,yes,right,3
+examples-files-3,examples picked to fit,no,unfinished,40
+examples-grid-coordinate-3,examples picked to fit,yes,right,1
+examples-form-sequence-2-3,examples picked to fit,yes,right,3
+examples-trip-3,examples picked to fit,no,wrong,27
+examples-phone-book-3,examples picked to fit,yes,right,2
+examples-research-3,examples picked to fit,yes,right,9
+examples-contract-3,examples picked to fit,no,gave up,20
+examples-school-3,examples picked to fit,no,wrong,1
+examples-click-scroll-list-3,examples picked to fit,no,wrong,3
+examples-social-media-all-3,examples picked to fit,no,unfinished,15
+examples-monday-3,examples picked to fit,no,wrong,26
+examples-count-shape-3,examples picked to fit,yes,right,1
+examples-evening-3,examples picked to fit,no,unfinished,40
+examples-email-inbox-nl-turk-3,examples picked to fit,yes,right,3
+examples-form-sequence-3-3,examples picked to fit,yes,right,3
+examples-use-autocomplete-3,examples picked to fit,yes,right,3
+examples-multi-orderings-3,examples picked to fit,yes,right,4
+examples-odd-or-even-3,examples picked to fit,yes,right,4
+examples-click-collapsible-2-3,examples picked to fit,yes,right,4
+examples-inbox-3,examples picked to fit,no,wrong,5
+examples-errands-3,examples picked to fit,no,wrong,7
+examples-social-media-some-3,examples picked to fit,no,gave up,8
+examples-journey-3,examples picked to fit,no,unfinished,40
+examples-find-word-4,examples picked to fit,no,wrong,2
+examples-office-4,examples picked to fit,yes,right,10
+examples-form-sequence-2-4,examples picked to fit,yes,right,3
+examples-inbox-4,examples picked to fit,no,wrong,15
+examples-research-4,examples picked to fit,yes,right,9
+examples-order-food-4,examples picked to fit,no,unfinished,15
+examples-search-engine-4,examples picked to fit,no,wrong,3
+examples-click-checkboxes-large-4,examples picked to fit,yes,right,8
+examples-choose-date-medium-4,examples picked to fit,yes,right,3
+examples-click-tab-2-hard-4,examples picked to fit,yes,right,2
+examples-social-media-all-4,examples picked to fit,no,gave up,8
+examples-email-inbox-forward-nl-turk-4,examples picked to fit,yes,right,6
+examples-read-table-2-4,examples picked to fit,yes,right,3
+examples-party-4,examples picked to fit,no,unfinished,40
+examples-social-media-some-4,examples picked to fit,no,unfinished,15
+examples-evening-4,examples picked to fit,no,gave up,39
+examples-multi-orderings-4,examples picked to fit,yes,right,4
+examples-monday-4,examples picked to fit,no,unfinished,40
+examples-buy-ticket-4,examples picked to fit,yes,right,1
+examples-use-autocomplete-4,examples picked to fit,yes,right,2
+examples-form-sequence-3-4,examples picked to fit,yes,right,4
+examples-contract-4,examples picked to fit,no,gave up,6
+examples-grid-coordinate-4,examples picked to fit,no,unfinished,15
+examples-email-inbox-nl-turk-4,examples picked to fit,yes,right,4
+examples-navigate-tree-4,examples picked to fit,no,unfinished,15
+examples-count-shape-4,examples picked to fit,yes,right,1
+examples-click-collapsible-2-4,examples picked to fit,yes,right,4
+examples-click-checkboxes-soft-4,examples picked to fit,yes,right,2
+examples-click-scroll-list-4,examples picked to fit,yes,right,3
+examples-journey-4,examples picked to fit,no,unfinished,40
+examples-trip-4,examples picked to fit,no,wrong,8
+examples-phone-book-4,examples picked to fit,yes,right,1
+examples-errands-4,examples picked to fit,no,wrong,3
+examples-files-4,examples picked to fit,no,unfinished,40
+examples-odd-or-even-4,examples picked to fit,no,wrong,4
+examples-school-4,examples picked to fit,no,wrong,2
+examples-choose-date-medium-5,examples picked to fit,yes,right,4
+examples-party-5,examples picked to fit,no,unfinished,40
+examples-click-checkboxes-large-5,examples picked to fit,yes,right,9
+examples-read-table-2-5,examples picked to fit,yes,right,3
+examples-navigate-tree-5,examples picked to fit,yes,right,1
+examples-evening-5,examples picked to fit,no,unfinished,40
+examples-trip-5,examples picked to fit,no,wrong,9
+examples-social-media-all-5,examples picked to fit,no,unfinished,15
+examples-find-word-5,examples picked to fit,no,wrong,2
+examples-buy-ticket-5,examples picked to fit,no,wrong,1
+examples-odd-or-even-5,examples picked to fit,yes,right,4
+examples-grid-coordinate-5,examples picked to fit,no,unfinished,15
+examples-multi-orderings-5,examples picked to fit,yes,right,4
+examples-click-collapsible-2-5,examples picked to fit,yes,right,4
+examples-phone-book-5,examples picked to fit,yes,right,3
+examples-school-5,examples picked to fit,no,wrong,1
+examples-email-inbox-nl-turk-5,examples picked to fit,yes,right,4
+examples-search-engine-5,examples picked to fit,no,unfinished,15
+examples-email-inbox-forward-nl-turk-5,examples picked to fit,yes,right,5
+examples-use-autocomplete-5,examples picked to fit,yes,right,3
+examples-journey-5,examples picked to fit,no,unfinished,40
+examples-research-5,examples picked to fit,yes,right,9
+examples-files-5,examples picked to fit,no,unfinished,40
+examples-inbox-5,examples picked to fit,no,wrong,4
+examples-count-shape-5,examples picked to fit,yes,right,1
+examples-form-sequence-3-5,examples picked to fit,yes,right,3
+examples-order-food-5,examples picked to fit,no,gave up,9
+examples-office-5,examples picked to fit,no,wrong,7
+examples-click-tab-2-hard-5,examples picked to fit,yes,right,2
+examples-form-sequence-2-5,examples picked to fit,yes,right,3
+examples-click-scroll-list-5,examples picked to fit,no,wrong,3
+examples-contract-5,examples picked to fit,no,gave up,6
+examples-errands-5,examples picked to fit,no,wrong,6
+examples-monday-5,examples picked to fit,no,wrong,4
+examples-click-checkboxes-soft-5,examples picked to fit,yes,right,2
+examples-social-media-some-5,examples picked to fit,no,gave up,13
+examples-order-food-6,examples picked to fit,no,gave up,13
+examples-click-tab-2-hard-6,examples picked to fit,yes,right,4
+examples-read-table-2-6,examples picked to fit,yes,right,3
+examples-files-6,examples picked to fit,no,unfinished,40
+examples-evening-6,examples picked to fit,no,unfinished,40
+examples-school-6,examples picked to fit,no,wrong,1
+examples-buy-ticket-6,examples picked to fit,yes,right,1
+examples-email-inbox-forward-nl-turk-6,examples picked to fit,yes,right,4
+examples-phone-book-6,examples picked to fit,yes,right,3
+examples-contract-6,examples picked to fit,no,wrong,3
+examples-count-shape-6,examples picked to fit,yes,right,1
+examples-click-scroll-list-6,examples picked to fit,yes,right,2
+examples-navigate-tree-6,examples picked to fit,yes,right,1
+examples-use-autocomplete-6,examples picked to fit,yes,right,2
+examples-trip-6,examples picked to fit,no,wrong,8
+examples-find-word-6,examples picked to fit,yes,right,2
+examples-form-sequence-2-6,examples picked to fit,yes,right,3
+examples-research-6,examples picked to fit,no,wrong,3
+examples-form-sequence-3-6,examples picked to fit,yes,right,3
+examples-email-inbox-nl-turk-6,examples picked to fit,yes,right,1
+examples-click-checkboxes-large-6,examples picked to fit,yes,right,7
+examples-click-checkboxes-soft-6,examples picked to fit,no,wrong,10
+examples-monday-6,examples picked to fit,no,unfinished,40
+examples-social-media-some-6,examples picked to fit,no,unfinished,15
+examples-multi-orderings-6,examples picked to fit,yes,right,4
+examples-inbox-6,examples picked to fit,no,unfinished,40
+examples-journey-6,examples picked to fit,no,gave up,13
+examples-grid-coordinate-6,examples picked to fit,no,wrong,1
+examples-office-6,examples picked to fit,no,wrong,6
+examples-search-engine-6,examples picked to fit,yes,right,3
+examples-errands-6,examples picked to fit,no,wrong,8
+examples-odd-or-even-6,examples picked to fit,no,wrong,3
+examples-choose-date-medium-6,examples picked to fit,yes,right,4
+examples-party-6,examples picked to fit,no,unfinished,40
+examples-social-media-all-6,examples picked to fit,no,unfinished,15
+examples-click-collapsible-2-6,examples picked to fit,yes,right,4
+examples-contract-7,examples picked to fit,no,wrong,8
+examples-inbox-7,examples picked to fit,no,wrong,7
+examples-grid-coordinate-7,examples picked to fit,no,wrong,1
+examples-office-7,examples picked to fit,yes,right,14
+examples-buy-ticket-7,examples picked to fit,yes,right,1
+examples-count-shape-7,examples picked to fit,yes,right,1
+examples-odd-or-even-7,examples picked to fit,no,wrong,3
+examples-use-autocomplete-7,examples picked to fit,yes,right,2
+examples-multi-orderings-7,examples picked to fit,yes,right,4
+examples-email-inbox-nl-turk-7,examples picked to fit,yes,right,1
+examples-navigate-tree-7,examples picked to fit,no,unfinished,15
+examples-click-checkboxes-soft-7,examples picked to fit,no,wrong,6
+examples-school-7,examples picked to fit,no,wrong,1
+examples-click-tab-2-hard-7,examples picked to fit,yes,right,2
+examples-phone-book-7,examples picked to fit,yes,right,1
+examples-click-collapsible-2-7,examples picked to fit,yes,right,2
+examples-trip-7,examples picked to fit,yes,right,15
+examples-errands-7,examples picked to fit,yes,right,11
+examples-social-media-all-7,examples picked to fit,no,unfinished,15
+examples-journey-7,examples picked to fit,no,gave up,22
+examples-read-table-2-7,examples picked to fit,yes,right,3
+examples-email-inbox-forward-nl-turk-7,examples picked to fit,no,wrong,4
+examples-find-word-7,examples picked to fit,no,wrong,2
+examples-evening-7,examples picked to fit,no,unfinished,40
+examples-click-checkboxes-large-7,examples picked to fit,yes,right,6
+examples-search-engine-7,examples picked to fit,no,wrong,3
+examples-order-food-7,examples picked to fit,no,unfinished,15
+examples-form-sequence-2-7,examples picked to fit,yes,right,3
+examples-form-sequence-3-7,examples picked to fit,yes,right,4
+examples-party-7,examples picked to fit,no,unfinished,40
+examples-social-media-some-7,examples picked to fit,no,unfinished,15
+examples-click-scroll-list-7,examples picked to fit,yes,right,3
+examples-files-7,examples picked to fit,no,wrong,6
+examples-research-7,examples picked to fit,yes,right,9
+examples-choose-date-medium-7,examples picked to fit,yes,right,4
+examples-monday-7,examples picked to fit,no,wrong,26
+examples-click-tab-2-hard-8,examples picked to fit,no,wrong,1
+examples-email-inbox-forward-nl-turk-8,examples picked to fit,no,wrong,4
+examples-monday-8,examples picked to fit,no,gave up,7
+examples-trip-8,examples picked to fit,no,wrong,12
+examples-social-media-all-8,examples picked to fit,no,unfinished,15
+examples-evening-8,examples picked to fit,no,unfinished,40
+examples-use-autocomplete-8,examples picked to fit,yes,right,3
+examples-read-table-2-8,examples picked to fit,yes,right,3
+examples-click-checkboxes-large-8,examples picked to fit,yes,right,9
+examples-click-scroll-list-8,examples picked to fit,yes,right,2
+examples-search-engine-8,examples picked to fit,no,wrong,3
+examples-click-checkboxes-soft-8,examples picked to fit,no,wrong,7
+examples-grid-coordinate-8,examples picked to fit,no,wrong,1
+examples-multi-orderings-8,examples picked to fit,yes,right,4
+examples-navigate-tree-8,examples picked to fit,no,unfinished,15
+examples-form-sequence-2-8,examples picked to fit,yes,right,3
+examples-inbox-8,examples picked to fit,no,wrong,4
+examples-errands-8,examples picked to fit,no,wrong,3
+examples-count-shape-8,examples picked to fit,no,wrong,1
+examples-contract-8,examples picked to fit,no,unfinished,40
+examples-form-sequence-3-8,examples picked to fit,yes,right,4
+examples-phone-book-8,examples picked to fit,yes,right,1
+examples-party-8,examples picked to fit,no,unfinished,40
+examples-journey-8,examples picked to fit,no,unfinished,40
+examples-email-inbox-nl-turk-8,examples picked to fit,yes,right,1
+examples-order-food-8,examples picked to fit,no,gave up,13
+examples-social-media-some-8,examples picked to fit,no,gave up,7
+examples-office-8,examples picked to fit,yes,right,15
+examples-odd-or-even-8,examples picked to fit,no,unfinished,15
+examples-school-8,examples picked to fit,no,unfinished,40
+examples-research-8,examples picked to fit,yes,right,9
+examples-choose-date-medium-8,examples picked to fit,yes,right,3
+examples-files-8,examples picked to fit,no,wrong,2
+examples-buy-ticket-8,examples picked to fit,yes,right,1
+examples-click-collapsible-2-8,examples picked to fit,no,unfinished,15
+examples-find-word-8,examples picked to fit,no,wrong,2
+examples-inbox-9,examples picked to fit,no,wrong,6
+examples-phone-book-9,examples picked to fit,yes,right,4
+examples-email-inbox-nl-turk-9,examples picked to fit,no,wrong,4
+examples-social-media-all-9,examples picked to fit,no,unfinished,15
+examples-form-sequence-3-9,examples picked to fit,yes,right,3
+examples-count-shape-9,examples picked to fit,yes,right,1
+examples-search-engine-9,examples picked to fit,yes,right,3
+examples-journey-9,examples picked to fit,no,gave up,6
+examples-trip-9,examples picked to fit,no,wrong,8
+examples-buy-ticket-9,examples picked to fit,yes,right,1
+examples-grid-coordinate-9,examples picked to fit,no,unfinished,15
+examples-read-table-2-9,examples picked to fit,yes,right,3
+examples-choose-date-medium-9,examples picked to fit,yes,right,3
+examples-multi-orderings-9,examples picked to fit,yes,right,4
+examples-contract-9,examples picked to fit,no,wrong,8
+examples-find-word-9,examples picked to fit,yes,right,2
+examples-office-9,examples picked to fit,no,wrong,7
+examples-files-9,examples picked to fit,no,unfinished,40
+examples-click-tab-2-hard-9,examples picked to fit,yes,right,2
+examples-click-checkboxes-large-9,examples picked to fit,yes,right,10
+examples-party-9,examples picked to fit,no,wrong,2
+examples-order-food-9,examples picked to fit,no,gave up,5
+examples-click-collapsible-2-9,examples picked to fit,yes,right,4
+examples-navigate-tree-9,examples picked to fit,yes,right,1
+examples-school-9,examples picked to fit,no,wrong,1
+examples-monday-9,examples picked to fit,no,wrong,28
+examples-click-checkboxes-soft-9,examples picked to fit,no,wrong,7
+examples-form-sequence-2-9,examples picked to fit,yes,right,3
+examples-errands-9,examples picked to fit,no,wrong,6
+examples-odd-or-even-9,examples picked to fit,yes,right,4
+examples-click-scroll-list-9,examples picked to fit,yes,right,3
+examples-evening-9,examples picked to fit,no,gave up,11
+examples-social-media-some-9,examples picked to fit,no,unfinished,15
+examples-research-9,examples picked to fit,yes,right,9
+examples-email-inbox-forward-nl-turk-9,examples picked to fit,yes,right,4
+examples-use-autocomplete-9,examples picked to fit,yes,right,2
+examples-odd-or-even-10,examples picked to fit,yes,right,5
+examples-navigate-tree-10,examples picked to fit,yes,right,1
+examples-party-10,examples picked to fit,no,unfinished,40
+examples-office-10,examples picked to fit,no,wrong,6
+examples-multi-orderings-10,examples picked to fit,yes,right,4
+examples-research-10,examples picked to fit,no,wrong,3
+examples-click-collapsible-2-10,examples picked to fit,yes,right,2
+examples-school-10,examples picked to fit,no,wrong,1
+examples-contract-10,examples picked to fit,no,wrong,4
+examples-use-autocomplete-10,examples picked to fit,yes,right,2
+examples-form-sequence-3-10,examples picked to fit,yes,right,3
+examples-trip-10,examples picked to fit,no,wrong,12
+examples-search-engine-10,examples picked to fit,no,wrong,3
+examples-click-checkboxes-soft-10,examples picked to fit,no,wrong,4
+examples-phone-book-10,examples picked to fit,yes,right,2
+examples-errands-10,examples picked to fit,no,wrong,3
+examples-evening-10,examples picked to fit,no,unfinished,40
+examples-find-word-10,examples picked to fit,no,wrong,2
+examples-files-10,examples picked to fit,no,unfinished,40
+examples-count-shape-10,examples picked to fit,yes,right,1
+examples-monday-10,examples picked to fit,no,wrong,4
+examples-click-tab-2-hard-10,examples picked to fit,yes,right,2
+examples-click-checkboxes-large-10,examples picked to fit,yes,right,6
+examples-order-food-10,examples picked to fit,no,gave up,5
+examples-click-scroll-list-10,examples picked to fit,no,wrong,14
+examples-form-sequence-2-10,examples picked to fit,yes,right,3
+examples-email-inbox-nl-turk-10,examples picked to fit,yes,right,3
+examples-buy-ticket-10,examples picked to fit,yes,right,1
+examples-grid-coordinate-10,examples picked to fit,no,wrong,1
+examples-social-media-all-10,examples picked to fit,no,unfinished,15
+examples-email-inbox-forward-nl-turk-10,examples picked to fit,yes,right,4
+examples-read-table-2-10,examples picked to fit,yes,right,3
+examples-social-media-some-10,examples picked to fit,no,unfinished,15
+examples-choose-date-medium-10,examples picked to fit,yes,right,4
+examples-journey-10,examples picked to fit,no,gave up,18
+examples-inbox-10,examples picked to fit,no,wrong,4
+examples-search-engine-1,other text of the same length,no,wrong,3
+examples-phone-book-1,other text of the same length,yes,right,1
+examples-navigate-tree-1,other text of the same length,yes,right,1
+examples-odd-or-even-1,other text of the same length,no,wrong,4
+examples-find-word-1,other text of the same length,no,wrong,2
+examples-choose-date-medium-1,other text of the same length,yes,right,5
+examples-form-sequence-3-1,other text of the same length,yes,right,3
+examples-contract-1,other text of the same length,no,wrong,3
+examples-click-checkboxes-soft-1,other text of the same length,no,wrong,6
+examples-click-tab-2-hard-1,other text of the same length,no,gave up,14
+examples-grid-coordinate-1,other text of the same length,no,wrong,1
+examples-read-table-2-1,other text of the same length,yes,right,3
+examples-office-1,other text of the same length,yes,right,5
+examples-count-shape-1,other text of the same length,yes,right,1
+examples-errands-1,other text of the same length,no,wrong,3
+examples-click-collapsible-2-1,other text of the same length,no,wrong,14
+examples-trip-1,other text of the same length,no,wrong,16
+examples-inbox-1,other text of the same length,no,wrong,3
+examples-research-1,other text of the same length,no,wrong,6
+examples-email-inbox-nl-turk-1,other text of the same length,yes,right,1
+examples-files-1,other text of the same length,no,wrong,8
+examples-monday-1,other text of the same length,no,wrong,2
+examples-evening-1,other text of the same length,no,gave up,16
+examples-journey-1,other text of the same length,no,unfinished,40
+examples-form-sequence-2-1,other text of the same length,yes,right,3
+examples-click-scroll-list-1,other text of the same length,no,unfinished,15
+examples-use-autocomplete-1,other text of the same length,yes,right,3
+examples-click-checkboxes-large-1,other text of the same length,yes,right,10
+examples-multi-orderings-1,other text of the same length,yes,right,4
+examples-order-food-1,other text of the same length,no,unfinished,15
+examples-buy-ticket-1,other text of the same length,yes,right,1
+examples-party-1,other text of the same length,no,wrong,11
+examples-school-1,other text of the same length,no,wrong,1
+examples-email-inbox-forward-nl-turk-1,other text of the same length,yes,right,8
+examples-social-media-some-1,other text of the same length,no,unfinished,15
+examples-social-media-all-1,other text of the same length,no,gave up,11
+examples-journey-2,other text of the same length,no,unfinished,40
+examples-read-table-2-2,other text of the same length,yes,right,3
+examples-form-sequence-3-2,other text of the same length,yes,right,3
+examples-click-checkboxes-large-2,other text of the same length,yes,right,6
+examples-odd-or-even-2,other text of the same length,yes,right,4
+examples-office-2,other text of the same length,no,wrong,5
+examples-inbox-2,other text of the same length,no,wrong,11
+examples-order-food-2,other text of the same length,no,unfinished,15
+examples-count-shape-2,other text of the same length,no,wrong,1
+examples-monday-2,other text of the same length,no,wrong,8
+examples-search-engine-2,other text of the same length,yes,right,3
+examples-find-word-2,other text of the same length,no,wrong,2
+examples-grid-coordinate-2,other text of the same length,no,wrong,1
+examples-navigate-tree-2,other text of the same length,yes,right,2
+examples-click-tab-2-hard-2,other text of the same length,yes,right,3
+examples-party-2,other text of the same length,no,wrong,2
+examples-errands-2,other text of the same length,no,wrong,6
+examples-click-collapsible-2-2,other text of the same length,yes,right,4
+examples-use-autocomplete-2,other text of the same length,yes,right,3
+examples-social-media-all-2,other text of the same length,no,unfinished,15
+examples-email-inbox-nl-turk-2,other text of the same length,yes,right,4
+examples-choose-date-medium-2,other text of the same length,yes,right,3
+examples-buy-ticket-2,other text of the same length,yes,right,1
+examples-contract-2,other text of the same length,no,wrong,10
+examples-phone-book-2,other text of the same length,yes,right,2
+examples-multi-orderings-2,other text of the same length,yes,right,4
+examples-social-media-some-2,other text of the same length,no,unfinished,15
+examples-files-2,other text of the same length,no,unfinished,40
+examples-email-inbox-forward-nl-turk-2,other text of the same length,yes,right,5
+examples-trip-2,other text of the same length,no,wrong,8
+examples-research-2,other text of the same length,no,wrong,3
+examples-click-checkboxes-soft-2,other text of the same length,no,wrong,7
+examples-school-2,other text of the same length,no,unfinished,40
+examples-form-sequence-2-2,other text of the same length,yes,right,3
+examples-click-scroll-list-2,other text of the same length,yes,right,2
+examples-evening-2,other text of the same length,no,unfinished,40
+examples-email-inbox-forward-nl-turk-3,other text of the same length,yes,right,5
+examples-find-word-3,other text of the same length,no,wrong,2
+examples-office-3,other text of the same length,no,wrong,8
+examples-choose-date-medium-3,other text of the same length,yes,right,4
+examples-click-checkboxes-large-3,other text of the same length,yes,right,6
+examples-click-checkboxes-soft-3,other text of the same length,no,wrong,6
+examples-search-engine-3,other text of the same length,no,wrong,3
+examples-buy-ticket-3,other text of the same length,yes,right,1
+examples-navigate-tree-3,other text of the same length,yes,right,1
+examples-party-3,other text of the same length,no,unfinished,40
+examples-order-food-3,other text of the same length,no,unfinished,15
+examples-click-tab-2-hard-3,other text of the same length,yes,right,4
+examples-read-table-2-3,other text of the same length,no,wrong,2
+examples-files-3,other text of the same length,no,unfinished,40
+examples-grid-coordinate-3,other text of the same length,no,wrong,1
+examples-form-sequence-2-3,other text of the same length,yes,right,3
+examples-trip-3,other text of the same length,no,wrong,14
+examples-phone-book-3,other text of the same length,no,unfinished,15
+examples-research-3,other text of the same length,yes,right,9
+examples-contract-3,other text of the same length,no,gave up,4
+examples-school-3,other text of the same length,no,wrong,1
+examples-click-scroll-list-3,other text of the same length,no,wrong,12
+examples-social-media-all-3,other text of the same length,no,unfinished,15
+examples-monday-3,other text of the same length,no,wrong,34
+examples-count-shape-3,other text of the same length,yes,right,1
+examples-evening-3,other text of the same length,no,unfinished,40
+examples-email-inbox-nl-turk-3,other text of the same length,yes,right,4
+examples-form-sequence-3-3,other text of the same length,yes,right,3
+examples-use-autocomplete-3,other text of the same length,yes,right,3
+examples-multi-orderings-3,other text of the same length,yes,right,4
+examples-odd-or-even-3,other text of the same length,no,wrong,2
+examples-click-collapsible-2-3,other text of the same length,no,wrong,2
+examples-inbox-3,other text of the same length,no,wrong,3
+examples-errands-3,other text of the same length,no,wrong,9
+examples-social-media-some-3,other text of the same length,no,unfinished,15
+examples-journey-3,other text of the same length,no,unfinished,40
+examples-find-word-4,other text of the same length,no,wrong,2
+examples-office-4,other text of the same length,no,unfinished,40
+examples-form-sequence-2-4,other text of the same length,no,wrong,4
+examples-inbox-4,other text of the same length,no,wrong,3
+examples-research-4,other text of the same length,no,wrong,6
+examples-order-food-4,other text of the same length,no,unfinished,15
+examples-search-engine-4,other text of the same length,no,wrong,3
+examples-click-checkboxes-large-4,other text of the same length,yes,right,8
+examples-choose-date-medium-4,other text of the same length,yes,right,3
+examples-click-tab-2-hard-4,other text of the same length,yes,right,2
+examples-social-media-all-4,other text of the same length,no,unfinished,15
+examples-email-inbox-forward-nl-turk-4,other text of the same length,no,wrong,5
+examples-read-table-2-4,other text of the same length,yes,right,3
+examples-party-4,other text of the same length,no,unfinished,40
+examples-social-media-some-4,other text of the same length,no,unfinished,15
+examples-evening-4,other text of the same length,no,unfinished,40
+examples-multi-orderings-4,other text of the same length,yes,right,4
+examples-monday-4,other text of the same length,no,wrong,2
+examples-buy-ticket-4,other text of the same length,yes,right,1
+examples-use-autocomplete-4,other text of the same length,yes,right,2
+examples-form-sequence-3-4,other text of the same length,yes,right,4
+examples-contract-4,other text of the same length,no,gave up,15
+examples-grid-coordinate-4,other text of the same length,no,unfinished,15
+examples-email-inbox-nl-turk-4,other text of the same length,yes,right,4
+examples-navigate-tree-4,other text of the same length,yes,right,2
+examples-count-shape-4,other text of the same length,no,wrong,1
+examples-click-collapsible-2-4,other text of the same length,yes,right,4
+examples-click-checkboxes-soft-4,other text of the same length,yes,right,2
+examples-click-scroll-list-4,other text of the same length,no,wrong,10
+examples-journey-4,other text of the same length,no,unfinished,40
+examples-trip-4,other text of the same length,no,wrong,8
+examples-phone-book-4,other text of the same length,yes,right,1
+examples-errands-4,other text of the same length,no,wrong,3
+examples-files-4,other text of the same length,no,wrong,3
+examples-odd-or-even-4,other text of the same length,no,wrong,4
+examples-school-4,other text of the same length,no,wrong,1
+examples-choose-date-medium-5,other text of the same length,yes,right,4
+examples-party-5,other text of the same length,no,wrong,16
+examples-click-checkboxes-large-5,other text of the same length,yes,right,9
+examples-read-table-2-5,other text of the same length,no,wrong,2
+examples-navigate-tree-5,other text of the same length,yes,right,1
+examples-evening-5,other text of the same length,no,unfinished,40
+examples-trip-5,other text of the same length,no,wrong,9
+examples-social-media-all-5,other text of the same length,no,unfinished,15
+examples-find-word-5,other text of the same length,no,wrong,2
+examples-buy-ticket-5,other text of the same length,yes,right,1
+examples-odd-or-even-5,other text of the same length,no,wrong,3
+examples-grid-coordinate-5,other text of the same length,no,unfinished,15
+examples-multi-orderings-5,other text of the same length,yes,right,4
+examples-click-collapsible-2-5,other text of the same length,yes,right,4
+examples-phone-book-5,other text of the same length,yes,right,3
+examples-school-5,other text of the same length,no,wrong,1
+examples-email-inbox-nl-turk-5,other text of the same length,yes,right,4
+examples-search-engine-5,other text of the same length,no,wrong,3
+examples-email-inbox-forward-nl-turk-5,other text of the same length,yes,right,6
+examples-use-autocomplete-5,other text of the same length,yes,right,3
+examples-journey-5,other text of the same length,no,unfinished,40
+examples-research-5,other text of the same length,yes,right,9
+examples-files-5,other text of the same length,no,wrong,10
+examples-inbox-5,other text of the same length,no,wrong,7
+examples-count-shape-5,other text of the same length,no,wrong,1
+examples-form-sequence-3-5,other text of the same length,yes,right,3
+examples-order-food-5,other text of the same length,no,unfinished,15
+examples-office-5,other text of the same length,no,unfinished,40
+examples-click-tab-2-hard-5,other text of the same length,yes,right,2
+examples-form-sequence-2-5,other text of the same length,yes,right,3
+examples-click-scroll-list-5,other text of the same length,no,unfinished,15
+examples-contract-5,other text of the same length,no,gave up,9
+examples-errands-5,other text of the same length,no,wrong,3
+examples-monday-5,other text of the same length,no,wrong,11
+examples-click-checkboxes-soft-5,other text of the same length,yes,right,2
+examples-social-media-some-5,other text of the same length,no,unfinished,15
+examples-order-food-6,other text of the same length,no,unfinished,15
+examples-click-tab-2-hard-6,other text of the same length,yes,right,4
+examples-read-table-2-6,other text of the same length,yes,right,3
+examples-files-6,other text of the same length,no,wrong,9
+examples-evening-6,other text of the same length,no,unfinished,40
+examples-school-6,other text of the same length,no,wrong,1
+examples-buy-ticket-6,other text of the same length,yes,right,1
+examples-email-inbox-forward-nl-turk-6,other text of the same length,yes,right,5
+examples-phone-book-6,other text of the same length,yes,right,3
+examples-contract-6,other text of the same length,no,wrong,3
+examples-count-shape-6,other text of the same length,no,wrong,1
+examples-click-scroll-list-6,other text of the same length,no,unfinished,15
+examples-navigate-tree-6,other text of the same length,yes,right,1
+examples-use-autocomplete-6,other text of the same length,yes,right,2
+examples-trip-6,other text of the same length,no,wrong,9
+examples-find-word-6,other text of the same length,yes,right,2
+examples-form-sequence-2-6,other text of the same length,no,wrong,3
+examples-research-6,other text of the same length,no,wrong,3
+examples-form-sequence-3-6,other text of the same length,yes,right,3
+examples-email-inbox-nl-turk-6,other text of the same length,yes,right,2
+examples-click-checkboxes-large-6,other text of the same length,yes,right,7
+examples-click-checkboxes-soft-6,other text of the same length,yes,right,2
+examples-monday-6,other text of the same length,no,wrong,29
+examples-social-media-some-6,other text of the same length,no,unfinished,15
+examples-multi-orderings-6,other text of the same length,yes,right,4
+examples-inbox-6,other text of the same length,no,wrong,19
+examples-journey-6,other text of the same length,no,unfinished,40
+examples-grid-coordinate-6,other text of the same length,no,wrong,6
+examples-office-6,other text of the same length,no,unfinished,40
+examples-search-engine-6,other text of the same length,yes,right,3
+examples-errands-6,other text of the same length,yes,right,18
+examples-odd-or-even-6,other text of the same length,no,wrong,6
+examples-choose-date-medium-6,other text of the same length,yes,right,5
+examples-party-6,other text of the same length,no,unfinished,40
+examples-social-media-all-6,other text of the same length,no,unfinished,15
+examples-click-collapsible-2-6,other text of the same length,yes,right,4
+examples-contract-7,other text of the same length,no,wrong,8
+examples-inbox-7,other text of the same length,no,wrong,4
+examples-grid-coordinate-7,other text of the same length,yes,right,1
+examples-office-7,other text of the same length,yes,right,13
+examples-buy-ticket-7,other text of the same length,yes,right,1
+examples-count-shape-7,other text of the same length,yes,right,1
+examples-odd-or-even-7,other text of the same length,yes,right,4
+examples-use-autocomplete-7,other text of the same length,yes,right,2
+examples-multi-orderings-7,other text of the same length,yes,right,4
+examples-email-inbox-nl-turk-7,other text of the same length,yes,right,1
+examples-navigate-tree-7,other text of the same length,yes,right,2
+examples-click-checkboxes-soft-7,other text of the same length,yes,right,3
+examples-school-7,other text of the same length,no,wrong,1
+examples-click-tab-2-hard-7,other text of the same length,yes,right,2
+examples-phone-book-7,other text of the same length,yes,right,1
+examples-click-collapsible-2-7,other text of the same length,yes,right,2
+examples-trip-7,other text of the same length,no,wrong,11
+examples-errands-7,other text of the same length,no,wrong,5
+examples-social-media-all-7,other text of the same length,no,unfinished,15
+examples-journey-7,other text of the same length,no,unfinished,40
+examples-read-table-2-7,other text of the same length,yes,right,3
+examples-email-inbox-forward-nl-turk-7,other text of the same length,no,wrong,5
+examples-find-word-7,other text of the same length,no,wrong,2
+examples-evening-7,other text of the same length,no,unfinished,40
+examples-click-checkboxes-large-7,other text of the same length,yes,right,6
+examples-search-engine-7,other text of the same length,no,wrong,5
+examples-order-food-7,other text of the same length,no,unfinished,15
+examples-form-sequence-2-7,other text of the same length,no,wrong,3
+examples-form-sequence-3-7,other text of the same length,yes,right,4
+examples-party-7,other text of the same length,no,unfinished,40
+examples-social-media-some-7,other text of the same length,no,unfinished,15
+examples-click-scroll-list-7,other text of the same length,no,unfinished,15
+examples-files-7,other text of the same length,no,wrong,14
+examples-research-7,other text of the same length,no,wrong,7
+examples-choose-date-medium-7,other text of the same length,yes,right,5
+examples-monday-7,other text of the same length,no,wrong,2
+examples-click-tab-2-hard-8,other text of the same length,no,wrong,1
+examples-email-inbox-forward-nl-turk-8,other text of the same length,no,wrong,5
+examples-monday-8,other text of the same length,no,wrong,9
+examples-trip-8,other text of the same length,no,wrong,9
+examples-social-media-all-8,other text of the same length,no,unfinished,15
+examples-evening-8,other text of the same length,no,unfinished,40
+examples-use-autocomplete-8,other text of the same length,yes,right,3
+examples-read-table-2-8,other text of the same length,yes,right,3
+examples-click-checkboxes-large-8,other text of the same length,yes,right,9
+examples-click-scroll-list-8,other text of the same length,no,unfinished,15
+examples-search-engine-8,other text of the same length,no,wrong,3
+examples-click-checkboxes-soft-8,other text of the same length,no,wrong,7
+examples-grid-coordinate-8,other text of the same length,no,wrong,1
+examples-multi-orderings-8,other text of the same length,yes,right,4
+examples-navigate-tree-8,other text of the same length,no,wrong,3
+examples-form-sequence-2-8,other text of the same length,yes,right,3
+examples-inbox-8,other text of the same length,no,wrong,5
+examples-errands-8,other text of the same length,no,wrong,7
+examples-count-shape-8,other text of the same length,no,wrong,1
+examples-contract-8,other text of the same length,no,wrong,9
+examples-form-sequence-3-8,other text of the same length,yes,right,4
+examples-phone-book-8,other text of the same length,yes,right,1
+examples-party-8,other text of the same length,no,wrong,1
+examples-journey-8,other text of the same length,no,unfinished,40
+examples-email-inbox-nl-turk-8,other text of the same length,yes,right,4
+examples-order-food-8,other text of the same length,no,unfinished,15
+examples-social-media-some-8,other text of the same length,no,unfinished,15
+examples-office-8,other text of the same length,yes,right,13
+examples-odd-or-even-8,other text of the same length,no,wrong,5
+examples-school-8,other text of the same length,no,wrong,12
+examples-research-8,other text of the same length,yes,right,9
+examples-choose-date-medium-8,other text of the same length,yes,right,4
+examples-files-8,other text of the same length,no,wrong,8
+examples-buy-ticket-8,other text of the same length,yes,right,1
+examples-click-collapsible-2-8,other text of the same length,yes,right,4
+examples-find-word-8,other text of the same length,no,wrong,3
+examples-inbox-9,other text of the same length,no,wrong,6
+examples-phone-book-9,other text of the same length,yes,right,4
+examples-email-inbox-nl-turk-9,other text of the same length,yes,right,5
+examples-social-media-all-9,other text of the same length,no,unfinished,15
+examples-form-sequence-3-9,other text of the same length,yes,right,3
+examples-count-shape-9,other text of the same length,no,wrong,1
+examples-search-engine-9,other text of the same length,yes,right,3
+examples-journey-9,other text of the same length,no,unfinished,40
+examples-trip-9,other text of the same length,no,wrong,8
+examples-buy-ticket-9,other text of the same length,yes,right,1
+examples-grid-coordinate-9,other text of the same length,no,unfinished,15
+examples-read-table-2-9,other text of the same length,yes,right,3
+examples-choose-date-medium-9,other text of the same length,yes,right,3
+examples-multi-orderings-9,other text of the same length,yes,right,4
+examples-contract-9,other text of the same length,no,wrong,8
+examples-find-word-9,other text of the same length,yes,right,2
+examples-office-9,other text of the same length,no,wrong,8
+examples-files-9,other text of the same length,no,wrong,12
+examples-click-tab-2-hard-9,other text of the same length,yes,right,2
+examples-click-checkboxes-large-9,other text of the same length,yes,right,10
+examples-party-9,other text of the same length,no,wrong,1
+examples-order-food-9,other text of the same length,no,unfinished,15
+examples-click-collapsible-2-9,other text of the same length,yes,right,4
+examples-navigate-tree-9,other text of the same length,yes,right,1
+examples-school-9,other text of the same length,no,wrong,1
+examples-monday-9,other text of the same length,no,unfinished,40
+examples-click-checkboxes-soft-9,other text of the same length,yes,right,6
+examples-form-sequence-2-9,other text of the same length,yes,right,3
+examples-errands-9,other text of the same length,no,wrong,13
+examples-odd-or-even-9,other text of the same length,no,wrong,6
+examples-click-scroll-list-9,other text of the same length,yes,right,2
+examples-evening-9,other text of the same length,no,unfinished,40
+examples-social-media-some-9,other text of the same length,no,unfinished,15
+examples-research-9,other text of the same length,yes,right,11
+examples-email-inbox-forward-nl-turk-9,other text of the same length,yes,right,5
+examples-use-autocomplete-9,other text of the same length,yes,right,2
+examples-odd-or-even-10,other text of the same length,yes,right,5
+examples-navigate-tree-10,other text of the same length,yes,right,1
+examples-party-10,other text of the same length,no,unfinished,40
+examples-office-10,other text of the same length,no,wrong,6
+examples-multi-orderings-10,other text of the same length,yes,right,5
+examples-research-10,other text of the same length,no,wrong,3
+examples-click-collapsible-2-10,other text of the same length,yes,right,2
+examples-school-10,other text of the same length,no,wrong,1
+examples-contract-10,other text of the same length,no,wrong,3
+examples-use-autocomplete-10,other text of the same length,yes,right,2
+examples-form-sequence-3-10,other text of the same length,yes,right,3
+examples-trip-10,other text of the same length,no,wrong,12
+examples-search-engine-10,other text of the same length,no,wrong,6
+examples-click-checkboxes-soft-10,other text of the same length,no,wrong,5
+examples-phone-book-10,other text of the same length,yes,right,2
+examples-errands-10,other text of the same length,no,wrong,3
+examples-evening-10,other text of the same length,no,unfinished,40
+examples-find-word-10,other text of the same length,no,wrong,2
+examples-files-10,other text of the same length,no,unfinished,40
+examples-count-shape-10,other text of the same length,no,wrong,1
+examples-monday-10,other text of the same length,no,wrong,8
+examples-click-tab-2-hard-10,other text of the same length,yes,right,2
+examples-click-checkboxes-large-10,other text of the same length,yes,right,6
+examples-order-food-10,other text of the same length,no,unfinished,15
+examples-click-scroll-list-10,other text of the same length,no,unfinished,15
+examples-form-sequence-2-10,other text of the same length,yes,right,3
+examples-email-inbox-nl-turk-10,other text of the same length,yes,right,4
+examples-buy-ticket-10,other text of the same length,yes,right,1
+examples-grid-coordinate-10,other text of the same length,no,wrong,1
+examples-social-media-all-10,other text of the same length,no,unfinished,15
+examples-email-inbox-forward-nl-turk-10,other text of the same length,yes,right,5
+examples-read-table-2-10,other text of the same length,no,wrong,2
+examples-social-media-some-10,other text of the same length,no,unfinished,15
+examples-choose-date-medium-10,other text of the same length,yes,right,4
+examples-journey-10,other text of the same length,no,unfinished,40
+examples-inbox-10,other text of the same length,no,wrong,5

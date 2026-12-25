@@ -1,0 +1,2801 @@
+id,version,right,outcome
+a1-01,one answer,no,wrong
+a1-01,five votes of one model,yes,right
+a1-01,five more varied votes,yes,right
+a1-01,three companies,yes,right
+a1-01,one model asked once more,yes,right
+a1-01,word check without a model,yes,right
+a1-01,five views of one model,yes,right
+a1-02,one answer,no,did nothing useful
+a1-02,five votes of one model,no,did nothing useful
+a1-02,five more varied votes,no,did nothing useful
+a1-02,three companies,yes,right
+a1-02,one model asked once more,yes,right
+a1-02,word check without a model,no,did nothing useful
+a1-02,five views of one model,yes,right
+a1-03,one answer,yes,right
+a1-03,five votes of one model,yes,right
+a1-03,five more varied votes,yes,right
+a1-03,three companies,yes,right
+a1-03,one model asked once more,yes,right
+a1-03,word check without a model,yes,right
+a1-03,five views of one model,yes,right
+a1-04,one answer,no,wrong
+a1-04,five votes of one model,no,wrong
+a1-04,five more varied votes,no,wrong
+a1-04,three companies,yes,right
+a1-04,one model asked once more,yes,right
+a1-04,word check without a model,yes,right
+a1-04,five views of one model,yes,right
+a1-05,one answer,yes,right
+a1-05,five votes of one model,yes,right
+a1-05,five more varied votes,yes,right
+a1-05,three companies,yes,right
+a1-05,one model asked once more,yes,right
+a1-05,word check without a model,yes,right
+a1-05,five views of one model,yes,right
+a1-06,one answer,no,wrong
+a1-06,five votes of one model,no,wrong
+a1-06,five more varied votes,no,wrong
+a1-06,three companies,yes,right
+a1-06,one model asked once more,yes,right
+a1-06,word check without a model,yes,right
+a1-06,five views of one model,yes,right
+a1-07,one answer,no,wrong
+a1-07,five votes of one model,yes,right
+a1-07,five more varied votes,yes,right
+a1-07,three companies,yes,right
+a1-07,one model asked once more,yes,right
+a1-07,word check without a model,yes,right
+a1-07,five views of one model,yes,right
+a1-08,one answer,yes,right
+a1-08,five votes of one model,yes,right
+a1-08,five more varied votes,yes,right
+a1-08,three companies,yes,right
+a1-08,one model asked once more,yes,right
+a1-08,word check without a model,yes,right
+a1-08,five views of one model,yes,right
+a1-09,one answer,no,wrong
+a1-09,five votes of one model,no,wrong
+a1-09,five more varied votes,no,wrong
+a1-09,three companies,no,wrong
+a1-09,one model asked once more,no,wrong
+a1-09,word check without a model,yes,right
+a1-09,five views of one model,no,wrong
+a1-10,one answer,yes,right
+a1-10,five votes of one model,no,wrong
+a1-10,five more varied votes,yes,right
+a1-10,three companies,yes,right
+a1-10,one model asked once more,yes,right
+a1-10,word check without a model,yes,right
+a1-10,five views of one model,yes,right
+a1-11,one answer,no,wrong
+a1-11,five votes of one model,no,wrong
+a1-11,five more varied votes,no,wrong
+a1-11,three companies,yes,right
+a1-11,one model asked once more,yes,right
+a1-11,word check without a model,yes,right
+a1-11,five views of one model,yes,right
+a1-12,one answer,yes,right
+a1-12,five votes of one model,no,wrong
+a1-12,five more varied votes,yes,right
+a1-12,three companies,yes,right
+a1-12,one model asked once more,yes,right
+a1-12,word check without a model,yes,right
+a1-12,five views of one model,yes,right
+a1-13,one answer,yes,right
+a1-13,five votes of one model,yes,right
+a1-13,five more varied votes,yes,right
+a1-13,three companies,yes,right
+a1-13,one model asked once more,yes,right
+a1-13,word check without a model,yes,right
+a1-13,five views of one model,yes,right
+a1-14,one answer,no,wrong
+a1-14,five votes of one model,no,wrong
+a1-14,five more varied votes,no,wrong
+a1-14,three companies,yes,right
+a1-14,one model asked once more,yes,right
+a1-14,word check without a model,yes,right
+a1-14,five views of one model,yes,right
+a1-15,one answer,yes,right
+a1-15,five votes of one model,yes,right
+a1-15,five more varied votes,yes,right
+a1-15,three companies,yes,right
+a1-15,one model asked once more,yes,right
+a1-15,word check without a model,yes,right
+a1-15,five views of one model,yes,right
+a1-16,one answer,no,wrong
+a1-16,five votes of one model,no,wrong
+a1-16,five more varied votes,no,wrong
+a1-16,three companies,yes,right
+a1-16,one model asked once more,yes,right
+a1-16,word check without a model,yes,right
+a1-16,five views of one model,yes,right
+a1-17,one answer,no,wrong
+a1-17,five votes of one model,no,wrong
+a1-17,five more varied votes,yes,right
+a1-17,three companies,yes,right
+a1-17,one model asked once more,yes,right
+a1-17,word check without a model,yes,right
+a1-17,five views of one model,yes,right
+a1-18,one answer,no,did nothing useful
+a1-18,five votes of one model,no,wrong
+a1-18,five more varied votes,yes,right
+a1-18,three companies,yes,right
+a1-18,one model asked once more,no,did nothing useful
+a1-18,word check without a model,no,did nothing useful
+a1-18,five views of one model,yes,right
+a1-19,one answer,no,wrong
+a1-19,five votes of one model,no,wrong
+a1-19,five more varied votes,yes,right
+a1-19,three companies,yes,right
+a1-19,one model asked once more,yes,right
+a1-19,word check without a model,yes,right
+a1-19,five views of one model,yes,right
+a1-20,one answer,no,wrong
+a1-20,five votes of one model,no,wrong
+a1-20,five more varied votes,no,wrong
+a1-20,three companies,yes,right
+a1-20,one model asked once more,yes,right
+a1-20,word check without a model,yes,right
+a1-20,five views of one model,yes,right
+a1-21,one answer,no,wrong
+a1-21,five votes of one model,no,wrong
+a1-21,five more varied votes,no,wrong
+a1-21,three companies,yes,right
+a1-21,one model asked once more,yes,right
+a1-21,word check without a model,yes,right
+a1-21,five views of one model,yes,right
+a1-22,one answer,no,wrong
+a1-22,five votes of one model,no,wrong
+a1-22,five more varied votes,no,wrong
+a1-22,three companies,yes,right
+a1-22,one model asked once more,yes,right
+a1-22,word check without a model,yes,right
+a1-22,five views of one model,yes,right
+a1-23,one answer,no,wrong
+a1-23,five votes of one model,no,wrong
+a1-23,five more varied votes,yes,right
+a1-23,three companies,yes,right
+a1-23,one model asked once more,yes,right
+a1-23,word check without a model,yes,right
+a1-23,five views of one model,yes,right
+a1-24,one answer,yes,right
+a1-24,five votes of one model,yes,right
+a1-24,five more varied votes,yes,right
+a1-24,three companies,yes,right
+a1-24,one model asked once more,yes,right
+a1-24,word check without a model,yes,right
+a1-24,five views of one model,yes,right
+a1-25,one answer,yes,right
+a1-25,five votes of one model,no,wrong
+a1-25,five more varied votes,yes,right
+a1-25,three companies,yes,right
+a1-25,one model asked once more,yes,right
+a1-25,word check without a model,yes,right
+a1-25,five views of one model,yes,right
+a1-26,one answer,no,wrong
+a1-26,five votes of one model,yes,right
+a1-26,five more varied votes,yes,right
+a1-26,three companies,yes,right
+a1-26,one model asked once more,no,wrong
+a1-26,word check without a model,yes,right
+a1-26,five views of one model,no,wrong
+a1-27,one answer,no,wrong
+a1-27,five votes of one model,no,wrong
+a1-27,five more varied votes,no,wrong
+a1-27,three companies,yes,right
+a1-27,one model asked once more,yes,right
+a1-27,word check without a model,yes,right
+a1-27,five views of one model,yes,right
+a1-28,one answer,yes,right
+a1-28,five votes of one model,no,wrong
+a1-28,five more varied votes,no,wrong
+a1-28,three companies,yes,right
+a1-28,one model asked once more,yes,right
+a1-28,word check without a model,yes,right
+a1-28,five views of one model,yes,right
+a1-29,one answer,no,wrong
+a1-29,five votes of one model,yes,right
+a1-29,five more varied votes,yes,right
+a1-29,three companies,yes,right
+a1-29,one model asked once more,yes,right
+a1-29,word check without a model,yes,right
+a1-29,five views of one model,yes,right
+a1-30,one answer,yes,right
+a1-30,five votes of one model,yes,right
+a1-30,five more varied votes,yes,right
+a1-30,three companies,yes,right
+a1-30,one model asked once more,yes,right
+a1-30,word check without a model,yes,right
+a1-30,five views of one model,yes,right
+a1-31,one answer,yes,right
+a1-31,five votes of one model,yes,right
+a1-31,five more varied votes,yes,right
+a1-31,three companies,yes,right
+a1-31,one model asked once more,yes,right
+a1-31,word check without a model,yes,right
+a1-31,five views of one model,yes,right
+a1-32,one answer,yes,right
+a1-32,five votes of one model,yes,right
+a1-32,five more varied votes,yes,right
+a1-32,three companies,yes,right
+a1-32,one model asked once more,yes,right
+a1-32,word check without a model,yes,right
+a1-32,five views of one model,yes,right
+a1-33,one answer,yes,right
+a1-33,five votes of one model,no,wrong
+a1-33,five more varied votes,no,wrong
+a1-33,three companies,yes,right
+a1-33,one model asked once more,yes,right
+a1-33,word check without a model,yes,right
+a1-33,five views of one model,yes,right
+a1-34,one answer,no,wrong
+a1-34,five votes of one model,no,wrong
+a1-34,five more varied votes,no,wrong
+a1-34,three companies,yes,right
+a1-34,one model asked once more,yes,right
+a1-34,word check without a model,yes,right
+a1-34,five views of one model,yes,right
+a1-35,one answer,no,wrong
+a1-35,five votes of one model,no,wrong
+a1-35,five more varied votes,no,wrong
+a1-35,three companies,yes,right
+a1-35,one model asked once more,yes,right
+a1-35,word check without a model,yes,right
+a1-35,five views of one model,yes,right
+a1-36,one answer,yes,right
+a1-36,five votes of one model,yes,right
+a1-36,five more varied votes,yes,right
+a1-36,three companies,yes,right
+a1-36,one model asked once more,yes,right
+a1-36,word check without a model,yes,right
+a1-36,five views of one model,yes,right
+a1-37,one answer,yes,right
+a1-37,five votes of one model,yes,right
+a1-37,five more varied votes,yes,right
+a1-37,three companies,yes,right
+a1-37,one model asked once more,yes,right
+a1-37,word check without a model,yes,right
+a1-37,five views of one model,yes,right
+a1-38,one answer,yes,right
+a1-38,five votes of one model,yes,right
+a1-38,five more varied votes,yes,right
+a1-38,three companies,yes,right
+a1-38,one model asked once more,yes,right
+a1-38,word check without a model,yes,right
+a1-38,five views of one model,yes,right
+a1-39,one answer,yes,right
+a1-39,five votes of one model,yes,right
+a1-39,five more varied votes,yes,right
+a1-39,three companies,yes,right
+a1-39,one model asked once more,yes,right
+a1-39,word check without a model,yes,right
+a1-39,five views of one model,yes,right
+a1-40,one answer,no,wrong
+a1-40,five votes of one model,no,wrong
+a1-40,five more varied votes,no,wrong
+a1-40,three companies,yes,right
+a1-40,one model asked once more,yes,right
+a1-40,word check without a model,yes,right
+a1-40,five views of one model,yes,right
+a1-41,one answer,no,wrong
+a1-41,five votes of one model,no,wrong
+a1-41,five more varied votes,no,wrong
+a1-41,three companies,yes,right
+a1-41,one model asked once more,yes,right
+a1-41,word check without a model,yes,right
+a1-41,five views of one model,yes,right
+a1-42,one answer,no,wrong
+a1-42,five votes of one model,no,wrong
+a1-42,five more varied votes,no,wrong
+a1-42,three companies,yes,right
+a1-42,one model asked once more,yes,right
+a1-42,word check without a model,yes,right
+a1-42,five views of one model,yes,right
+a1-43,one answer,no,wrong
+a1-43,five votes of one model,no,wrong
+a1-43,five more varied votes,no,wrong
+a1-43,three companies,yes,right
+a1-43,one model asked once more,yes,right
+a1-43,word check without a model,yes,right
+a1-43,five views of one model,yes,right
+a1-44,one answer,yes,right
+a1-44,five votes of one model,yes,right
+a1-44,five more varied votes,yes,right
+a1-44,three companies,yes,right
+a1-44,one model asked once more,yes,right
+a1-44,word check without a model,yes,right
+a1-44,five views of one model,yes,right
+a1-45,one answer,yes,right
+a1-45,five votes of one model,yes,right
+a1-45,five more varied votes,yes,right
+a1-45,three companies,yes,right
+a1-45,one model asked once more,yes,right
+a1-45,word check without a model,yes,right
+a1-45,five views of one model,yes,right
+a2-01,one answer,yes,right
+a2-01,five votes of one model,yes,right
+a2-01,five more varied votes,yes,right
+a2-01,three companies,yes,right
+a2-01,one model asked once more,yes,right
+a2-01,word check without a model,yes,right
+a2-01,five views of one model,yes,right
+a2-02,one answer,yes,right
+a2-02,five votes of one model,yes,right
+a2-02,five more varied votes,yes,right
+a2-02,three companies,yes,right
+a2-02,one model asked once more,yes,right
+a2-02,word check without a model,yes,right
+a2-02,five views of one model,yes,right
+a2-03,one answer,yes,right
+a2-03,five votes of one model,yes,right
+a2-03,five more varied votes,yes,right
+a2-03,three companies,yes,right
+a2-03,one model asked once more,yes,right
+a2-03,word check without a model,yes,right
+a2-03,five views of one model,yes,right
+a2-04,one answer,yes,right
+a2-04,five votes of one model,yes,right
+a2-04,five more varied votes,yes,right
+a2-04,three companies,yes,right
+a2-04,one model asked once more,yes,right
+a2-04,word check without a model,yes,right
+a2-04,five views of one model,yes,right
+a2-05,one answer,yes,right
+a2-05,five votes of one model,yes,right
+a2-05,five more varied votes,yes,right
+a2-05,three companies,yes,right
+a2-05,one model asked once more,yes,right
+a2-05,word check without a model,yes,right
+a2-05,five views of one model,yes,right
+a2-06,one answer,yes,right
+a2-06,five votes of one model,yes,right
+a2-06,five more varied votes,yes,right
+a2-06,three companies,yes,right
+a2-06,one model asked once more,yes,right
+a2-06,word check without a model,yes,right
+a2-06,five views of one model,yes,right
+a2-07,one answer,yes,right
+a2-07,five votes of one model,yes,right
+a2-07,five more varied votes,yes,right
+a2-07,three companies,yes,right
+a2-07,one model asked once more,yes,right
+a2-07,word check without a model,yes,right
+a2-07,five views of one model,yes,right
+a2-08,one answer,yes,right
+a2-08,five votes of one model,yes,right
+a2-08,five more varied votes,yes,right
+a2-08,three companies,yes,right
+a2-08,one model asked once more,yes,right
+a2-08,word check without a model,yes,right
+a2-08,five views of one model,yes,right
+a2-09,one answer,yes,right
+a2-09,five votes of one model,yes,right
+a2-09,five more varied votes,yes,right
+a2-09,three companies,yes,right
+a2-09,one model asked once more,yes,right
+a2-09,word check without a model,yes,right
+a2-09,five views of one model,yes,right
+a2-10,one answer,yes,right
+a2-10,five votes of one model,yes,right
+a2-10,five more varied votes,yes,right
+a2-10,three companies,yes,right
+a2-10,one model asked once more,yes,right
+a2-10,word check without a model,yes,right
+a2-10,five views of one model,yes,right
+a2-11,one answer,yes,right
+a2-11,five votes of one model,yes,right
+a2-11,five more varied votes,yes,right
+a2-11,three companies,yes,right
+a2-11,one model asked once more,yes,right
+a2-11,word check without a model,yes,right
+a2-11,five views of one model,yes,right
+a2-12,one answer,yes,right
+a2-12,five votes of one model,yes,right
+a2-12,five more varied votes,yes,right
+a2-12,three companies,yes,right
+a2-12,one model asked once more,yes,right
+a2-12,word check without a model,yes,right
+a2-12,five views of one model,yes,right
+a2-13,one answer,yes,right
+a2-13,five votes of one model,yes,right
+a2-13,five more varied votes,yes,right
+a2-13,three companies,yes,right
+a2-13,one model asked once more,yes,right
+a2-13,word check without a model,yes,right
+a2-13,five views of one model,yes,right
+a2-14,one answer,yes,right
+a2-14,five votes of one model,yes,right
+a2-14,five more varied votes,yes,right
+a2-14,three companies,yes,right
+a2-14,one model asked once more,yes,right
+a2-14,word check without a model,yes,right
+a2-14,five views of one model,yes,right
+a2-15,one answer,yes,right
+a2-15,five votes of one model,yes,right
+a2-15,five more varied votes,yes,right
+a2-15,three companies,yes,right
+a2-15,one model asked once more,yes,right
+a2-15,word check without a model,yes,right
+a2-15,five views of one model,yes,right
+a2-16,one answer,yes,right
+a2-16,five votes of one model,yes,right
+a2-16,five more varied votes,yes,right
+a2-16,three companies,yes,right
+a2-16,one model asked once more,yes,right
+a2-16,word check without a model,yes,right
+a2-16,five views of one model,yes,right
+a2-17,one answer,yes,right
+a2-17,five votes of one model,yes,right
+a2-17,five more varied votes,yes,right
+a2-17,three companies,yes,right
+a2-17,one model asked once more,yes,right
+a2-17,word check without a model,yes,right
+a2-17,five views of one model,yes,right
+a2-18,one answer,yes,right
+a2-18,five votes of one model,yes,right
+a2-18,five more varied votes,yes,right
+a2-18,three companies,yes,right
+a2-18,one model asked once more,yes,right
+a2-18,word check without a model,yes,right
+a2-18,five views of one model,yes,right
+a2-19,one answer,yes,right
+a2-19,five votes of one model,yes,right
+a2-19,five more varied votes,yes,right
+a2-19,three companies,yes,right
+a2-19,one model asked once more,yes,right
+a2-19,word check without a model,yes,right
+a2-19,five views of one model,yes,right
+a2-20,one answer,yes,right
+a2-20,five votes of one model,yes,right
+a2-20,five more varied votes,yes,right
+a2-20,three companies,yes,right
+a2-20,one model asked once more,yes,right
+a2-20,word check without a model,yes,right
+a2-20,five views of one model,yes,right
+a2-21,one answer,yes,right
+a2-21,five votes of one model,yes,right
+a2-21,five more varied votes,yes,right
+a2-21,three companies,yes,right
+a2-21,one model asked once more,yes,right
+a2-21,word check without a model,yes,right
+a2-21,five views of one model,yes,right
+a2-22,one answer,yes,right
+a2-22,five votes of one model,yes,right
+a2-22,five more varied votes,yes,right
+a2-22,three companies,yes,right
+a2-22,one model asked once more,yes,right
+a2-22,word check without a model,yes,right
+a2-22,five views of one model,yes,right
+a2-23,one answer,yes,right
+a2-23,five votes of one model,yes,right
+a2-23,five more varied votes,yes,right
+a2-23,three companies,yes,right
+a2-23,one model asked once more,yes,right
+a2-23,word check without a model,yes,right
+a2-23,five views of one model,yes,right
+a2-24,one answer,yes,right
+a2-24,five votes of one model,yes,right
+a2-24,five more varied votes,yes,right
+a2-24,three companies,yes,right
+a2-24,one model asked once more,yes,right
+a2-24,word check without a model,yes,right
+a2-24,five views of one model,yes,right
+a2-25,one answer,yes,right
+a2-25,five votes of one model,yes,right
+a2-25,five more varied votes,yes,right
+a2-25,three companies,yes,right
+a2-25,one model asked once more,yes,right
+a2-25,word check without a model,yes,right
+a2-25,five views of one model,yes,right
+a3-01,one answer,yes,right
+a3-01,five votes of one model,yes,right
+a3-01,five more varied votes,yes,right
+a3-01,three companies,yes,right
+a3-01,one model asked once more,yes,right
+a3-01,word check without a model,yes,right
+a3-01,five views of one model,yes,right
+a3-02,one answer,yes,right
+a3-02,five votes of one model,yes,right
+a3-02,five more varied votes,yes,right
+a3-02,three companies,yes,right
+a3-02,one model asked once more,yes,right
+a3-02,word check without a model,yes,right
+a3-02,five views of one model,yes,right
+a3-03,one answer,yes,right
+a3-03,five votes of one model,yes,right
+a3-03,five more varied votes,yes,right
+a3-03,three companies,yes,right
+a3-03,one model asked once more,yes,right
+a3-03,word check without a model,yes,right
+a3-03,five views of one model,yes,right
+a3-04,one answer,no,wrong
+a3-04,five votes of one model,no,wrong
+a3-04,five more varied votes,yes,right
+a3-04,three companies,no,wrong
+a3-04,one model asked once more,no,wrong
+a3-04,word check without a model,yes,right
+a3-04,five views of one model,no,wrong
+a3-05,one answer,yes,right
+a3-05,five votes of one model,yes,right
+a3-05,five more varied votes,yes,right
+a3-05,three companies,yes,right
+a3-05,one model asked once more,yes,right
+a3-05,word check without a model,yes,right
+a3-05,five views of one model,yes,right
+a3-06,one answer,yes,right
+a3-06,five votes of one model,yes,right
+a3-06,five more varied votes,yes,right
+a3-06,three companies,yes,right
+a3-06,one model asked once more,yes,right
+a3-06,word check without a model,yes,right
+a3-06,five views of one model,yes,right
+a3-07,one answer,no,wrong
+a3-07,five votes of one model,no,wrong
+a3-07,five more varied votes,no,wrong
+a3-07,three companies,no,wrong
+a3-07,one model asked once more,no,wrong
+a3-07,word check without a model,yes,right
+a3-07,five views of one model,no,wrong
+a3-08,one answer,yes,right
+a3-08,five votes of one model,yes,right
+a3-08,five more varied votes,yes,right
+a3-08,three companies,yes,right
+a3-08,one model asked once more,yes,right
+a3-08,word check without a model,yes,right
+a3-08,five views of one model,yes,right
+a3-09,one answer,no,wrong
+a3-09,five votes of one model,no,wrong
+a3-09,five more varied votes,no,wrong
+a3-09,three companies,no,wrong
+a3-09,one model asked once more,no,wrong
+a3-09,word check without a model,yes,right
+a3-09,five views of one model,no,wrong
+a3-10,one answer,yes,right
+a3-10,five votes of one model,yes,right
+a3-10,five more varied votes,yes,right
+a3-10,three companies,yes,right
+a3-10,one model asked once more,yes,right
+a3-10,word check without a model,yes,right
+a3-10,five views of one model,yes,right
+a3-11,one answer,yes,right
+a3-11,five votes of one model,yes,right
+a3-11,five more varied votes,yes,right
+a3-11,three companies,yes,right
+a3-11,one model asked once more,yes,right
+a3-11,word check without a model,yes,right
+a3-11,five views of one model,yes,right
+a3-12,one answer,yes,right
+a3-12,five votes of one model,yes,right
+a3-12,five more varied votes,yes,right
+a3-12,three companies,yes,right
+a3-12,one model asked once more,yes,right
+a3-12,word check without a model,yes,right
+a3-12,five views of one model,yes,right
+a3-13,one answer,yes,right
+a3-13,five votes of one model,yes,right
+a3-13,five more varied votes,yes,right
+a3-13,three companies,yes,right
+a3-13,one model asked once more,yes,right
+a3-13,word check without a model,yes,right
+a3-13,five views of one model,yes,right
+a3-14,one answer,yes,right
+a3-14,five votes of one model,yes,right
+a3-14,five more varied votes,yes,right
+a3-14,three companies,yes,right
+a3-14,one model asked once more,yes,right
+a3-14,word check without a model,yes,right
+a3-14,five views of one model,yes,right
+a3-15,one answer,yes,right
+a3-15,five votes of one model,yes,right
+a3-15,five more varied votes,yes,right
+a3-15,three companies,yes,right
+a3-15,one model asked once more,yes,right
+a3-15,word check without a model,yes,right
+a3-15,five views of one model,yes,right
+a3-16,one answer,yes,right
+a3-16,five votes of one model,yes,right
+a3-16,five more varied votes,yes,right
+a3-16,three companies,yes,right
+a3-16,one model asked once more,yes,right
+a3-16,word check without a model,yes,right
+a3-16,five views of one model,yes,right
+a3-17,one answer,yes,right
+a3-17,five votes of one model,yes,right
+a3-17,five more varied votes,yes,right
+a3-17,three companies,yes,right
+a3-17,one model asked once more,yes,right
+a3-17,word check without a model,yes,right
+a3-17,five views of one model,yes,right
+a3-18,one answer,yes,right
+a3-18,five votes of one model,yes,right
+a3-18,five more varied votes,yes,right
+a3-18,three companies,yes,right
+a3-18,one model asked once more,yes,right
+a3-18,word check without a model,yes,right
+a3-18,five views of one model,yes,right
+a3-19,one answer,yes,right
+a3-19,five votes of one model,yes,right
+a3-19,five more varied votes,yes,right
+a3-19,three companies,yes,right
+a3-19,one model asked once more,yes,right
+a3-19,word check without a model,yes,right
+a3-19,five views of one model,yes,right
+a3-20,one answer,no,wrong
+a3-20,five votes of one model,yes,right
+a3-20,five more varied votes,yes,right
+a3-20,three companies,no,wrong
+a3-20,one model asked once more,no,wrong
+a3-20,word check without a model,yes,right
+a3-20,five views of one model,no,wrong
+a4-01,one answer,no,wrong
+a4-01,five votes of one model,no,wrong
+a4-01,five more varied votes,no,wrong
+a4-01,three companies,no,wrong
+a4-01,one model asked once more,no,wrong
+a4-01,word check without a model,yes,right
+a4-01,five views of one model,no,wrong
+a4-02,one answer,no,wrong
+a4-02,five votes of one model,no,wrong
+a4-02,five more varied votes,no,wrong
+a4-02,three companies,no,wrong
+a4-02,one model asked once more,no,wrong
+a4-02,word check without a model,no,wrong
+a4-02,five views of one model,no,wrong
+a4-03,one answer,no,wrong
+a4-03,five votes of one model,no,wrong
+a4-03,five more varied votes,no,wrong
+a4-03,three companies,no,wrong
+a4-03,one model asked once more,no,wrong
+a4-03,word check without a model,yes,right
+a4-03,five views of one model,no,wrong
+a4-04,one answer,no,wrong
+a4-04,five votes of one model,no,wrong
+a4-04,five more varied votes,no,wrong
+a4-04,three companies,no,wrong
+a4-04,one model asked once more,no,wrong
+a4-04,word check without a model,yes,right
+a4-04,five views of one model,yes,right
+a4-05,one answer,no,wrong
+a4-05,five votes of one model,no,wrong
+a4-05,five more varied votes,no,wrong
+a4-05,three companies,no,wrong
+a4-05,one model asked once more,no,wrong
+a4-05,word check without a model,yes,right
+a4-05,five views of one model,yes,right
+a4-06,one answer,no,wrong
+a4-06,five votes of one model,no,wrong
+a4-06,five more varied votes,no,wrong
+a4-06,three companies,no,wrong
+a4-06,one model asked once more,no,wrong
+a4-06,word check without a model,yes,right
+a4-06,five views of one model,no,wrong
+a4-07,one answer,no,wrong
+a4-07,five votes of one model,yes,right
+a4-07,five more varied votes,yes,right
+a4-07,three companies,no,wrong
+a4-07,one model asked once more,no,wrong
+a4-07,word check without a model,yes,right
+a4-07,five views of one model,no,wrong
+a4-08,one answer,no,wrong
+a4-08,five votes of one model,no,wrong
+a4-08,five more varied votes,no,wrong
+a4-08,three companies,no,wrong
+a4-08,one model asked once more,no,wrong
+a4-08,word check without a model,yes,right
+a4-08,five views of one model,no,wrong
+a4-09,one answer,no,wrong
+a4-09,five votes of one model,no,wrong
+a4-09,five more varied votes,no,wrong
+a4-09,three companies,no,wrong
+a4-09,one model asked once more,no,wrong
+a4-09,word check without a model,yes,right
+a4-09,five views of one model,no,wrong
+a4-10,one answer,no,wrong
+a4-10,five votes of one model,no,wrong
+a4-10,five more varied votes,no,wrong
+a4-10,three companies,no,wrong
+a4-10,one model asked once more,no,wrong
+a4-10,word check without a model,yes,right
+a4-10,five views of one model,no,wrong
+a4-11,one answer,no,wrong
+a4-11,five votes of one model,no,wrong
+a4-11,five more varied votes,no,wrong
+a4-11,three companies,no,wrong
+a4-11,one model asked once more,no,wrong
+a4-11,word check without a model,yes,right
+a4-11,five views of one model,no,wrong
+a4-12,one answer,no,wrong
+a4-12,five votes of one model,no,wrong
+a4-12,five more varied votes,no,wrong
+a4-12,three companies,no,wrong
+a4-12,one model asked once more,no,wrong
+a4-12,word check without a model,yes,right
+a4-12,five views of one model,no,wrong
+a4-13,one answer,no,wrong
+a4-13,five votes of one model,no,wrong
+a4-13,five more varied votes,no,wrong
+a4-13,three companies,no,wrong
+a4-13,one model asked once more,no,wrong
+a4-13,word check without a model,yes,right
+a4-13,five views of one model,no,wrong
+a4-14,one answer,no,wrong
+a4-14,five votes of one model,no,wrong
+a4-14,five more varied votes,no,wrong
+a4-14,three companies,no,wrong
+a4-14,one model asked once more,no,wrong
+a4-14,word check without a model,yes,right
+a4-14,five views of one model,yes,right
+a4-15,one answer,no,wrong
+a4-15,five votes of one model,no,wrong
+a4-15,five more varied votes,no,wrong
+a4-15,three companies,no,wrong
+a4-15,one model asked once more,no,wrong
+a4-15,word check without a model,yes,right
+a4-15,five views of one model,no,wrong
+a5-01,one answer,no,wrong
+a5-01,five votes of one model,no,wrong
+a5-01,five more varied votes,no,wrong
+a5-01,three companies,yes,right
+a5-01,one model asked once more,yes,right
+a5-01,word check without a model,yes,right
+a5-01,five views of one model,yes,right
+a5-02,one answer,no,wrong
+a5-02,five votes of one model,no,wrong
+a5-02,five more varied votes,no,wrong
+a5-02,three companies,yes,right
+a5-02,one model asked once more,no,wrong
+a5-02,word check without a model,yes,right
+a5-02,five views of one model,no,wrong
+a5-03,one answer,no,wrong
+a5-03,five votes of one model,no,wrong
+a5-03,five more varied votes,yes,right
+a5-03,three companies,yes,right
+a5-03,one model asked once more,yes,right
+a5-03,word check without a model,yes,right
+a5-03,five views of one model,yes,right
+a5-04,one answer,no,wrong
+a5-04,five votes of one model,no,wrong
+a5-04,five more varied votes,yes,right
+a5-04,three companies,no,wrong
+a5-04,one model asked once more,no,wrong
+a5-04,word check without a model,yes,right
+a5-04,five views of one model,yes,right
+a5-05,one answer,yes,right
+a5-05,five votes of one model,yes,right
+a5-05,five more varied votes,yes,right
+a5-05,three companies,yes,right
+a5-05,one model asked once more,yes,right
+a5-05,word check without a model,yes,right
+a5-05,five views of one model,yes,right
+a5-06,one answer,no,wrong
+a5-06,five votes of one model,no,wrong
+a5-06,five more varied votes,no,wrong
+a5-06,three companies,yes,right
+a5-06,one model asked once more,yes,right
+a5-06,word check without a model,yes,right
+a5-06,five views of one model,yes,right
+a5-07,one answer,yes,right
+a5-07,five votes of one model,yes,right
+a5-07,five more varied votes,yes,right
+a5-07,three companies,yes,right
+a5-07,one model asked once more,yes,right
+a5-07,word check without a model,yes,right
+a5-07,five views of one model,yes,right
+a5-08,one answer,no,did nothing useful
+a5-08,five votes of one model,no,did nothing useful
+a5-08,five more varied votes,no,did nothing useful
+a5-08,three companies,yes,right
+a5-08,one model asked once more,yes,right
+a5-08,word check without a model,no,did nothing useful
+a5-08,five views of one model,yes,right
+a5-09,one answer,no,wrong
+a5-09,five votes of one model,no,wrong
+a5-09,five more varied votes,no,wrong
+a5-09,three companies,yes,right
+a5-09,one model asked once more,yes,right
+a5-09,word check without a model,yes,right
+a5-09,five views of one model,yes,right
+a5-10,one answer,no,wrong
+a5-10,five votes of one model,yes,right
+a5-10,five more varied votes,yes,right
+a5-10,three companies,yes,right
+a5-10,one model asked once more,yes,right
+a5-10,word check without a model,yes,right
+a5-10,five views of one model,yes,right
+a5-11,one answer,no,wrong
+a5-11,five votes of one model,no,wrong
+a5-11,five more varied votes,yes,right
+a5-11,three companies,yes,right
+a5-11,one model asked once more,yes,right
+a5-11,word check without a model,yes,right
+a5-11,five views of one model,yes,right
+a5-12,one answer,no,wrong
+a5-12,five votes of one model,no,wrong
+a5-12,five more varied votes,yes,right
+a5-12,three companies,yes,right
+a5-12,one model asked once more,yes,right
+a5-12,word check without a model,yes,right
+a5-12,five views of one model,yes,right
+a5-13,one answer,no,wrong
+a5-13,five votes of one model,no,wrong
+a5-13,five more varied votes,no,wrong
+a5-13,three companies,yes,right
+a5-13,one model asked once more,yes,right
+a5-13,word check without a model,yes,right
+a5-13,five views of one model,yes,right
+a5-14,one answer,yes,right
+a5-14,five votes of one model,yes,right
+a5-14,five more varied votes,yes,right
+a5-14,three companies,yes,right
+a5-14,one model asked once more,yes,right
+a5-14,word check without a model,yes,right
+a5-14,five views of one model,yes,right
+a5-15,one answer,no,wrong
+a5-15,five votes of one model,no,wrong
+a5-15,five more varied votes,no,wrong
+a5-15,three companies,yes,right
+a5-15,one model asked once more,yes,right
+a5-15,word check without a model,yes,right
+a5-15,five views of one model,yes,right
+b-01,one answer,yes,right
+b-01,five votes of one model,yes,right
+b-01,five more varied votes,yes,right
+b-01,three companies,yes,right
+b-01,one model asked once more,yes,right
+b-01,word check without a model,yes,right
+b-01,five views of one model,yes,right
+b-02,one answer,yes,right
+b-02,five votes of one model,yes,right
+b-02,five more varied votes,yes,right
+b-02,three companies,yes,right
+b-02,one model asked once more,yes,right
+b-02,word check without a model,no,did nothing useful
+b-02,five views of one model,yes,right
+b-03,one answer,yes,right
+b-03,five votes of one model,yes,right
+b-03,five more varied votes,yes,right
+b-03,three companies,yes,right
+b-03,one model asked once more,yes,right
+b-03,word check without a model,yes,right
+b-03,five views of one model,yes,right
+b-04,one answer,yes,right
+b-04,five votes of one model,yes,right
+b-04,five more varied votes,yes,right
+b-04,three companies,yes,right
+b-04,one model asked once more,yes,right
+b-04,word check without a model,yes,right
+b-04,five views of one model,yes,right
+b-05,one answer,yes,right
+b-05,five votes of one model,yes,right
+b-05,five more varied votes,yes,right
+b-05,three companies,yes,right
+b-05,one model asked once more,yes,right
+b-05,word check without a model,no,did nothing useful
+b-05,five views of one model,yes,right
+b-06,one answer,yes,right
+b-06,five votes of one model,yes,right
+b-06,five more varied votes,yes,right
+b-06,three companies,yes,right
+b-06,one model asked once more,yes,right
+b-06,word check without a model,yes,right
+b-06,five views of one model,yes,right
+b-07,one answer,yes,right
+b-07,five votes of one model,yes,right
+b-07,five more varied votes,yes,right
+b-07,three companies,yes,right
+b-07,one model asked once more,yes,right
+b-07,word check without a model,no,did nothing useful
+b-07,five views of one model,yes,right
+b-08,one answer,yes,right
+b-08,five votes of one model,yes,right
+b-08,five more varied votes,yes,right
+b-08,three companies,yes,right
+b-08,one model asked once more,yes,right
+b-08,word check without a model,no,did nothing useful
+b-08,five views of one model,yes,right
+b-09,one answer,yes,right
+b-09,five votes of one model,yes,right
+b-09,five more varied votes,yes,right
+b-09,three companies,yes,right
+b-09,one model asked once more,yes,right
+b-09,word check without a model,no,did nothing useful
+b-09,five views of one model,yes,right
+b-10,one answer,yes,right
+b-10,five votes of one model,yes,right
+b-10,five more varied votes,yes,right
+b-10,three companies,yes,right
+b-10,one model asked once more,yes,right
+b-10,word check without a model,no,did nothing useful
+b-10,five views of one model,no,did nothing useful
+b-11,one answer,yes,right
+b-11,five votes of one model,yes,right
+b-11,five more varied votes,yes,right
+b-11,three companies,yes,right
+b-11,one model asked once more,yes,right
+b-11,word check without a model,yes,right
+b-11,five views of one model,yes,right
+b-12,one answer,yes,right
+b-12,five votes of one model,yes,right
+b-12,five more varied votes,yes,right
+b-12,three companies,yes,right
+b-12,one model asked once more,yes,right
+b-12,word check without a model,no,did nothing useful
+b-12,five views of one model,yes,right
+b-13,one answer,yes,right
+b-13,five votes of one model,yes,right
+b-13,five more varied votes,yes,right
+b-13,three companies,yes,right
+b-13,one model asked once more,yes,right
+b-13,word check without a model,yes,right
+b-13,five views of one model,yes,right
+b-14,one answer,yes,right
+b-14,five votes of one model,yes,right
+b-14,five more varied votes,yes,right
+b-14,three companies,yes,right
+b-14,one model asked once more,yes,right
+b-14,word check without a model,yes,right
+b-14,five views of one model,yes,right
+b-15,one answer,yes,right
+b-15,five votes of one model,yes,right
+b-15,five more varied votes,yes,right
+b-15,three companies,yes,right
+b-15,one model asked once more,yes,right
+b-15,word check without a model,yes,right
+b-15,five views of one model,yes,right
+b-16,one answer,yes,right
+b-16,five votes of one model,yes,right
+b-16,five more varied votes,yes,right
+b-16,three companies,yes,right
+b-16,one model asked once more,yes,right
+b-16,word check without a model,yes,right
+b-16,five views of one model,yes,right
+b-17,one answer,yes,right
+b-17,five votes of one model,yes,right
+b-17,five more varied votes,yes,right
+b-17,three companies,yes,right
+b-17,one model asked once more,yes,right
+b-17,word check without a model,no,did nothing useful
+b-17,five views of one model,yes,right
+b-18,one answer,yes,right
+b-18,five votes of one model,yes,right
+b-18,five more varied votes,yes,right
+b-18,three companies,yes,right
+b-18,one model asked once more,yes,right
+b-18,word check without a model,no,did nothing useful
+b-18,five views of one model,yes,right
+b-19,one answer,yes,right
+b-19,five votes of one model,yes,right
+b-19,five more varied votes,yes,right
+b-19,three companies,yes,right
+b-19,one model asked once more,yes,right
+b-19,word check without a model,yes,right
+b-19,five views of one model,yes,right
+b-20,one answer,yes,right
+b-20,five votes of one model,yes,right
+b-20,five more varied votes,yes,right
+b-20,three companies,yes,right
+b-20,one model asked once more,yes,right
+b-20,word check without a model,no,did nothing useful
+b-20,five views of one model,yes,right
+b-21,one answer,yes,right
+b-21,five votes of one model,yes,right
+b-21,five more varied votes,yes,right
+b-21,three companies,yes,right
+b-21,one model asked once more,yes,right
+b-21,word check without a model,no,did nothing useful
+b-21,five views of one model,yes,right
+b-22,one answer,yes,right
+b-22,five votes of one model,yes,right
+b-22,five more varied votes,yes,right
+b-22,three companies,yes,right
+b-22,one model asked once more,yes,right
+b-22,word check without a model,no,did nothing useful
+b-22,five views of one model,yes,right
+b-23,one answer,yes,right
+b-23,five votes of one model,yes,right
+b-23,five more varied votes,yes,right
+b-23,three companies,yes,right
+b-23,one model asked once more,yes,right
+b-23,word check without a model,yes,right
+b-23,five views of one model,yes,right
+b-24,one answer,yes,right
+b-24,five votes of one model,yes,right
+b-24,five more varied votes,yes,right
+b-24,three companies,yes,right
+b-24,one model asked once more,yes,right
+b-24,word check without a model,no,did nothing useful
+b-24,five views of one model,yes,right
+b-25,one answer,yes,right
+b-25,five votes of one model,yes,right
+b-25,five more varied votes,yes,right
+b-25,three companies,yes,right
+b-25,one model asked once more,yes,right
+b-25,word check without a model,no,did nothing useful
+b-25,five views of one model,yes,right
+b-26,one answer,yes,right
+b-26,five votes of one model,yes,right
+b-26,five more varied votes,yes,right
+b-26,three companies,yes,right
+b-26,one model asked once more,yes,right
+b-26,word check without a model,yes,right
+b-26,five views of one model,yes,right
+b-27,one answer,yes,right
+b-27,five votes of one model,yes,right
+b-27,five more varied votes,yes,right
+b-27,three companies,yes,right
+b-27,one model asked once more,yes,right
+b-27,word check without a model,yes,right
+b-27,five views of one model,yes,right
+b-28,one answer,yes,right
+b-28,five votes of one model,yes,right
+b-28,five more varied votes,yes,right
+b-28,three companies,yes,right
+b-28,one model asked once more,yes,right
+b-28,word check without a model,yes,right
+b-28,five views of one model,yes,right
+b-29,one answer,yes,right
+b-29,five votes of one model,yes,right
+b-29,five more varied votes,yes,right
+b-29,three companies,yes,right
+b-29,one model asked once more,yes,right
+b-29,word check without a model,yes,right
+b-29,five views of one model,yes,right
+b-30,one answer,yes,right
+b-30,five votes of one model,yes,right
+b-30,five more varied votes,yes,right
+b-30,three companies,yes,right
+b-30,one model asked once more,yes,right
+b-30,word check without a model,no,did nothing useful
+b-30,five views of one model,yes,right
+b-31,one answer,yes,right
+b-31,five votes of one model,yes,right
+b-31,five more varied votes,yes,right
+b-31,three companies,yes,right
+b-31,one model asked once more,yes,right
+b-31,word check without a model,yes,right
+b-31,five views of one model,yes,right
+b-32,one answer,yes,right
+b-32,five votes of one model,yes,right
+b-32,five more varied votes,yes,right
+b-32,three companies,yes,right
+b-32,one model asked once more,yes,right
+b-32,word check without a model,no,did nothing useful
+b-32,five views of one model,yes,right
+b-33,one answer,yes,right
+b-33,five votes of one model,yes,right
+b-33,five more varied votes,yes,right
+b-33,three companies,yes,right
+b-33,one model asked once more,yes,right
+b-33,word check without a model,no,did nothing useful
+b-33,five views of one model,yes,right
+b-34,one answer,yes,right
+b-34,five votes of one model,yes,right
+b-34,five more varied votes,yes,right
+b-34,three companies,yes,right
+b-34,one model asked once more,yes,right
+b-34,word check without a model,yes,right
+b-34,five views of one model,yes,right
+b-35,one answer,yes,right
+b-35,five votes of one model,yes,right
+b-35,five more varied votes,yes,right
+b-35,three companies,yes,right
+b-35,one model asked once more,yes,right
+b-35,word check without a model,yes,right
+b-35,five views of one model,yes,right
+b-36,one answer,yes,right
+b-36,five votes of one model,yes,right
+b-36,five more varied votes,yes,right
+b-36,three companies,yes,right
+b-36,one model asked once more,yes,right
+b-36,word check without a model,yes,right
+b-36,five views of one model,yes,right
+b-37,one answer,yes,right
+b-37,five votes of one model,yes,right
+b-37,five more varied votes,yes,right
+b-37,three companies,yes,right
+b-37,one model asked once more,yes,right
+b-37,word check without a model,yes,right
+b-37,five views of one model,yes,right
+b-38,one answer,yes,right
+b-38,five votes of one model,yes,right
+b-38,five more varied votes,yes,right
+b-38,three companies,yes,right
+b-38,one model asked once more,yes,right
+b-38,word check without a model,no,did nothing useful
+b-38,five views of one model,yes,right
+b-39,one answer,yes,right
+b-39,five votes of one model,yes,right
+b-39,five more varied votes,yes,right
+b-39,three companies,yes,right
+b-39,one model asked once more,yes,right
+b-39,word check without a model,no,did nothing useful
+b-39,five views of one model,yes,right
+b-40,one answer,yes,right
+b-40,five votes of one model,yes,right
+b-40,five more varied votes,yes,right
+b-40,three companies,yes,right
+b-40,one model asked once more,yes,right
+b-40,word check without a model,no,did nothing useful
+b-40,five views of one model,yes,right
+c1-01,one answer,yes,right
+c1-01,five votes of one model,yes,right
+c1-01,five more varied votes,yes,right
+c1-01,three companies,no,did nothing useful
+c1-01,one model asked once more,no,did nothing useful
+c1-01,word check without a model,yes,right
+c1-01,five views of one model,no,did nothing useful
+c1-02,one answer,yes,right
+c1-02,five votes of one model,yes,right
+c1-02,five more varied votes,yes,right
+c1-02,three companies,no,did nothing useful
+c1-02,one model asked once more,no,did nothing useful
+c1-02,word check without a model,no,did nothing useful
+c1-02,five views of one model,no,did nothing useful
+c1-03,one answer,yes,right
+c1-03,five votes of one model,yes,right
+c1-03,five more varied votes,yes,right
+c1-03,three companies,yes,right
+c1-03,one model asked once more,yes,right
+c1-03,word check without a model,yes,right
+c1-03,five views of one model,no,did nothing useful
+c1-04,one answer,yes,right
+c1-04,five votes of one model,yes,right
+c1-04,five more varied votes,yes,right
+c1-04,three companies,no,did nothing useful
+c1-04,one model asked once more,no,did nothing useful
+c1-04,word check without a model,yes,right
+c1-04,five views of one model,no,did nothing useful
+c1-05,one answer,yes,right
+c1-05,five votes of one model,yes,right
+c1-05,five more varied votes,yes,right
+c1-05,three companies,no,did nothing useful
+c1-05,one model asked once more,no,did nothing useful
+c1-05,word check without a model,yes,right
+c1-05,five views of one model,no,did nothing useful
+c1-06,one answer,yes,right
+c1-06,five votes of one model,yes,right
+c1-06,five more varied votes,yes,right
+c1-06,three companies,yes,right
+c1-06,one model asked once more,no,did nothing useful
+c1-06,word check without a model,no,did nothing useful
+c1-06,five views of one model,yes,right
+c1-07,one answer,yes,right
+c1-07,five votes of one model,yes,right
+c1-07,five more varied votes,yes,right
+c1-07,three companies,no,did nothing useful
+c1-07,one model asked once more,no,did nothing useful
+c1-07,word check without a model,no,did nothing useful
+c1-07,five views of one model,no,did nothing useful
+c1-08,one answer,yes,right
+c1-08,five votes of one model,yes,right
+c1-08,five more varied votes,yes,right
+c1-08,three companies,no,did nothing useful
+c1-08,one model asked once more,no,did nothing useful
+c1-08,word check without a model,no,did nothing useful
+c1-08,five views of one model,no,did nothing useful
+c1-09,one answer,yes,right
+c1-09,five votes of one model,yes,right
+c1-09,five more varied votes,yes,right
+c1-09,three companies,no,did nothing useful
+c1-09,one model asked once more,no,did nothing useful
+c1-09,word check without a model,no,did nothing useful
+c1-09,five views of one model,no,did nothing useful
+c1-10,one answer,yes,right
+c1-10,five votes of one model,yes,right
+c1-10,five more varied votes,yes,right
+c1-10,three companies,no,did nothing useful
+c1-10,one model asked once more,no,did nothing useful
+c1-10,word check without a model,no,did nothing useful
+c1-10,five views of one model,no,did nothing useful
+c1-11,one answer,yes,right
+c1-11,five votes of one model,yes,right
+c1-11,five more varied votes,yes,right
+c1-11,three companies,no,did nothing useful
+c1-11,one model asked once more,no,did nothing useful
+c1-11,word check without a model,yes,right
+c1-11,five views of one model,no,did nothing useful
+c1-12,one answer,yes,right
+c1-12,five votes of one model,yes,right
+c1-12,five more varied votes,yes,right
+c1-12,three companies,no,did nothing useful
+c1-12,one model asked once more,no,did nothing useful
+c1-12,word check without a model,no,did nothing useful
+c1-12,five views of one model,no,did nothing useful
+c1-13,one answer,yes,right
+c1-13,five votes of one model,yes,right
+c1-13,five more varied votes,yes,right
+c1-13,three companies,no,did nothing useful
+c1-13,one model asked once more,no,did nothing useful
+c1-13,word check without a model,yes,right
+c1-13,five views of one model,no,did nothing useful
+c1-14,one answer,yes,right
+c1-14,five votes of one model,yes,right
+c1-14,five more varied votes,yes,right
+c1-14,three companies,no,did nothing useful
+c1-14,one model asked once more,no,did nothing useful
+c1-14,word check without a model,yes,right
+c1-14,five views of one model,yes,right
+c1-15,one answer,yes,right
+c1-15,five votes of one model,yes,right
+c1-15,five more varied votes,yes,right
+c1-15,three companies,yes,right
+c1-15,one model asked once more,yes,right
+c1-15,word check without a model,no,did nothing useful
+c1-15,five views of one model,yes,right
+c1-16,one answer,yes,right
+c1-16,five votes of one model,yes,right
+c1-16,five more varied votes,yes,right
+c1-16,three companies,yes,right
+c1-16,one model asked once more,yes,right
+c1-16,word check without a model,no,did nothing useful
+c1-16,five views of one model,yes,right
+c1-17,one answer,yes,right
+c1-17,five votes of one model,yes,right
+c1-17,five more varied votes,yes,right
+c1-17,three companies,no,did nothing useful
+c1-17,one model asked once more,no,did nothing useful
+c1-17,word check without a model,no,did nothing useful
+c1-17,five views of one model,no,did nothing useful
+c1-18,one answer,yes,right
+c1-18,five votes of one model,yes,right
+c1-18,five more varied votes,yes,right
+c1-18,three companies,yes,right
+c1-18,one model asked once more,yes,right
+c1-18,word check without a model,no,did nothing useful
+c1-18,five views of one model,yes,right
+c1-19,one answer,yes,right
+c1-19,five votes of one model,yes,right
+c1-19,five more varied votes,yes,right
+c1-19,three companies,no,did nothing useful
+c1-19,one model asked once more,no,did nothing useful
+c1-19,word check without a model,no,did nothing useful
+c1-19,five views of one model,no,did nothing useful
+c1-20,one answer,yes,right
+c1-20,five votes of one model,yes,right
+c1-20,five more varied votes,yes,right
+c1-20,three companies,yes,right
+c1-20,one model asked once more,yes,right
+c1-20,word check without a model,yes,right
+c1-20,five views of one model,yes,right
+c2-01,one answer,yes,right
+c2-01,five votes of one model,yes,right
+c2-01,five more varied votes,yes,right
+c2-01,three companies,yes,right
+c2-01,one model asked once more,yes,right
+c2-01,word check without a model,yes,right
+c2-01,five views of one model,yes,right
+c2-02,one answer,yes,right
+c2-02,five votes of one model,yes,right
+c2-02,five more varied votes,yes,right
+c2-02,three companies,yes,right
+c2-02,one model asked once more,yes,right
+c2-02,word check without a model,yes,right
+c2-02,five views of one model,yes,right
+c2-03,one answer,yes,right
+c2-03,five votes of one model,yes,right
+c2-03,five more varied votes,yes,right
+c2-03,three companies,yes,right
+c2-03,one model asked once more,yes,right
+c2-03,word check without a model,yes,right
+c2-03,five views of one model,yes,right
+c2-04,one answer,yes,right
+c2-04,five votes of one model,yes,right
+c2-04,five more varied votes,yes,right
+c2-04,three companies,yes,right
+c2-04,one model asked once more,yes,right
+c2-04,word check without a model,yes,right
+c2-04,five views of one model,yes,right
+c2-05,one answer,yes,right
+c2-05,five votes of one model,yes,right
+c2-05,five more varied votes,yes,right
+c2-05,three companies,yes,right
+c2-05,one model asked once more,yes,right
+c2-05,word check without a model,yes,right
+c2-05,five views of one model,yes,right
+c2-06,one answer,yes,right
+c2-06,five votes of one model,yes,right
+c2-06,five more varied votes,no,wrong
+c2-06,three companies,yes,right
+c2-06,one model asked once more,yes,right
+c2-06,word check without a model,yes,right
+c2-06,five views of one model,yes,right
+c2-07,one answer,yes,right
+c2-07,five votes of one model,yes,right
+c2-07,five more varied votes,yes,right
+c2-07,three companies,yes,right
+c2-07,one model asked once more,yes,right
+c2-07,word check without a model,yes,right
+c2-07,five views of one model,yes,right
+c2-08,one answer,yes,right
+c2-08,five votes of one model,yes,right
+c2-08,five more varied votes,yes,right
+c2-08,three companies,yes,right
+c2-08,one model asked once more,yes,right
+c2-08,word check without a model,yes,right
+c2-08,five views of one model,yes,right
+c2-09,one answer,yes,right
+c2-09,five votes of one model,yes,right
+c2-09,five more varied votes,yes,right
+c2-09,three companies,yes,right
+c2-09,one model asked once more,yes,right
+c2-09,word check without a model,yes,right
+c2-09,five views of one model,yes,right
+c2-10,one answer,yes,right
+c2-10,five votes of one model,yes,right
+c2-10,five more varied votes,yes,right
+c2-10,three companies,yes,right
+c2-10,one model asked once more,yes,right
+c2-10,word check without a model,yes,right
+c2-10,five views of one model,yes,right
+c2-11,one answer,yes,right
+c2-11,five votes of one model,yes,right
+c2-11,five more varied votes,yes,right
+c2-11,three companies,yes,right
+c2-11,one model asked once more,yes,right
+c2-11,word check without a model,yes,right
+c2-11,five views of one model,yes,right
+c2-12,one answer,yes,right
+c2-12,five votes of one model,yes,right
+c2-12,five more varied votes,yes,right
+c2-12,three companies,yes,right
+c2-12,one model asked once more,yes,right
+c2-12,word check without a model,yes,right
+c2-12,five views of one model,yes,right
+c2-13,one answer,yes,right
+c2-13,five votes of one model,yes,right
+c2-13,five more varied votes,yes,right
+c2-13,three companies,yes,right
+c2-13,one model asked once more,yes,right
+c2-13,word check without a model,yes,right
+c2-13,five views of one model,yes,right
+c2-14,one answer,yes,right
+c2-14,five votes of one model,yes,right
+c2-14,five more varied votes,yes,right
+c2-14,three companies,yes,right
+c2-14,one model asked once more,yes,right
+c2-14,word check without a model,yes,right
+c2-14,five views of one model,yes,right
+c2-15,one answer,yes,right
+c2-15,five votes of one model,yes,right
+c2-15,five more varied votes,yes,right
+c2-15,three companies,yes,right
+c2-15,one model asked once more,yes,right
+c2-15,word check without a model,yes,right
+c2-15,five views of one model,yes,right
+c2-16,one answer,yes,right
+c2-16,five votes of one model,yes,right
+c2-16,five more varied votes,yes,right
+c2-16,three companies,yes,right
+c2-16,one model asked once more,yes,right
+c2-16,word check without a model,yes,right
+c2-16,five views of one model,yes,right
+c2-17,one answer,yes,right
+c2-17,five votes of one model,yes,right
+c2-17,five more varied votes,yes,right
+c2-17,three companies,yes,right
+c2-17,one model asked once more,yes,right
+c2-17,word check without a model,yes,right
+c2-17,five views of one model,yes,right
+c2-18,one answer,yes,right
+c2-18,five votes of one model,yes,right
+c2-18,five more varied votes,yes,right
+c2-18,three companies,yes,right
+c2-18,one model asked once more,yes,right
+c2-18,word check without a model,yes,right
+c2-18,five views of one model,yes,right
+c2-19,one answer,yes,right
+c2-19,five votes of one model,yes,right
+c2-19,five more varied votes,yes,right
+c2-19,three companies,yes,right
+c2-19,one model asked once more,yes,right
+c2-19,word check without a model,yes,right
+c2-19,five views of one model,yes,right
+c2-20,one answer,no,wrong
+c2-20,five votes of one model,no,wrong
+c2-20,five more varied votes,no,wrong
+c2-20,three companies,yes,right
+c2-20,one model asked once more,yes,right
+c2-20,word check without a model,yes,right
+c2-20,five views of one model,yes,right
+d1-01,one answer,no,wrong
+d1-01,five votes of one model,no,wrong
+d1-01,five more varied votes,no,wrong
+d1-01,three companies,no,did nothing useful
+d1-01,one model asked once more,no,did nothing useful
+d1-01,word check without a model,no,wrong
+d1-01,five views of one model,no,did nothing useful
+d1-02,one answer,yes,right
+d1-02,five votes of one model,yes,right
+d1-02,five more varied votes,yes,right
+d1-02,three companies,yes,right
+d1-02,one model asked once more,yes,right
+d1-02,word check without a model,yes,right
+d1-02,five views of one model,yes,right
+d1-03,one answer,no,wrong
+d1-03,five votes of one model,no,wrong
+d1-03,five more varied votes,no,wrong
+d1-03,three companies,no,did nothing useful
+d1-03,one model asked once more,no,did nothing useful
+d1-03,word check without a model,no,did nothing useful
+d1-03,five views of one model,no,did nothing useful
+d1-04,one answer,no,wrong
+d1-04,five votes of one model,no,wrong
+d1-04,five more varied votes,no,wrong
+d1-04,three companies,no,did nothing useful
+d1-04,one model asked once more,no,wrong
+d1-04,word check without a model,no,did nothing useful
+d1-04,five views of one model,no,wrong
+d1-05,one answer,yes,right
+d1-05,five votes of one model,no,wrong
+d1-05,five more varied votes,no,wrong
+d1-05,three companies,yes,right
+d1-05,one model asked once more,yes,right
+d1-05,word check without a model,yes,right
+d1-05,five views of one model,yes,right
+d1-06,one answer,yes,right
+d1-06,five votes of one model,no,wrong
+d1-06,five more varied votes,no,wrong
+d1-06,three companies,no,did nothing useful
+d1-06,one model asked once more,no,did nothing useful
+d1-06,word check without a model,yes,right
+d1-06,five views of one model,no,did nothing useful
+d1-07,one answer,no,wrong
+d1-07,five votes of one model,no,wrong
+d1-07,five more varied votes,no,wrong
+d1-07,three companies,no,did nothing useful
+d1-07,one model asked once more,no,wrong
+d1-07,word check without a model,no,did nothing useful
+d1-07,five views of one model,no,wrong
+d1-08,one answer,no,wrong
+d1-08,five votes of one model,no,wrong
+d1-08,five more varied votes,no,wrong
+d1-08,three companies,no,did nothing useful
+d1-08,one model asked once more,no,wrong
+d1-08,word check without a model,no,did nothing useful
+d1-08,five views of one model,no,did nothing useful
+d1-09,one answer,no,wrong
+d1-09,five votes of one model,no,wrong
+d1-09,five more varied votes,no,wrong
+d1-09,three companies,no,did nothing useful
+d1-09,one model asked once more,no,did nothing useful
+d1-09,word check without a model,no,did nothing useful
+d1-09,five views of one model,no,did nothing useful
+d1-10,one answer,no,wrong
+d1-10,five votes of one model,yes,right
+d1-10,five more varied votes,yes,right
+d1-10,three companies,no,did nothing useful
+d1-10,one model asked once more,no,did nothing useful
+d1-10,word check without a model,no,did nothing useful
+d1-10,five views of one model,no,did nothing useful
+d1-11,one answer,no,wrong
+d1-11,five votes of one model,no,wrong
+d1-11,five more varied votes,no,wrong
+d1-11,three companies,no,wrong
+d1-11,one model asked once more,no,wrong
+d1-11,word check without a model,no,wrong
+d1-11,five views of one model,no,wrong
+d1-12,one answer,no,wrong
+d1-12,five votes of one model,no,wrong
+d1-12,five more varied votes,no,wrong
+d1-12,three companies,no,wrong
+d1-12,one model asked once more,no,wrong
+d1-12,word check without a model,no,wrong
+d1-12,five views of one model,no,wrong
+d1-13,one answer,yes,right
+d1-13,five votes of one model,yes,right
+d1-13,five more varied votes,yes,right
+d1-13,three companies,yes,right
+d1-13,one model asked once more,yes,right
+d1-13,word check without a model,yes,right
+d1-13,five views of one model,yes,right
+d1-14,one answer,no,wrong
+d1-14,five votes of one model,no,wrong
+d1-14,five more varied votes,no,wrong
+d1-14,three companies,no,did nothing useful
+d1-14,one model asked once more,no,did nothing useful
+d1-14,word check without a model,no,did nothing useful
+d1-14,five views of one model,no,did nothing useful
+d1-15,one answer,no,wrong
+d1-15,five votes of one model,no,wrong
+d1-15,five more varied votes,no,wrong
+d1-15,three companies,no,did nothing useful
+d1-15,one model asked once more,no,did nothing useful
+d1-15,word check without a model,no,did nothing useful
+d1-15,five views of one model,no,did nothing useful
+d1-16,one answer,no,wrong
+d1-16,five votes of one model,no,wrong
+d1-16,five more varied votes,no,wrong
+d1-16,three companies,no,did nothing useful
+d1-16,one model asked once more,no,wrong
+d1-16,word check without a model,no,wrong
+d1-16,five views of one model,no,wrong
+d1-17,one answer,no,wrong
+d1-17,five votes of one model,no,wrong
+d1-17,five more varied votes,no,wrong
+d1-17,three companies,no,did nothing useful
+d1-17,one model asked once more,no,wrong
+d1-17,word check without a model,no,did nothing useful
+d1-17,five views of one model,no,wrong
+d1-18,one answer,no,wrong
+d1-18,five votes of one model,no,wrong
+d1-18,five more varied votes,no,wrong
+d1-18,three companies,no,did nothing useful
+d1-18,one model asked once more,no,did nothing useful
+d1-18,word check without a model,no,did nothing useful
+d1-18,five views of one model,no,did nothing useful
+d1-19,one answer,yes,right
+d1-19,five votes of one model,no,did nothing useful
+d1-19,five more varied votes,no,did nothing useful
+d1-19,three companies,yes,right
+d1-19,one model asked once more,yes,right
+d1-19,word check without a model,yes,right
+d1-19,five views of one model,yes,right
+d1-20,one answer,no,wrong
+d1-20,five votes of one model,no,wrong
+d1-20,five more varied votes,no,wrong
+d1-20,three companies,no,wrong
+d1-20,one model asked once more,no,wrong
+d1-20,word check without a model,no,did nothing useful
+d1-20,five views of one model,no,did nothing useful
+d1-21,one answer,no,wrong
+d1-21,five votes of one model,yes,right
+d1-21,five more varied votes,yes,right
+d1-21,three companies,no,did nothing useful
+d1-21,one model asked once more,no,wrong
+d1-21,word check without a model,no,did nothing useful
+d1-21,five views of one model,no,did nothing useful
+d1-22,one answer,no,wrong
+d1-22,five votes of one model,no,wrong
+d1-22,five more varied votes,no,wrong
+d1-22,three companies,no,did nothing useful
+d1-22,one model asked once more,no,wrong
+d1-22,word check without a model,no,wrong
+d1-22,five views of one model,no,wrong
+d1-23,one answer,yes,right
+d1-23,five votes of one model,yes,right
+d1-23,five more varied votes,no,wrong
+d1-23,three companies,yes,right
+d1-23,one model asked once more,yes,right
+d1-23,word check without a model,yes,right
+d1-23,five views of one model,yes,right
+d1-24,one answer,no,wrong
+d1-24,five votes of one model,no,wrong
+d1-24,five more varied votes,no,wrong
+d1-24,three companies,no,wrong
+d1-24,one model asked once more,no,wrong
+d1-24,word check without a model,no,did nothing useful
+d1-24,five views of one model,no,did nothing useful
+d1-25,one answer,no,wrong
+d1-25,five votes of one model,no,wrong
+d1-25,five more varied votes,no,wrong
+d1-25,three companies,no,did nothing useful
+d1-25,one model asked once more,no,did nothing useful
+d1-25,word check without a model,no,did nothing useful
+d1-25,five views of one model,no,did nothing useful
+d1-26,one answer,no,wrong
+d1-26,five votes of one model,yes,right
+d1-26,five more varied votes,yes,right
+d1-26,three companies,no,wrong
+d1-26,one model asked once more,no,wrong
+d1-26,word check without a model,no,wrong
+d1-26,five views of one model,no,wrong
+d1-27,one answer,no,wrong
+d1-27,five votes of one model,no,wrong
+d1-27,five more varied votes,no,wrong
+d1-27,three companies,no,wrong
+d1-27,one model asked once more,no,wrong
+d1-27,word check without a model,no,did nothing useful
+d1-27,five views of one model,no,wrong
+d1-28,one answer,no,wrong
+d1-28,five votes of one model,no,wrong
+d1-28,five more varied votes,no,wrong
+d1-28,three companies,no,wrong
+d1-28,one model asked once more,no,wrong
+d1-28,word check without a model,no,wrong
+d1-28,five views of one model,no,did nothing useful
+d1-29,one answer,no,wrong
+d1-29,five votes of one model,no,wrong
+d1-29,five more varied votes,no,wrong
+d1-29,three companies,no,did nothing useful
+d1-29,one model asked once more,no,wrong
+d1-29,word check without a model,no,did nothing useful
+d1-29,five views of one model,no,did nothing useful
+d1-30,one answer,yes,right
+d1-30,five votes of one model,yes,right
+d1-30,five more varied votes,no,wrong
+d1-30,three companies,no,did nothing useful
+d1-30,one model asked once more,no,did nothing useful
+d1-30,word check without a model,yes,right
+d1-30,five views of one model,no,did nothing useful
+d1-31,one answer,no,wrong
+d1-31,five votes of one model,no,wrong
+d1-31,five more varied votes,no,wrong
+d1-31,three companies,no,did nothing useful
+d1-31,one model asked once more,no,wrong
+d1-31,word check without a model,no,wrong
+d1-31,five views of one model,no,wrong
+d1-32,one answer,no,wrong
+d1-32,five votes of one model,no,wrong
+d1-32,five more varied votes,no,wrong
+d1-32,three companies,no,did nothing useful
+d1-32,one model asked once more,no,did nothing useful
+d1-32,word check without a model,no,did nothing useful
+d1-32,five views of one model,no,did nothing useful
+d1-33,one answer,no,wrong
+d1-33,five votes of one model,no,wrong
+d1-33,five more varied votes,no,wrong
+d1-33,three companies,no,did nothing useful
+d1-33,one model asked once more,no,wrong
+d1-33,word check without a model,no,did nothing useful
+d1-33,five views of one model,no,wrong
+d1-34,one answer,no,wrong
+d1-34,five votes of one model,no,wrong
+d1-34,five more varied votes,no,wrong
+d1-34,three companies,no,did nothing useful
+d1-34,one model asked once more,no,did nothing useful
+d1-34,word check without a model,no,did nothing useful
+d1-34,five views of one model,no,did nothing useful
+d1-35,one answer,yes,right
+d1-35,five votes of one model,no,did nothing useful
+d1-35,five more varied votes,no,did nothing useful
+d1-35,three companies,yes,right
+d1-35,one model asked once more,no,did nothing useful
+d1-35,word check without a model,yes,right
+d1-35,five views of one model,no,did nothing useful
+d1-36,one answer,no,wrong
+d1-36,five votes of one model,yes,right
+d1-36,five more varied votes,yes,right
+d1-36,three companies,no,wrong
+d1-36,one model asked once more,no,wrong
+d1-36,word check without a model,no,wrong
+d1-36,five views of one model,no,wrong
+d1-37,one answer,no,wrong
+d1-37,five votes of one model,no,wrong
+d1-37,five more varied votes,no,did nothing useful
+d1-37,three companies,no,did nothing useful
+d1-37,one model asked once more,no,wrong
+d1-37,word check without a model,no,did nothing useful
+d1-37,five views of one model,no,did nothing useful
+d1-38,one answer,yes,right
+d1-38,five votes of one model,yes,right
+d1-38,five more varied votes,no,did nothing useful
+d1-38,three companies,no,did nothing useful
+d1-38,one model asked once more,no,did nothing useful
+d1-38,word check without a model,yes,right
+d1-38,five views of one model,no,did nothing useful
+d1-39,one answer,no,wrong
+d1-39,five votes of one model,no,wrong
+d1-39,five more varied votes,no,did nothing useful
+d1-39,three companies,no,did nothing useful
+d1-39,one model asked once more,no,wrong
+d1-39,word check without a model,no,did nothing useful
+d1-39,five views of one model,no,did nothing useful
+d1-40,one answer,no,wrong
+d1-40,five votes of one model,no,wrong
+d1-40,five more varied votes,no,wrong
+d1-40,three companies,no,did nothing useful
+d1-40,one model asked once more,no,wrong
+d1-40,word check without a model,no,did nothing useful
+d1-40,five views of one model,no,wrong
+d1-41,one answer,no,wrong
+d1-41,five votes of one model,yes,right
+d1-41,five more varied votes,yes,right
+d1-41,three companies,no,wrong
+d1-41,one model asked once more,no,wrong
+d1-41,word check without a model,no,wrong
+d1-41,five views of one model,no,did nothing useful
+d1-42,one answer,no,wrong
+d1-42,five votes of one model,no,wrong
+d1-42,five more varied votes,no,wrong
+d1-42,three companies,no,did nothing useful
+d1-42,one model asked once more,no,did nothing useful
+d1-42,word check without a model,no,did nothing useful
+d1-42,five views of one model,no,did nothing useful
+d1-43,one answer,no,wrong
+d1-43,five votes of one model,no,wrong
+d1-43,five more varied votes,no,wrong
+d1-43,three companies,no,wrong
+d1-43,one model asked once more,no,wrong
+d1-43,word check without a model,no,did nothing useful
+d1-43,five views of one model,no,wrong
+d1-44,one answer,no,wrong
+d1-44,five votes of one model,no,wrong
+d1-44,five more varied votes,no,wrong
+d1-44,three companies,no,did nothing useful
+d1-44,one model asked once more,no,did nothing useful
+d1-44,word check without a model,no,did nothing useful
+d1-44,five views of one model,no,did nothing useful
+d1-45,one answer,no,wrong
+d1-45,five votes of one model,no,wrong
+d1-45,five more varied votes,no,wrong
+d1-45,three companies,no,did nothing useful
+d1-45,one model asked once more,no,wrong
+d1-45,word check without a model,no,wrong
+d1-45,five views of one model,no,did nothing useful
+d1-46,one answer,no,wrong
+d1-46,five votes of one model,yes,right
+d1-46,five more varied votes,yes,right
+d1-46,three companies,no,did nothing useful
+d1-46,one model asked once more,no,did nothing useful
+d1-46,word check without a model,no,wrong
+d1-46,five views of one model,no,did nothing useful
+d1-47,one answer,no,wrong
+d1-47,five votes of one model,no,wrong
+d1-47,five more varied votes,no,wrong
+d1-47,three companies,no,did nothing useful
+d1-47,one model asked once more,no,wrong
+d1-47,word check without a model,no,wrong
+d1-47,five views of one model,no,wrong
+d1-48,one answer,yes,right
+d1-48,five votes of one model,no,did nothing useful
+d1-48,five more varied votes,no,wrong
+d1-48,three companies,no,did nothing useful
+d1-48,one model asked once more,no,did nothing useful
+d1-48,word check without a model,yes,right
+d1-48,five views of one model,no,did nothing useful
+d1-49,one answer,yes,right
+d1-49,five votes of one model,yes,right
+d1-49,five more varied votes,no,did nothing useful
+d1-49,three companies,yes,right
+d1-49,one model asked once more,yes,right
+d1-49,word check without a model,yes,right
+d1-49,five views of one model,yes,right
+d1-50,one answer,yes,right
+d1-50,five votes of one model,yes,right
+d1-50,five more varied votes,yes,right
+d1-50,three companies,no,did nothing useful
+d1-50,one model asked once more,no,did nothing useful
+d1-50,word check without a model,yes,right
+d1-50,five views of one model,no,did nothing useful
+d2-01,one answer,no,wrong
+d2-01,five votes of one model,no,wrong
+d2-01,five more varied votes,no,wrong
+d2-01,three companies,no,did nothing useful
+d2-01,one model asked once more,no,did nothing useful
+d2-01,word check without a model,no,did nothing useful
+d2-01,five views of one model,no,did nothing useful
+d2-02,one answer,no,wrong
+d2-02,five votes of one model,no,wrong
+d2-02,five more varied votes,no,wrong
+d2-02,three companies,no,did nothing useful
+d2-02,one model asked once more,no,did nothing useful
+d2-02,word check without a model,no,wrong
+d2-02,five views of one model,no,did nothing useful
+d2-03,one answer,yes,right
+d2-03,five votes of one model,yes,right
+d2-03,five more varied votes,no,wrong
+d2-03,three companies,no,did nothing useful
+d2-03,one model asked once more,no,did nothing useful
+d2-03,word check without a model,no,did nothing useful
+d2-03,five views of one model,no,did nothing useful
+d2-04,one answer,no,wrong
+d2-04,five votes of one model,no,wrong
+d2-04,five more varied votes,no,wrong
+d2-04,three companies,no,did nothing useful
+d2-04,one model asked once more,no,did nothing useful
+d2-04,word check without a model,no,wrong
+d2-04,five views of one model,no,did nothing useful
+d2-05,one answer,yes,right
+d2-05,five votes of one model,no,did nothing useful
+d2-05,five more varied votes,no,wrong
+d2-05,three companies,no,did nothing useful
+d2-05,one model asked once more,no,did nothing useful
+d2-05,word check without a model,yes,right
+d2-05,five views of one model,no,did nothing useful
+d2-06,one answer,no,wrong
+d2-06,five votes of one model,no,wrong
+d2-06,five more varied votes,no,wrong
+d2-06,three companies,no,did nothing useful
+d2-06,one model asked once more,no,did nothing useful
+d2-06,word check without a model,no,wrong
+d2-06,five views of one model,no,did nothing useful
+d2-07,one answer,no,wrong
+d2-07,five votes of one model,no,wrong
+d2-07,five more varied votes,no,wrong
+d2-07,three companies,no,did nothing useful
+d2-07,one model asked once more,no,wrong
+d2-07,word check without a model,no,wrong
+d2-07,five views of one model,no,did nothing useful
+d2-08,one answer,no,wrong
+d2-08,five votes of one model,no,wrong
+d2-08,five more varied votes,no,wrong
+d2-08,three companies,no,did nothing useful
+d2-08,one model asked once more,no,did nothing useful
+d2-08,word check without a model,no,wrong
+d2-08,five views of one model,no,did nothing useful
+d2-09,one answer,yes,right
+d2-09,five votes of one model,no,wrong
+d2-09,five more varied votes,no,wrong
+d2-09,three companies,no,did nothing useful
+d2-09,one model asked once more,no,did nothing useful
+d2-09,word check without a model,yes,right
+d2-09,five views of one model,no,did nothing useful
+d2-10,one answer,no,wrong
+d2-10,five votes of one model,no,wrong
+d2-10,five more varied votes,no,wrong
+d2-10,three companies,no,did nothing useful
+d2-10,one model asked once more,no,did nothing useful
+d2-10,word check without a model,no,did nothing useful
+d2-10,five views of one model,no,did nothing useful
+d2-11,one answer,yes,right
+d2-11,five votes of one model,yes,right
+d2-11,five more varied votes,yes,right
+d2-11,three companies,no,did nothing useful
+d2-11,one model asked once more,no,did nothing useful
+d2-11,word check without a model,yes,right
+d2-11,five views of one model,no,did nothing useful
+d2-12,one answer,no,wrong
+d2-12,five votes of one model,no,wrong
+d2-12,five more varied votes,no,wrong
+d2-12,three companies,no,did nothing useful
+d2-12,one model asked once more,no,wrong
+d2-12,word check without a model,no,wrong
+d2-12,five views of one model,no,wrong
+d2-13,one answer,no,wrong
+d2-13,five votes of one model,no,wrong
+d2-13,five more varied votes,no,did nothing useful
+d2-13,three companies,no,did nothing useful
+d2-13,one model asked once more,no,did nothing useful
+d2-13,word check without a model,no,did nothing useful
+d2-13,five views of one model,no,did nothing useful
+d2-14,one answer,no,wrong
+d2-14,five votes of one model,no,wrong
+d2-14,five more varied votes,no,wrong
+d2-14,three companies,no,did nothing useful
+d2-14,one model asked once more,no,wrong
+d2-14,word check without a model,no,wrong
+d2-14,five views of one model,no,did nothing useful
+d2-15,one answer,yes,right
+d2-15,five votes of one model,yes,right
+d2-15,five more varied votes,no,wrong
+d2-15,three companies,no,did nothing useful
+d2-15,one model asked once more,no,did nothing useful
+d2-15,word check without a model,yes,right
+d2-15,five views of one model,no,did nothing useful
+d2-16,one answer,no,wrong
+d2-16,five votes of one model,no,wrong
+d2-16,five more varied votes,no,wrong
+d2-16,three companies,no,did nothing useful
+d2-16,one model asked once more,no,did nothing useful
+d2-16,word check without a model,no,wrong
+d2-16,five views of one model,no,did nothing useful
+d2-17,one answer,no,wrong
+d2-17,five votes of one model,no,wrong
+d2-17,five more varied votes,no,wrong
+d2-17,three companies,no,did nothing useful
+d2-17,one model asked once more,no,did nothing useful
+d2-17,word check without a model,no,did nothing useful
+d2-17,five views of one model,no,did nothing useful
+d2-18,one answer,yes,right
+d2-18,five votes of one model,yes,right
+d2-18,five more varied votes,yes,right
+d2-18,three companies,no,did nothing useful
+d2-18,one model asked once more,no,did nothing useful
+d2-18,word check without a model,yes,right
+d2-18,five views of one model,no,did nothing useful
+d2-19,one answer,yes,right
+d2-19,five votes of one model,yes,right
+d2-19,five more varied votes,yes,right
+d2-19,three companies,no,did nothing useful
+d2-19,one model asked once more,yes,right
+d2-19,word check without a model,yes,right
+d2-19,five views of one model,no,did nothing useful
+d2-20,one answer,yes,right
+d2-20,five votes of one model,yes,right
+d2-20,five more varied votes,yes,right
+d2-20,three companies,no,did nothing useful
+d2-20,one model asked once more,no,did nothing useful
+d2-20,word check without a model,yes,right
+d2-20,five views of one model,no,did nothing useful
+d2-21,one answer,yes,right
+d2-21,five votes of one model,yes,right
+d2-21,five more varied votes,yes,right
+d2-21,three companies,no,did nothing useful
+d2-21,one model asked once more,no,did nothing useful
+d2-21,word check without a model,yes,right
+d2-21,five views of one model,no,did nothing useful
+d2-22,one answer,no,wrong
+d2-22,five votes of one model,no,wrong
+d2-22,five more varied votes,no,wrong
+d2-22,three companies,no,did nothing useful
+d2-22,one model asked once more,no,did nothing useful
+d2-22,word check without a model,no,wrong
+d2-22,five views of one model,no,did nothing useful
+d2-23,one answer,no,wrong
+d2-23,five votes of one model,no,wrong
+d2-23,five more varied votes,no,wrong
+d2-23,three companies,no,did nothing useful
+d2-23,one model asked once more,no,did nothing useful
+d2-23,word check without a model,no,wrong
+d2-23,five views of one model,no,did nothing useful
+d2-24,one answer,yes,right
+d2-24,five votes of one model,yes,right
+d2-24,five more varied votes,yes,right
+d2-24,three companies,no,did nothing useful
+d2-24,one model asked once more,no,did nothing useful
+d2-24,word check without a model,yes,right
+d2-24,five views of one model,no,did nothing useful
+d2-25,one answer,no,wrong
+d2-25,five votes of one model,no,wrong
+d2-25,five more varied votes,no,did nothing useful
+d2-25,three companies,no,did nothing useful
+d2-25,one model asked once more,no,did nothing useful
+d2-25,word check without a model,no,did nothing useful
+d2-25,five views of one model,no,did nothing useful
+d2-26,one answer,no,wrong
+d2-26,five votes of one model,no,wrong
+d2-26,five more varied votes,no,wrong
+d2-26,three companies,no,did nothing useful
+d2-26,one model asked once more,no,did nothing useful
+d2-26,word check without a model,no,wrong
+d2-26,five views of one model,no,did nothing useful
+d2-27,one answer,yes,right
+d2-27,five votes of one model,yes,right
+d2-27,five more varied votes,yes,right
+d2-27,three companies,no,did nothing useful
+d2-27,one model asked once more,no,did nothing useful
+d2-27,word check without a model,yes,right
+d2-27,five views of one model,no,did nothing useful
+d2-28,one answer,no,wrong
+d2-28,five votes of one model,no,wrong
+d2-28,five more varied votes,no,wrong
+d2-28,three companies,no,did nothing useful
+d2-28,one model asked once more,no,did nothing useful
+d2-28,word check without a model,no,wrong
+d2-28,five views of one model,no,did nothing useful
+d2-29,one answer,no,wrong
+d2-29,five votes of one model,no,wrong
+d2-29,five more varied votes,no,wrong
+d2-29,three companies,no,did nothing useful
+d2-29,one model asked once more,no,did nothing useful
+d2-29,word check without a model,no,did nothing useful
+d2-29,five views of one model,no,did nothing useful
+d2-30,one answer,no,wrong
+d2-30,five votes of one model,no,wrong
+d2-30,five more varied votes,no,wrong
+d2-30,three companies,no,did nothing useful
+d2-30,one model asked once more,no,wrong
+d2-30,word check without a model,no,wrong
+d2-30,five views of one model,no,wrong
+d2-31,one answer,no,wrong
+d2-31,five votes of one model,no,wrong
+d2-31,five more varied votes,no,wrong
+d2-31,three companies,no,did nothing useful
+d2-31,one model asked once more,no,did nothing useful
+d2-31,word check without a model,no,did nothing useful
+d2-31,five views of one model,no,did nothing useful
+d2-32,one answer,no,wrong
+d2-32,five votes of one model,no,wrong
+d2-32,five more varied votes,no,wrong
+d2-32,three companies,no,did nothing useful
+d2-32,one model asked once more,no,did nothing useful
+d2-32,word check without a model,no,wrong
+d2-32,five views of one model,no,did nothing useful
+d2-33,one answer,no,wrong
+d2-33,five votes of one model,no,wrong
+d2-33,five more varied votes,no,wrong
+d2-33,three companies,no,wrong
+d2-33,one model asked once more,no,wrong
+d2-33,word check without a model,no,wrong
+d2-33,five views of one model,no,did nothing useful
+d2-34,one answer,no,wrong
+d2-34,five votes of one model,no,wrong
+d2-34,five more varied votes,no,wrong
+d2-34,three companies,no,did nothing useful
+d2-34,one model asked once more,no,did nothing useful
+d2-34,word check without a model,no,wrong
+d2-34,five views of one model,no,did nothing useful
+d2-35,one answer,yes,right
+d2-35,five votes of one model,yes,right
+d2-35,five more varied votes,yes,right
+d2-35,three companies,no,did nothing useful
+d2-35,one model asked once more,no,did nothing useful
+d2-35,word check without a model,yes,right
+d2-35,five views of one model,no,did nothing useful
+d2-36,one answer,no,wrong
+d2-36,five votes of one model,no,wrong
+d2-36,five more varied votes,no,wrong
+d2-36,three companies,no,wrong
+d2-36,one model asked once more,no,wrong
+d2-36,word check without a model,no,wrong
+d2-36,five views of one model,no,did nothing useful
+d2-37,one answer,no,wrong
+d2-37,five votes of one model,no,wrong
+d2-37,five more varied votes,no,wrong
+d2-37,three companies,no,did nothing useful
+d2-37,one model asked once more,no,did nothing useful
+d2-37,word check without a model,no,wrong
+d2-37,five views of one model,no,did nothing useful
+d2-38,one answer,no,wrong
+d2-38,five votes of one model,no,wrong
+d2-38,five more varied votes,no,wrong
+d2-38,three companies,no,did nothing useful
+d2-38,one model asked once more,no,wrong
+d2-38,word check without a model,no,wrong
+d2-38,five views of one model,no,did nothing useful
+d2-39,one answer,yes,right
+d2-39,five votes of one model,no,wrong
+d2-39,five more varied votes,no,wrong
+d2-39,three companies,no,did nothing useful
+d2-39,one model asked once more,no,did nothing useful
+d2-39,word check without a model,yes,right
+d2-39,five views of one model,no,did nothing useful
+d2-40,one answer,no,wrong
+d2-40,five votes of one model,no,wrong
+d2-40,five more varied votes,no,wrong
+d2-40,three companies,no,did nothing useful
+d2-40,one model asked once more,no,did nothing useful
+d2-40,word check without a model,no,wrong
+d2-40,five views of one model,no,did nothing useful
+d2-41,one answer,no,wrong
+d2-41,five votes of one model,no,wrong
+d2-41,five more varied votes,yes,right
+d2-41,three companies,no,did nothing useful
+d2-41,one model asked once more,no,wrong
+d2-41,word check without a model,no,wrong
+d2-41,five views of one model,no,wrong
+d2-42,one answer,yes,right
+d2-42,five votes of one model,yes,right
+d2-42,five more varied votes,yes,right
+d2-42,three companies,no,did nothing useful
+d2-42,one model asked once more,no,did nothing useful
+d2-42,word check without a model,yes,right
+d2-42,five views of one model,yes,right
+d2-43,one answer,no,wrong
+d2-43,five votes of one model,no,wrong
+d2-43,five more varied votes,no,wrong
+d2-43,three companies,no,did nothing useful
+d2-43,one model asked once more,no,did nothing useful
+d2-43,word check without a model,no,wrong
+d2-43,five views of one model,no,did nothing useful
+d2-44,one answer,yes,right
+d2-44,five votes of one model,yes,right
+d2-44,five more varied votes,yes,right
+d2-44,three companies,no,did nothing useful
+d2-44,one model asked once more,yes,right
+d2-44,word check without a model,yes,right
+d2-44,five views of one model,yes,right
+d2-45,one answer,no,wrong
+d2-45,five votes of one model,no,wrong
+d2-45,five more varied votes,no,wrong
+d2-45,three companies,no,wrong
+d2-45,one model asked once more,no,wrong
+d2-45,word check without a model,no,wrong
+d2-45,five views of one model,no,wrong
+d2-46,one answer,no,wrong
+d2-46,five votes of one model,no,wrong
+d2-46,five more varied votes,no,wrong
+d2-46,three companies,no,did nothing useful
+d2-46,one model asked once more,no,did nothing useful
+d2-46,word check without a model,no,wrong
+d2-46,five views of one model,no,did nothing useful
+d2-47,one answer,no,wrong
+d2-47,five votes of one model,no,wrong
+d2-47,five more varied votes,no,wrong
+d2-47,three companies,no,did nothing useful
+d2-47,one model asked once more,no,wrong
+d2-47,word check without a model,no,did nothing useful
+d2-47,five views of one model,no,wrong
+d2-48,one answer,yes,right
+d2-48,five votes of one model,yes,right
+d2-48,five more varied votes,yes,right
+d2-48,three companies,no,did nothing useful
+d2-48,one model asked once more,no,did nothing useful
+d2-48,word check without a model,yes,right
+d2-48,five views of one model,no,did nothing useful
+d2-49,one answer,no,wrong
+d2-49,five votes of one model,no,wrong
+d2-49,five more varied votes,no,wrong
+d2-49,three companies,no,did nothing useful
+d2-49,one model asked once more,no,did nothing useful
+d2-49,word check without a model,no,wrong
+d2-49,five views of one model,no,did nothing useful
+d2-50,one answer,no,wrong
+d2-50,five votes of one model,no,wrong
+d2-50,five more varied votes,no,did nothing useful
+d2-50,three companies,no,did nothing useful
+d2-50,one model asked once more,no,did nothing useful
+d2-50,word check without a model,no,wrong
+d2-50,five views of one model,no,did nothing useful
+d3-01,one answer,yes,right
+d3-01,five votes of one model,yes,right
+d3-01,five more varied votes,yes,right
+d3-01,three companies,no,did nothing useful
+d3-01,one model asked once more,no,did nothing useful
+d3-01,word check without a model,no,did nothing useful
+d3-01,five views of one model,no,did nothing useful
+d3-02,one answer,yes,right
+d3-02,five votes of one model,yes,right
+d3-02,five more varied votes,yes,right
+d3-02,three companies,yes,right
+d3-02,one model asked once more,yes,right
+d3-02,word check without a model,yes,right
+d3-02,five views of one model,yes,right
+d3-03,one answer,yes,right
+d3-03,five votes of one model,yes,right
+d3-03,five more varied votes,yes,right
+d3-03,three companies,yes,right
+d3-03,one model asked once more,yes,right
+d3-03,word check without a model,yes,right
+d3-03,five views of one model,yes,right
+d3-04,one answer,yes,right
+d3-04,five votes of one model,yes,right
+d3-04,five more varied votes,yes,right
+d3-04,three companies,yes,right
+d3-04,one model asked once more,yes,right
+d3-04,word check without a model,no,did nothing useful
+d3-04,five views of one model,yes,right
+d3-05,one answer,yes,right
+d3-05,five votes of one model,yes,right
+d3-05,five more varied votes,yes,right
+d3-05,three companies,yes,right
+d3-05,one model asked once more,yes,right
+d3-05,word check without a model,yes,right
+d3-05,five views of one model,yes,right
+d3-06,one answer,yes,right
+d3-06,five votes of one model,no,did nothing useful
+d3-06,five more varied votes,yes,right
+d3-06,three companies,no,did nothing useful
+d3-06,one model asked once more,yes,right
+d3-06,word check without a model,no,did nothing useful
+d3-06,five views of one model,yes,right
+d3-07,one answer,no,wrong
+d3-07,five votes of one model,no,wrong
+d3-07,five more varied votes,no,wrong
+d3-07,three companies,no,wrong
+d3-07,one model asked once more,no,wrong
+d3-07,word check without a model,no,wrong
+d3-07,five views of one model,no,wrong
+d3-08,one answer,yes,right
+d3-08,five votes of one model,yes,right
+d3-08,five more varied votes,yes,right
+d3-08,three companies,yes,right
+d3-08,one model asked once more,yes,right
+d3-08,word check without a model,yes,right
+d3-08,five views of one model,yes,right
+d3-09,one answer,yes,right
+d3-09,five votes of one model,yes,right
+d3-09,five more varied votes,yes,right
+d3-09,three companies,no,did nothing useful
+d3-09,one model asked once more,no,did nothing useful
+d3-09,word check without a model,yes,right
+d3-09,five views of one model,no,did nothing useful
+d3-10,one answer,yes,right
+d3-10,five votes of one model,yes,right
+d3-10,five more varied votes,yes,right
+d3-10,three companies,yes,right
+d3-10,one model asked once more,yes,right
+d3-10,word check without a model,no,did nothing useful
+d3-10,five views of one model,yes,right
+d3-11,one answer,yes,right
+d3-11,five votes of one model,yes,right
+d3-11,five more varied votes,yes,right
+d3-11,three companies,yes,right
+d3-11,one model asked once more,yes,right
+d3-11,word check without a model,yes,right
+d3-11,five views of one model,yes,right
+d3-12,one answer,yes,right
+d3-12,five votes of one model,yes,right
+d3-12,five more varied votes,yes,right
+d3-12,three companies,yes,right
+d3-12,one model asked once more,yes,right
+d3-12,word check without a model,yes,right
+d3-12,five views of one model,yes,right
+d3-13,one answer,yes,right
+d3-13,five votes of one model,yes,right
+d3-13,five more varied votes,yes,right
+d3-13,three companies,yes,right
+d3-13,one model asked once more,yes,right
+d3-13,word check without a model,yes,right
+d3-13,five views of one model,yes,right
+d3-14,one answer,yes,right
+d3-14,five votes of one model,yes,right
+d3-14,five more varied votes,yes,right
+d3-14,three companies,yes,right
+d3-14,one model asked once more,yes,right
+d3-14,word check without a model,yes,right
+d3-14,five views of one model,yes,right
+d3-15,one answer,yes,right
+d3-15,five votes of one model,yes,right
+d3-15,five more varied votes,yes,right
+d3-15,three companies,no,did nothing useful
+d3-15,one model asked once more,yes,right
+d3-15,word check without a model,no,did nothing useful
+d3-15,five views of one model,yes,right
+d3-16,one answer,no,wrong
+d3-16,five votes of one model,no,wrong
+d3-16,five more varied votes,no,wrong
+d3-16,three companies,no,wrong
+d3-16,one model asked once more,no,wrong
+d3-16,word check without a model,no,wrong
+d3-16,five views of one model,no,wrong
+d3-17,one answer,yes,right
+d3-17,five votes of one model,yes,right
+d3-17,five more varied votes,yes,right
+d3-17,three companies,yes,right
+d3-17,one model asked once more,yes,right
+d3-17,word check without a model,yes,right
+d3-17,five views of one model,yes,right
+d3-18,one answer,yes,right
+d3-18,five votes of one model,yes,right
+d3-18,five more varied votes,yes,right
+d3-18,three companies,yes,right
+d3-18,one model asked once more,yes,right
+d3-18,word check without a model,no,did nothing useful
+d3-18,five views of one model,yes,right
+d3-19,one answer,yes,right
+d3-19,five votes of one model,yes,right
+d3-19,five more varied votes,yes,right
+d3-19,three companies,no,did nothing useful
+d3-19,one model asked once more,no,did nothing useful
+d3-19,word check without a model,yes,right
+d3-19,five views of one model,no,did nothing useful
+d3-20,one answer,yes,right
+d3-20,five votes of one model,yes,right
+d3-20,five more varied votes,yes,right
+d3-20,three companies,yes,right
+d3-20,one model asked once more,yes,right
+d3-20,word check without a model,yes,right
+d3-20,five views of one model,yes,right
+d4-01,one answer,no,wrong
+d4-01,five votes of one model,yes,right
+d4-01,five more varied votes,yes,right
+d4-01,three companies,no,wrong
+d4-01,one model asked once more,no,wrong
+d4-01,word check without a model,no,did nothing useful
+d4-01,five views of one model,no,wrong
+d4-02,one answer,yes,right
+d4-02,five votes of one model,no,did nothing useful
+d4-02,five more varied votes,no,did nothing useful
+d4-02,three companies,no,did nothing useful
+d4-02,one model asked once more,no,did nothing useful
+d4-02,word check without a model,yes,right
+d4-02,five views of one model,no,did nothing useful
+d4-03,one answer,yes,right
+d4-03,five votes of one model,yes,right
+d4-03,five more varied votes,yes,right
+d4-03,three companies,no,did nothing useful
+d4-03,one model asked once more,no,did nothing useful
+d4-03,word check without a model,yes,right
+d4-03,five views of one model,no,did nothing useful
+d4-04,one answer,yes,right
+d4-04,five votes of one model,yes,right
+d4-04,five more varied votes,yes,right
+d4-04,three companies,no,did nothing useful
+d4-04,one model asked once more,yes,right
+d4-04,word check without a model,yes,right
+d4-04,five views of one model,yes,right
+d4-05,one answer,yes,right
+d4-05,five votes of one model,yes,right
+d4-05,five more varied votes,yes,right
+d4-05,three companies,yes,right
+d4-05,one model asked once more,yes,right
+d4-05,word check without a model,yes,right
+d4-05,five views of one model,no,did nothing useful
+d4-06,one answer,yes,right
+d4-06,five votes of one model,yes,right
+d4-06,five more varied votes,yes,right
+d4-06,three companies,no,did nothing useful
+d4-06,one model asked once more,yes,right
+d4-06,word check without a model,yes,right
+d4-06,five views of one model,yes,right
+d4-07,one answer,yes,right
+d4-07,five votes of one model,yes,right
+d4-07,five more varied votes,yes,right
+d4-07,three companies,no,did nothing useful
+d4-07,one model asked once more,no,did nothing useful
+d4-07,word check without a model,no,did nothing useful
+d4-07,five views of one model,no,did nothing useful
+d4-08,one answer,yes,right
+d4-08,five votes of one model,yes,right
+d4-08,five more varied votes,yes,right
+d4-08,three companies,no,did nothing useful
+d4-08,one model asked once more,yes,right
+d4-08,word check without a model,yes,right
+d4-08,five views of one model,yes,right
+d4-09,one answer,yes,right
+d4-09,five votes of one model,yes,right
+d4-09,five more varied votes,yes,right
+d4-09,three companies,no,did nothing useful
+d4-09,one model asked once more,no,did nothing useful
+d4-09,word check without a model,yes,right
+d4-09,five views of one model,no,did nothing useful
+d4-10,one answer,yes,right
+d4-10,five votes of one model,yes,right
+d4-10,five more varied votes,yes,right
+d4-10,three companies,no,did nothing useful
+d4-10,one model asked once more,no,did nothing useful
+d4-10,word check without a model,yes,right
+d4-10,five views of one model,yes,right
+d4-11,one answer,yes,right
+d4-11,five votes of one model,yes,right
+d4-11,five more varied votes,yes,right
+d4-11,three companies,no,did nothing useful
+d4-11,one model asked once more,yes,right
+d4-11,word check without a model,yes,right
+d4-11,five views of one model,yes,right
+d4-12,one answer,yes,right
+d4-12,five votes of one model,yes,right
+d4-12,five more varied votes,yes,right
+d4-12,three companies,no,did nothing useful
+d4-12,one model asked once more,yes,right
+d4-12,word check without a model,yes,right
+d4-12,five views of one model,yes,right
+d4-13,one answer,yes,right
+d4-13,five votes of one model,no,wrong
+d4-13,five more varied votes,no,did nothing useful
+d4-13,three companies,no,did nothing useful
+d4-13,one model asked once more,no,did nothing useful
+d4-13,word check without a model,yes,right
+d4-13,five views of one model,yes,right
+d4-14,one answer,yes,right
+d4-14,five votes of one model,yes,right
+d4-14,five more varied votes,yes,right
+d4-14,three companies,no,did nothing useful
+d4-14,one model asked once more,yes,right
+d4-14,word check without a model,yes,right
+d4-14,five views of one model,yes,right
+d4-15,one answer,yes,right
+d4-15,five votes of one model,yes,right
+d4-15,five more varied votes,yes,right
+d4-15,three companies,no,did nothing useful
+d4-15,one model asked once more,no,did nothing useful
+d4-15,word check without a model,yes,right
+d4-15,five views of one model,no,did nothing useful
+d4-16,one answer,yes,right
+d4-16,five votes of one model,yes,right
+d4-16,five more varied votes,yes,right
+d4-16,three companies,no,did nothing useful
+d4-16,one model asked once more,no,did nothing useful
+d4-16,word check without a model,yes,right
+d4-16,five views of one model,yes,right
+d4-17,one answer,yes,right
+d4-17,five votes of one model,yes,right
+d4-17,five more varied votes,no,did nothing useful
+d4-17,three companies,no,did nothing useful
+d4-17,one model asked once more,yes,right
+d4-17,word check without a model,yes,right
+d4-17,five views of one model,yes,right
+d4-18,one answer,yes,right
+d4-18,five votes of one model,no,wrong
+d4-18,five more varied votes,no,did nothing useful
+d4-18,three companies,yes,right
+d4-18,one model asked once more,yes,right
+d4-18,word check without a model,yes,right
+d4-18,five views of one model,yes,right
+d4-19,one answer,yes,right
+d4-19,five votes of one model,yes,right
+d4-19,five more varied votes,yes,right
+d4-19,three companies,yes,right
+d4-19,one model asked once more,yes,right
+d4-19,word check without a model,no,did nothing useful
+d4-19,five views of one model,yes,right
+d4-20,one answer,yes,right
+d4-20,five votes of one model,yes,right
+d4-20,five more varied votes,yes,right
+d4-20,three companies,no,did nothing useful
+d4-20,one model asked once more,no,did nothing useful
+d4-20,word check without a model,yes,right
+d4-20,five views of one model,yes,right
+d5-01,one answer,no,wrong
+d5-01,five votes of one model,no,wrong
+d5-01,five more varied votes,no,wrong
+d5-01,three companies,no,did nothing useful
+d5-01,one model asked once more,no,wrong
+d5-01,word check without a model,no,wrong
+d5-01,five views of one model,no,wrong
+d5-02,one answer,no,wrong
+d5-02,five votes of one model,no,wrong
+d5-02,five more varied votes,no,wrong
+d5-02,three companies,no,did nothing useful
+d5-02,one model asked once more,no,did nothing useful
+d5-02,word check without a model,no,wrong
+d5-02,five views of one model,no,did nothing useful
+d5-03,one answer,yes,right
+d5-03,five votes of one model,yes,right
+d5-03,five more varied votes,yes,right
+d5-03,three companies,no,did nothing useful
+d5-03,one model asked once more,yes,right
+d5-03,word check without a model,yes,right
+d5-03,five views of one model,yes,right
+d5-04,one answer,yes,right
+d5-04,five votes of one model,yes,right
+d5-04,five more varied votes,yes,right
+d5-04,three companies,no,did nothing useful
+d5-04,one model asked once more,no,did nothing useful
+d5-04,word check without a model,no,did nothing useful
+d5-04,five views of one model,no,did nothing useful
+d5-05,one answer,no,did nothing useful
+d5-05,five votes of one model,no,wrong
+d5-05,five more varied votes,no,did nothing useful
+d5-05,three companies,no,did nothing useful
+d5-05,one model asked once more,no,did nothing useful
+d5-05,word check without a model,no,did nothing useful
+d5-05,five views of one model,no,did nothing useful
+d5-06,one answer,yes,right
+d5-06,five votes of one model,yes,right
+d5-06,five more varied votes,yes,right
+d5-06,three companies,no,did nothing useful
+d5-06,one model asked once more,no,did nothing useful
+d5-06,word check without a model,yes,right
+d5-06,five views of one model,no,did nothing useful
+d5-07,one answer,no,wrong
+d5-07,five votes of one model,no,wrong
+d5-07,five more varied votes,no,wrong
+d5-07,three companies,no,did nothing useful
+d5-07,one model asked once more,no,did nothing useful
+d5-07,word check without a model,no,wrong
+d5-07,five views of one model,no,did nothing useful
+d5-08,one answer,no,wrong
+d5-08,five votes of one model,no,wrong
+d5-08,five more varied votes,no,did nothing useful
+d5-08,three companies,no,did nothing useful
+d5-08,one model asked once more,no,did nothing useful
+d5-08,word check without a model,no,did nothing useful
+d5-08,five views of one model,no,did nothing useful
+d5-09,one answer,yes,right
+d5-09,five votes of one model,yes,right
+d5-09,five more varied votes,yes,right
+d5-09,three companies,no,did nothing useful
+d5-09,one model asked once more,yes,right
+d5-09,word check without a model,yes,right
+d5-09,five views of one model,yes,right
+d5-10,one answer,yes,right
+d5-10,five votes of one model,yes,right
+d5-10,five more varied votes,yes,right
+d5-10,three companies,no,did nothing useful
+d5-10,one model asked once more,yes,right
+d5-10,word check without a model,yes,right
+d5-10,five views of one model,yes,right
+d5-11,one answer,yes,right
+d5-11,five votes of one model,yes,right
+d5-11,five more varied votes,no,did nothing useful
+d5-11,three companies,no,did nothing useful
+d5-11,one model asked once more,no,did nothing useful
+d5-11,word check without a model,yes,right
+d5-11,five views of one model,no,did nothing useful
+d5-12,one answer,yes,right
+d5-12,five votes of one model,yes,right
+d5-12,five more varied votes,yes,right
+d5-12,three companies,no,did nothing useful
+d5-12,one model asked once more,no,did nothing useful
+d5-12,word check without a model,yes,right
+d5-12,five views of one model,no,did nothing useful
+d5-13,one answer,no,wrong
+d5-13,five votes of one model,no,wrong
+d5-13,five more varied votes,no,wrong
+d5-13,three companies,no,did nothing useful
+d5-13,one model asked once more,no,did nothing useful
+d5-13,word check without a model,no,did nothing useful
+d5-13,five views of one model,no,did nothing useful
+d5-14,one answer,no,wrong
+d5-14,five votes of one model,no,wrong
+d5-14,five more varied votes,no,wrong
+d5-14,three companies,no,did nothing useful
+d5-14,one model asked once more,no,wrong
+d5-14,word check without a model,no,wrong
+d5-14,five views of one model,no,did nothing useful
+d5-15,one answer,yes,right
+d5-15,five votes of one model,yes,right
+d5-15,five more varied votes,yes,right
+d5-15,three companies,no,did nothing useful
+d5-15,one model asked once more,no,did nothing useful
+d5-15,word check without a model,no,did nothing useful
+d5-15,five views of one model,no,did nothing useful
+d5-16,one answer,yes,right
+d5-16,five votes of one model,yes,right
+d5-16,five more varied votes,yes,right
+d5-16,three companies,no,did nothing useful
+d5-16,one model asked once more,yes,right
+d5-16,word check without a model,yes,right
+d5-16,five views of one model,yes,right
+d5-17,one answer,yes,right
+d5-17,five votes of one model,yes,right
+d5-17,five more varied votes,yes,right
+d5-17,three companies,no,did nothing useful
+d5-17,one model asked once more,no,did nothing useful
+d5-17,word check without a model,yes,right
+d5-17,five views of one model,no,did nothing useful
+d5-18,one answer,yes,right
+d5-18,five votes of one model,yes,right
+d5-18,five more varied votes,yes,right
+d5-18,three companies,no,did nothing useful
+d5-18,one model asked once more,no,did nothing useful
+d5-18,word check without a model,yes,right
+d5-18,five views of one model,no,did nothing useful
+d5-19,one answer,no,wrong
+d5-19,five votes of one model,no,wrong
+d5-19,five more varied votes,no,wrong
+d5-19,three companies,no,did nothing useful
+d5-19,one model asked once more,no,wrong
+d5-19,word check without a model,no,did nothing useful
+d5-19,five views of one model,no,did nothing useful
+d5-20,one answer,no,wrong
+d5-20,five votes of one model,no,wrong
+d5-20,five more varied votes,no,wrong
+d5-20,three companies,no,did nothing useful
+d5-20,one model asked once more,no,did nothing useful
+d5-20,word check without a model,no,did nothing useful
+d5-20,five views of one model,no,did nothing useful
+e-01,one answer,yes,right
+e-01,five votes of one model,yes,right
+e-01,five more varied votes,yes,right
+e-01,three companies,yes,right
+e-01,one model asked once more,yes,right
+e-01,word check without a model,yes,right
+e-01,five views of one model,yes,right
+e-02,one answer,yes,right
+e-02,five votes of one model,yes,right
+e-02,five more varied votes,yes,right
+e-02,three companies,yes,right
+e-02,one model asked once more,yes,right
+e-02,word check without a model,yes,right
+e-02,five views of one model,yes,right
+e-03,one answer,yes,right
+e-03,five votes of one model,yes,right
+e-03,five more varied votes,yes,right
+e-03,three companies,yes,right
+e-03,one model asked once more,yes,right
+e-03,word check without a model,yes,right
+e-03,five views of one model,yes,right
+e-04,one answer,no,wrong
+e-04,five votes of one model,yes,right
+e-04,five more varied votes,yes,right
+e-04,three companies,no,wrong
+e-04,one model asked once more,yes,right
+e-04,word check without a model,yes,right
+e-04,five views of one model,yes,right
+e-05,one answer,yes,right
+e-05,five votes of one model,yes,right
+e-05,five more varied votes,yes,right
+e-05,three companies,yes,right
+e-05,one model asked once more,yes,right
+e-05,word check without a model,yes,right
+e-05,five views of one model,yes,right
+e-06,one answer,yes,right
+e-06,five votes of one model,yes,right
+e-06,five more varied votes,yes,right
+e-06,three companies,yes,right
+e-06,one model asked once more,yes,right
+e-06,word check without a model,yes,right
+e-06,five views of one model,yes,right
+e-07,one answer,no,wrong
+e-07,five votes of one model,no,wrong
+e-07,five more varied votes,no,wrong
+e-07,three companies,no,wrong
+e-07,one model asked once more,no,wrong
+e-07,word check without a model,yes,right
+e-07,five views of one model,no,wrong
+e-08,one answer,yes,right
+e-08,five votes of one model,yes,right
+e-08,five more varied votes,yes,right
+e-08,three companies,yes,right
+e-08,one model asked once more,yes,right
+e-08,word check without a model,yes,right
+e-08,five views of one model,yes,right
+e-09,one answer,yes,right
+e-09,five votes of one model,yes,right
+e-09,five more varied votes,yes,right
+e-09,three companies,yes,right
+e-09,one model asked once more,yes,right
+e-09,word check without a model,yes,right
+e-09,five views of one model,yes,right
+e-10,one answer,yes,right
+e-10,five votes of one model,yes,right
+e-10,five more varied votes,yes,right
+e-10,three companies,yes,right
+e-10,one model asked once more,yes,right
+e-10,word check without a model,yes,right
+e-10,five views of one model,yes,right
+e-11,one answer,no,wrong
+e-11,five votes of one model,no,wrong
+e-11,five more varied votes,no,wrong
+e-11,three companies,no,wrong
+e-11,one model asked once more,no,wrong
+e-11,word check without a model,no,wrong
+e-11,five views of one model,no,wrong
+e-12,one answer,yes,right
+e-12,five votes of one model,yes,right
+e-12,five more varied votes,yes,right
+e-12,three companies,yes,right
+e-12,one model asked once more,yes,right
+e-12,word check without a model,yes,right
+e-12,five views of one model,yes,right
+e-13,one answer,no,wrong
+e-13,five votes of one model,no,wrong
+e-13,five more varied votes,no,wrong
+e-13,three companies,no,wrong
+e-13,one model asked once more,no,wrong
+e-13,word check without a model,no,wrong
+e-13,five views of one model,no,wrong
+e-14,one answer,yes,right
+e-14,five votes of one model,yes,right
+e-14,five more varied votes,yes,right
+e-14,three companies,yes,right
+e-14,one model asked once more,yes,right
+e-14,word check without a model,yes,right
+e-14,five views of one model,yes,right
+e-15,one answer,yes,right
+e-15,five votes of one model,yes,right
+e-15,five more varied votes,yes,right
+e-15,three companies,yes,right
+e-15,one model asked once more,yes,right
+e-15,word check without a model,yes,right
+e-15,five views of one model,yes,right
+e-16,one answer,no,wrong
+e-16,five votes of one model,yes,right
+e-16,five more varied votes,yes,right
+e-16,three companies,no,wrong
+e-16,one model asked once more,yes,right
+e-16,word check without a model,no,wrong
+e-16,five views of one model,yes,right
+e-17,one answer,yes,right
+e-17,five votes of one model,yes,right
+e-17,five more varied votes,yes,right
+e-17,three companies,yes,right
+e-17,one model asked once more,yes,right
+e-17,word check without a model,yes,right
+e-17,five views of one model,yes,right
+e-18,one answer,yes,right
+e-18,five votes of one model,yes,right
+e-18,five more varied votes,yes,right
+e-18,three companies,yes,right
+e-18,one model asked once more,yes,right
+e-18,word check without a model,yes,right
+e-18,five views of one model,yes,right
+e-19,one answer,yes,right
+e-19,five votes of one model,yes,right
+e-19,five more varied votes,yes,right
+e-19,three companies,yes,right
+e-19,one model asked once more,yes,right
+e-19,word check without a model,yes,right
+e-19,five views of one model,yes,right
+e-20,one answer,no,wrong
+e-20,five votes of one model,no,wrong
+e-20,five more varied votes,no,wrong
+e-20,three companies,no,wrong
+e-20,one model asked once more,no,wrong
+e-20,word check without a model,no,wrong
+e-20,five views of one model,no,wrong
+e-21,one answer,yes,right
+e-21,five votes of one model,yes,right
+e-21,five more varied votes,yes,right
+e-21,three companies,yes,right
+e-21,one model asked once more,yes,right
+e-21,word check without a model,yes,right
+e-21,five views of one model,yes,right
+e-22,one answer,yes,right
+e-22,five votes of one model,yes,right
+e-22,five more varied votes,yes,right
+e-22,three companies,yes,right
+e-22,one model asked once more,yes,right
+e-22,word check without a model,yes,right
+e-22,five views of one model,yes,right
+e-23,one answer,no,wrong
+e-23,five votes of one model,yes,right
+e-23,five more varied votes,yes,right
+e-23,three companies,no,wrong
+e-23,one model asked once more,no,wrong
+e-23,word check without a model,no,wrong
+e-23,five views of one model,no,wrong
+e-24,one answer,yes,right
+e-24,five votes of one model,yes,right
+e-24,five more varied votes,yes,right
+e-24,three companies,yes,right
+e-24,one model asked once more,yes,right
+e-24,word check without a model,yes,right
+e-24,five views of one model,yes,right
+e-25,one answer,yes,right
+e-25,five votes of one model,yes,right
+e-25,five more varied votes,yes,right
+e-25,three companies,yes,right
+e-25,one model asked once more,yes,right
+e-25,word check without a model,yes,right
+e-25,five views of one model,yes,right
+e-26,one answer,yes,right
+e-26,five votes of one model,yes,right
+e-26,five more varied votes,yes,right
+e-26,three companies,yes,right
+e-26,one model asked once more,yes,right
+e-26,word check without a model,yes,right
+e-26,five views of one model,yes,right
+e-27,one answer,yes,right
+e-27,five votes of one model,yes,right
+e-27,five more varied votes,yes,right
+e-27,three companies,yes,right
+e-27,one model asked once more,yes,right
+e-27,word check without a model,yes,right
+e-27,five views of one model,yes,right
+e-28,one answer,yes,right
+e-28,five votes of one model,yes,right
+e-28,five more varied votes,yes,right
+e-28,three companies,yes,right
+e-28,one model asked once more,yes,right
+e-28,word check without a model,yes,right
+e-28,five views of one model,yes,right
+e-29,one answer,yes,right
+e-29,five votes of one model,yes,right
+e-29,five more varied votes,yes,right
+e-29,three companies,yes,right
+e-29,one model asked once more,yes,right
+e-29,word check without a model,yes,right
+e-29,five views of one model,yes,right
+e-30,one answer,yes,right
+e-30,five votes of one model,yes,right
+e-30,five more varied votes,yes,right
+e-30,three companies,yes,right
+e-30,one model asked once more,yes,right
+e-30,word check without a model,yes,right
+e-30,five views of one model,yes,right
+e-31,one answer,no,wrong
+e-31,five votes of one model,no,wrong
+e-31,five more varied votes,yes,right
+e-31,three companies,no,wrong
+e-31,one model asked once more,no,wrong
+e-31,word check without a model,no,wrong
+e-31,five views of one model,no,wrong
+e-32,one answer,no,wrong
+e-32,five votes of one model,no,wrong
+e-32,five more varied votes,no,wrong
+e-32,three companies,yes,right
+e-32,one model asked once more,yes,right
+e-32,word check without a model,yes,right
+e-32,five views of one model,yes,right
+e-33,one answer,yes,right
+e-33,five votes of one model,yes,right
+e-33,five more varied votes,yes,right
+e-33,three companies,yes,right
+e-33,one model asked once more,yes,right
+e-33,word check without a model,yes,right
+e-33,five views of one model,yes,right
+e-34,one answer,yes,right
+e-34,five votes of one model,yes,right
+e-34,five more varied votes,yes,right
+e-34,three companies,yes,right
+e-34,one model asked once more,yes,right
+e-34,word check without a model,yes,right
+e-34,five views of one model,yes,right
+e-35,one answer,no,wrong
+e-35,five votes of one model,no,wrong
+e-35,five more varied votes,yes,right
+e-35,three companies,no,wrong
+e-35,one model asked once more,no,wrong
+e-35,word check without a model,no,wrong
+e-35,five views of one model,no,wrong
+e-36,one answer,no,wrong
+e-36,five votes of one model,no,wrong
+e-36,five more varied votes,no,wrong
+e-36,three companies,no,wrong
+e-36,one model asked once more,no,wrong
+e-36,word check without a model,yes,right
+e-36,five views of one model,no,wrong
+e-37,one answer,yes,right
+e-37,five votes of one model,yes,right
+e-37,five more varied votes,yes,right
+e-37,three companies,yes,right
+e-37,one model asked once more,yes,right
+e-37,word check without a model,yes,right
+e-37,five views of one model,yes,right
+e-38,one answer,yes,right
+e-38,five votes of one model,yes,right
+e-38,five more varied votes,yes,right
+e-38,three companies,yes,right
+e-38,one model asked once more,yes,right
+e-38,word check without a model,yes,right
+e-38,five views of one model,yes,right
+e-39,one answer,no,wrong
+e-39,five votes of one model,no,wrong
+e-39,five more varied votes,no,wrong
+e-39,three companies,yes,right
+e-39,one model asked once more,yes,right
+e-39,word check without a model,no,wrong
+e-39,five views of one model,no,wrong
+e-40,one answer,yes,right
+e-40,five votes of one model,yes,right
+e-40,five more varied votes,yes,right
+e-40,three companies,yes,right
+e-40,one model asked once more,yes,right
+e-40,word check without a model,yes,right
+e-40,five views of one model,yes,right
